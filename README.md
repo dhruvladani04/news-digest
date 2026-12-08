@@ -166,45 +166,89 @@ serving it. Failing loudly while degrading gracefully.
 
 ## Deduplication
 
-Ten outlets carrying the same Reuters story should appear once, not ten times.
-But near-identical headlines are not string-equal, so this runs in two passes.
+Ten outlets carrying the same story should appear once, not ten times. Outlets
+reword headlines freely, so exact or near-exact matching is not enough — the
+old rule (word Jaccard ≥ 0.62) left days like 10 Nov 2026 with **all ten**
+Entertainment cards on the Gunn/Safran exit, and the corroboration bonus then
+pushed every fragment up the list.
+
+Dedupe now judges *meaning* with a small sentence-embedding model and uses word
+overlap as a second opinion. Then a looser pass keeps the headline slots varied.
 
 ```mermaid
 flowchart TD
-    inp["stories in one sector"] --> sortd["sort by tier asc,<br/>then summary length desc<br/><i>best version becomes canonical</i>"]
+    inp["stories in one sector<br/><i>coupon / deal pages already dropped</i>"] --> sortd["sort by tier asc,<br/>then summary length desc"]
+    sortd --> p1["<b>Pass 1 — exact</b><br/>same canonical URL"]
+    p1 --> emb["embed every headline<br/>all-MiniLM-L6-v2 via fastembed<br/><i>384-d vector, no text generated</i>"]
+    emb --> p2{"<b>Pass 2 — same story as a cluster's leader?</b><br/>cosine ≥ 0.76<br/>or cosine ≥ 0.70 and words ≥ 0.30<br/>or cosine ≥ 0.60 and words ≥ 0.50<br/><i>vetoed if a template with a swapped subject</i>"}
+    p2 -->|yes| join["join that cluster"]
+    p2 -->|no| new["start a new cluster"]
+    join --> p3["<b>Pass 3</b> — merge clusters whose<br/>average headlines ≥ 0.80"]
+    new --> p3
+    p3 --> face["one card per cluster:<br/>best-tier, most typical headline<br/>EARLIEST timestamp<br/>distinct outlets → also_in"]
+    face --> score["score_all()"]
+    score --> top{"<b>select_top</b><br/>skip any story ≥ 0.60 similar<br/>to one already in the top 10"}
+    top --> shown["top 10"]
+    top --> more["everything else, in score order,<br/>behind 'show more'"]
 
-    sortd --> p1["<b>Pass 1 — exact</b><br/>group by canonical URL"]
-    p1 --> norm["strip utm_*, fbclid, gclid…<br/>drop www. and amp.<br/>force https, trim trailing /"]
-    norm --> p2["<b>Pass 2 — fuzzy</b><br/>token-bucketed comparison"]
-
-    p2 --> tok["tokenise title:<br/>lowercase, strip punctuation,<br/>drop stopwords and words ≤3 chars"]
-    tok --> buck["index each survivor<br/>under each of its tokens"]
-    buck --> cand["candidates = union of<br/>buckets this title touches"]
-    cand --> jac{"Jaccard ≥ 0.62<br/>against any candidate?"}
-
-    jac -->|yes| merge["<b>merge</b><br/>keep higher-tier version<br/>keep EARLIEST timestamp<br/>keep longest summary<br/>append outlet to also_in"]
-    jac -->|no| keep["new survivor<br/>add to buckets"]
-
-    merge --> out["deduped set"]
-    keep --> out
-
-    style merge fill:#1f3a5f,stroke:#4c9aff,color:#e6edf3
-    style out fill:#1a3a2e,stroke:#4ec9a0,color:#e6edf3
+    style p2 fill:#1f3a5f,stroke:#4c9aff,color:#e6edf3
+    style top fill:#1f3a5f,stroke:#4c9aff,color:#e6edf3
+    style shown fill:#1a3a2e,stroke:#4ec9a0,color:#e6edf3
 ```
 
-**On complexity.** The naive version compares every story against every other —
-O(n²), and with ~800 stories a day that is 320,000 comparisons. Bucketing titles
-by token means a story is only compared against others sharing at least one
-meaningful word, which in practice is a handful. Same results, roughly linear.
+**Why embeddings, and why not an LLM.** An embedding model turns a headline into
+a vector; it never writes anything, so it cannot put a wrong sentence on the
+page — the reason the pipeline has no LLM still holds. It runs on the Actions
+runner (ONNX, no torch, no API key), the 87 MB model is cached between runs,
+and a day's headlines embed in a few seconds. "David Corenswet is uncertain about
+his Superman future after James Gunn's DC exit" and THR's "David Corenswet on His
+Future as Superman After James Gunn's DC Studios Exit" score 0.95; the word rule
+gave them 0.5.
 
-**On the merge rules.** Keeping the *earliest* timestamp is deliberate: that is
-when the story broke, not when the fifth outlet got around to it. Keeping the
-highest-tier version means you get Reuters' wording rather than an aggregator's.
-Every other outlet lands in `also_in`, which is what renders as "Also covered by…"
-on the card — and feeds straight back into ranking.
+**Why word overlap still matters.** Embeddings rate *templates* as similar:
+"Fibe Sets ₹170–₹179 IPO Price Band…" vs "OYO Parent PRISM Sets ₹12-13 IPO Price
+Band…" (0.65), "2026 U.S. Senate Election Results" vs "…House Election Results"
+(0.82). Two vetoes catch those: a short headline that differs by one swapped word
+is never merged, and below 0.76 neither is a pair that shares everything except
+1–3 words on each side — those few words are the story. Word overlap is
+IDF-weighted over the day's headlines and measured against the *shorter* headline,
+so a long headline is not punished for extra detail.
 
-**Tuning.** `title_threshold` (0.62) in `rank.py`. Raise it if distinct stories
-are being merged; lower it if near-duplicates slip through.
+**Leader clustering, not chaining.** A story joins a cluster only if it matches
+the cluster's leader (or matches a member and stays close to the leader).
+Transitive linking would chain the announcement, the analysis and the reaction
+pieces into one blob. Pass 3 then reunites clusters a big story split into, by
+comparing cluster averages, which do not drift.
+
+**Merge rules.** The *earliest* timestamp is kept — that is when the story broke.
+The face of the cluster is the best-tier member whose headline is most typical of
+the cluster (not the longest summary, which on 10 Nov picked an analysis piece).
+Outlets are counted once each: `outlet_key()` folds "The Hollywood Reporter" /
+"Hollywood Reporter" and "/Film" / "SlashFilm" together, so corroboration is not
+double-counted.
+
+**Diversity.** Merging is strict on purpose. Different articles about one event —
+results, explainer, live blog — stay separate stories, but `select_top` lets only
+one of them into the ten headline slots. The others lead the "show more" list.
+
+**How the thresholds were set.** 124 borderline headline pairs from the archive
+were labelled by hand (the hard middle; clear duplicates score 0.85+). On that set
+the old rule found 10 of 71 duplicates with 10 false merges; the current rules find
+41 with 4, all near-misses inside one franchise. Most misses are "same event,
+different angle", which the diversity pass handles.
+
+**If the model is unavailable** (fastembed missing, Hugging Face down, or
+`DIGEST_EMBEDDINGS=off`) the run logs a warning and dedupes on word overlap alone
+(≥ 0.55 with 4+ shared words). `meta.dedupe` records which mode built the day.
+
+**Tuning.** The `MERGE_*` and `DIVERSITY_*` constants at the top of `rank.py`.
+After changing one, replay the archive and run the tests:
+
+```bash
+python scripts/replay_dedupe.py 2026-11-10 2026-12-07   # before/after per sector
+python scripts/replay_dedupe.py --all --summary
+python -m pytest -q
+```
 
 ---
 
@@ -412,6 +456,8 @@ data/
     "failed_feeds": [ { "feed": "CBR", "error": "SSL: untrusted certificate" } ],
     "items_fetched": 812,             // before dedupe
     "items_published": 174,
+    "commerce_filtered": 9,           // coupon / deal pages dropped
+    "dedupe": "embeddings+words",     // or "words only" if the model failed
     "per_feed": { "BBC World": 38 },
     "fallback_strategies": { "Business Standard": "legacy-tls" }
   }
@@ -431,8 +477,9 @@ data/
   "sector": "entertainment",
   "author": "Staff Reporter",
   "published": "2026-08-06T04:12:00+00:00",   // UTC, earliest seen
-  "summary": "…",                             // publisher's own, ≤420 chars
-  "also_in": ["ScreenRant", "CBR"],           // other outlets, from dedupe
+  "summary": "…",                             // publisher's own, ≤420 chars;
+                                              // "" when it only repeated the headline
+  "also_in": ["ScreenRant", "CBR"],           // other distinct outlets, from dedupe
   "corroboration": 3,                         // 1 + len(also_in)
   "tags": ["Marvel"],
   "score": 29.07
@@ -462,6 +509,23 @@ uv run python -m http.server -d public 8000     # localhost:8000
 
 Plain pip works identically — drop the `uv run` prefix.
 
+### On-time runs
+
+GitHub starts scheduled workflows when it has capacity, and on this repo that has
+meant anything from 03:00 to 14:00 IST. For a digest that is ready at 05:50, trigger
+the workflow from an external scheduler instead and keep the GitHub cron as a
+fallback (it skips itself when today's file already exists):
+
+1. Create a fine-grained personal access token: this repository only,
+   permission **Actions: Read and write**. Nothing else.
+2. In a free scheduler such as cron-job.org, add a job for **00:20 UTC** daily:
+   - `POST https://api.github.com/repos/<owner>/<repo>/actions/workflows/daily.yml/dispatches`
+   - headers: `Authorization: Bearer <token>`, `Accept: application/vnd.github+json`
+   - body: `{"ref":"main"}`
+3. Use the scheduler's "test run" and confirm a run appears under **Actions**.
+
+The token can only start workflows in this repo; rotate it when it expires.
+
 ### Feed health
 
 ```bash
@@ -485,7 +549,8 @@ demand, writing a table into the run summary.
 | Workflow green, site unchanged | no new stories, so no commit | expected — check `meta.items_published` in the log |
 | `exit 1, refusing to write` | zero stories collected | check `failed_feeds`; usually a network blip, site keeps serving yesterday |
 | One sector suddenly thin | feeds rotted | run Validate feeds; add replacements |
-| Digest arrives late | GitHub cron drift under load | known — scheduled 00:20 UTC for a 00:30 target |
+| Digest arrives late | GitHub cron drift — has started anywhere from 03:00 to 14:00 IST | set up the external trigger in "On-time runs" |
+| `dedupe: words only` in the log | embedding model failed to load | check the warning line; the digest still builds, with more duplicates |
 | Netlify build fails on first deploy | `data/` empty | run the digest workflow once first; `netlify.toml` tolerates it either way |
 | Feeds fail locally, fine in CI | TLS interception | `scripts/diagnose_tls.py` — see above |
 
@@ -547,6 +612,11 @@ a failure mode that is hard to detect (a plausible-sounding wrong summary).
 Corroboration counting gets most of the signal deterministically. Easy to add
 later at the `score_all()` boundary if you want it.
 
+**Embeddings for dedupe are not an exception to that.** The model only maps
+headlines to vectors for comparison; nothing it produces is shown to a reader.
+It is free, deterministic, runs on the runner, and the pipeline degrades to word
+overlap if it ever fails to load.
+
 **Vanilla JS, no framework.** The dashboard fetches one JSON file and renders
 list items. React would add a build step, a toolchain and ~40 KB to do that.
 
@@ -587,7 +657,8 @@ Both runs write to the same IST date file, so the evening one supersedes the
 morning digest rather than creating a second entry.
 
 **Tune ranking** — constants at the top of `rank.py`. The two worth touching
-first are `CORROBORATION_BONUS` and `title_threshold`.
+first are `CORROBORATION_BONUS` and the `MERGE_*` / `DIVERSITY_*` dedupe knobs
+(see Deduplication for how to replay the archive after a change).
 
 **Add an LLM summary layer** — hook in after `score_all()` in `fetch.py`, where
 you have a ranked list per sector. Write the result into a new field; the
@@ -599,13 +670,17 @@ dashboard ignores fields it does not know.
 .github/workflows/
   daily.yml              05:50 IST build + commit
   validate.yml           weekly + on-demand feed health
+  test.yml               pytest on every push to scripts/ or tests/
 scripts/
   fetch.py               pipeline entry point
   feeds.py               feed registry — edit this to add sources
-  rank.py                dedupe + scoring
+  rank.py                dedupe + scoring + headline-slot diversity
+  similarity.py          headline embeddings (fastembed), with fallback
+  replay_dedupe.py       re-run dedupe on archived days, offline
   http_client.py         hardened fetching, error-directed fallbacks
   validate_feeds.py      feed health check
   diagnose_tls.py        identifies TLS interception
+tests/                   dedupe tests built from archived headlines
 data/                    generated; one file per day, permanent
 public/                  dashboard — index.html, app.js, style.css
 netlify.toml             build config (copies data/ into public/)

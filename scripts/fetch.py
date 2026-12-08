@@ -31,6 +31,7 @@ import rank as R                              # noqa: E402
 from feeds import FEEDS, SECTORS              # noqa: E402
 from http_client import (FeedClient, describe_error,   # noqa: E402
                          looks_like_block_page)
+from similarity import Embedder               # noqa: E402
 
 IST = timezone(timedelta(hours=5, minutes=30))
 ROOT = Path(__file__).resolve().parent.parent
@@ -81,6 +82,34 @@ def entry_summary(entry) -> str:
     if content and isinstance(content, list) and content[0].get("value"):
         return truncate(clean_text(content[0]["value"]))
     return ""
+
+
+HN_RE = re.compile(r"^Article URL:.*?Points:\s*(\d+).*?Comments:\s*(\d+)", re.S)
+
+
+def _squash(s: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "", (s or "").lower())
+
+
+def tidy_summary(title: str, summary: str, source: str, feed: str) -> str:
+    """Drop summaries that carry no information.
+
+    - Hacker News: 'Article URL: ... Comments URL: ... Points: 364 # Comments: 95'
+      becomes '364 points · 95 comments on Hacker News'.
+    - Google News and some publishers repeat the headline, often with the
+      outlet name appended. That is not a summary; the card shows none.
+    """
+    if not summary:
+        return ""
+    m = HN_RE.match(summary)
+    if m:
+        return f"{m.group(1)} points · {m.group(2)} comments on Hacker News"
+    s, t = _squash(summary), _squash(title)
+    if t and s.startswith(t):
+        tail = s[len(t):]
+        if len(tail) <= max(len(_squash(source)), len(_squash(feed))) + 3:
+            return ""
+    return summary
 
 
 def entry_author(entry) -> str:
@@ -160,7 +189,7 @@ def fetch_one(feed, client, window_start):
             "sector": sector,
             "author": entry_author(entry),
             "published": published.isoformat(),
-            "summary": entry_summary(entry),
+            "summary": tidy_summary(title, entry_summary(entry), source, name),
             "also_in": [],
         }
         item["_tokens"] = R.title_tokens(title)
@@ -206,14 +235,21 @@ def build(window_hours: int):
     items, failed, per_feed, strategies = gather(window_hours)
     raw_count = len(items)
 
+    # coupon codes and deal roundups some tech feeds publish as articles
+    commerce = [i for i in items if R.is_commerce(i["title"])]
+    items = [i for i in items if not R.is_commerce(i["title"])]
+
+    embedder = Embedder()
     sectors_out = []
     kept_total = 0
     for sec in SECTORS:
         pool = [i for i in items if i["sector"] == sec["id"]]
-        deduped = R.dedupe(pool)
+        vectors = embedder.encode([i["title"] for i in pool])
+        deduped = R.dedupe(pool, vectors)
         ranked = R.score_all(deduped, now_utc)
-        top = [strip_private(i) for i in ranked[:TOP_N]]
-        more = [strip_private(i) for i in ranked[TOP_N:TOP_N + MORE_N]]
+        top_items, rest = R.select_top(ranked, TOP_N)
+        top = [strip_private(i) for i in top_items]
+        more = [strip_private(i) for i in rest[:MORE_N]]
         kept_total += len(top) + len(more)
         sectors_out.append({
             "id": sec["id"],
@@ -235,6 +271,8 @@ def build(window_hours: int):
             "failed_feeds": sorted(failed, key=lambda f: f["feed"]),
             "items_fetched": raw_count,
             "items_published": kept_total,
+            "commerce_filtered": len(commerce),
+            "dedupe": "embeddings+words" if embedder.available else "words only",
             "per_feed": dict(sorted(per_feed.items())),
             "fallback_strategies": dict(sorted(strategies.items())),
         },
@@ -280,6 +318,8 @@ def main():
     print(f"feeds ok        {m['feeds_ok']}/{m['feeds_total']}", file=sys.stderr)
     print(f"items fetched   {m['items_fetched']}", file=sys.stderr)
     print(f"items published {m['items_published']}", file=sys.stderr)
+    print(f"dedupe          {m['dedupe']}  ({m['commerce_filtered']} coupon/deal pages dropped)",
+          file=sys.stderr)
     for s in digest["sectors"]:
         print(f"  {s['name']:<28} {s['count']:>4} unique", file=sys.stderr)
     if m["failed_feeds"]:
