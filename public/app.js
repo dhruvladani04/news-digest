@@ -72,8 +72,10 @@ function storyCard(item, sectorId, isLead) {
   const when = relTime(item.published);
   const whenEl = when ? `<span class="dot">·</span><span>${esc(when)}</span>` : "";
 
-  const also = (item.also_in && item.also_in.length)
-    ? `<div class="also"><b>Also covered by</b> ${esc(item.also_in.slice(0, 6).join(", "))}</div>`
+  const alsoIn = item.also_in || [];
+  const alsoMore = alsoIn.length > 6 ? ` and ${alsoIn.length - 6} more` : "";
+  const also = alsoIn.length
+    ? `<div class="also"><b>Also covered by</b> ${esc(alsoIn.slice(0, 6).join(", "))}${alsoMore}</div>`
     : "";
 
   const summary = item.summary ? `<p>${esc(item.summary)}</p>` : "";
