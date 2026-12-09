@@ -442,6 +442,9 @@ def _collapse(members, sim_matrix, vectors):
     keeper = faces[0]
     seen = {outlet_key(keeper["source"])}
     keeper["also_in"] = _unique_outlets(keeper.get("also_in") or [], seen)
+    kept = {outlet_key(n) for n in keeper["also_in"]}
+    keeper["also_links"] = [l for l in keeper.get("also_links") or []
+                            if outlet_key(l["source"]) in kept]
     for m in members:
         if m is keeper:
             continue
@@ -464,11 +467,20 @@ def _unique_outlets(names, seen):
 
 
 def _merge(keeper, other, seen):
-    for name in [other["source"], *(other.get("also_in") or [])]:
+    # Each outlet keeps a link to its own article, so the dashboard can let the
+    # reader choose whose version to open. Outlets known only by name (also_in
+    # of a replayed archive item) still count, but have no link.
+    known = {outlet_key(l["source"]): l for l in other.get("also_links") or []}
+    own = {"source": other["source"], "url": other.get("url"), "title": other.get("title")}
+    candidates = [(other["source"], own)] + [
+        (n, known.get(outlet_key(n))) for n in other.get("also_in") or []]
+    for name, link in candidates:
         k = outlet_key(name)
         if k and k not in seen:
             seen.add(k)
             keeper["also_in"].append(name)
+            if link and link.get("url"):
+                keeper["also_links"].append(link)
     # keep the earliest publication time we saw -- that is when the story broke
     if other.get("published") and (
         not keeper.get("published") or other["published"] < keeper["published"]

@@ -480,6 +480,11 @@ data/
   "summary": "…",                             // publisher's own, ≤420 chars;
                                               // "" when it only repeated the headline
   "also_in": ["ScreenRant", "CBR"],           // other distinct outlets, from dedupe
+  "also_links": [                             // each of those outlets' own article,
+    { "source": "ScreenRant",                 // for the "choose outlet" picker;
+      "url": "https://screenrant.com/…",      // absent in digests before Dec 2026
+      "title": "…" }                          // (those cards open directly)
+  ],
   "corroboration": 3,                         // 1 + len(also_in)
   "tags": ["Marvel"],
   "score": 29.07
