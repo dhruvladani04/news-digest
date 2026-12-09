@@ -224,6 +224,61 @@ html[data-theme="light"] .tag-DC     { background: #d9e8ff; color: #103a72; }
 }
 .also b { color: var(--text-dim); font-weight: 600; }
 
+.also:has(.pick-hint) { display: flex; align-items: baseline; gap: 12px; }
+.pick-hint {
+  margin-left: auto; flex: 0 0 auto;
+  font-weight: 600; color: var(--sec); opacity: .75;
+}
+.pick-hint::after { content: " ▸"; }
+.card:hover .pick-hint { opacity: 1; }
+
+/* --------------------------------------------------------- outlet picker */
+
+.picker {
+  padding: 0; border: 1px solid var(--border); border-radius: 14px;
+  background: var(--card); color: var(--text);
+  width: min(480px, calc(100vw - 28px));
+  box-shadow: 0 18px 50px rgb(0 0 0 / .35);
+}
+.picker::backdrop { background: rgb(0 0 0 / .5); backdrop-filter: blur(2px); }
+
+.picker-body {
+  display: flex; flex-direction: column;
+  max-height: min(72vh, 600px);
+  padding: 16px 18px 14px;
+  border-top: 3px solid var(--sec, var(--accent));
+  border-radius: 14px 14px 0 0;
+}
+
+.picker-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.picker-kicker {
+  margin: 0; font-size: 11.5px; font-weight: 600; letter-spacing: .3px;
+  text-transform: uppercase; color: var(--text-faint);
+}
+.picker h3 {
+  margin: 6px 0 12px; font-size: 16px; line-height: 1.35;
+  font-weight: 600; letter-spacing: -0.2px;
+}
+
+.picker-list {
+  list-style: none; margin: 0; padding: 0;
+  overflow-y: auto; overscroll-behavior: contain;
+  border-top: 1px solid var(--border);
+}
+.picker-list li { border-bottom: 1px solid var(--border); }
+.picker-list li:last-child { border-bottom: 0; }
+
+.pick {
+  display: flex; flex-direction: column; gap: 2px;
+  padding: 10px 8px; border-radius: 8px; outline: none;
+}
+.pick:hover, .pick:focus-visible { background: var(--card-hover); }
+.pick:focus-visible { box-shadow: inset 0 0 0 2px var(--sec, var(--accent)); }
+.pick-src { font-size: 14px; font-weight: 600; }
+.pick-src::after { content: " ↗"; font-weight: 400; color: var(--text-faint); }
+.pick:hover .pick-src { color: var(--sec, var(--accent)); }
+.pick-title { font-size: 12.5px; line-height: 1.45; color: var(--text-dim); }
+
 /* ------------------------------------------------------------ show more */
 
 .more-btn {
@@ -266,6 +321,14 @@ html[data-theme="light"] .tag-DC     { background: #d9e8ff; color: #103a72; }
   .card p { font-size: 14px; }
   .brand h1 { font-size: 17px; }
   .navchip .kbd { display: none; }
+
+  /* picker becomes a bottom sheet */
+  .picker {
+    width: 100%; max-width: 100%; margin: auto 0 0;
+    border-radius: 14px 14px 0 0; border-bottom: 0;
+  }
+  .picker-body { max-height: 78vh; padding-bottom: 22px; }
+  .pick { padding: 12px 8px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

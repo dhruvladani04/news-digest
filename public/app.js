@@ -8,6 +8,7 @@ const state = {
   index: null,
   date: null,
   digest: null,
+  stories: [],   // cards with an outlet picker, indexed by data-story
 };
 
 /* ----------------------------------------------------------------- theme */
@@ -61,6 +62,20 @@ function shortDate(ymd) {
 
 /* -------------------------------------------------------------- rendering */
 
+/* Every outlet whose own article we can link to: the card's outlet first, then
+   the rest in dedupe order. Older digests have no also_links, so their cards
+   keep opening the one article directly. */
+function outletLinks(item) {
+  const links = [{ source: item.source, url: item.url, title: item.title }];
+  const seen = new Set([item.url]);
+  for (const l of item.also_links || []) {
+    if (!l || !l.url || seen.has(l.url)) continue;
+    seen.add(l.url);
+    links.push(l);
+  }
+  return links;
+}
+
 function storyCard(item, sectorId, isLead) {
   const tags = (item.tags || [])
     .map((t) => `<span class="tag tag-${esc(t)}">${esc(t)}</span>`).join("");
@@ -72,17 +87,26 @@ function storyCard(item, sectorId, isLead) {
   const when = relTime(item.published);
   const whenEl = when ? `<span class="dot">·</span><span>${esc(when)}</span>` : "";
 
+  const links = outletLinks(item);
+  let pickAttrs = "";
+  let pickHint = "";
+  if (links.length > 1) {
+    state.stories.push({ item, links, sectorId });
+    pickAttrs = ` data-story="${state.stories.length - 1}" aria-haspopup="dialog"`;
+    pickHint = `<span class="pick-hint">Choose outlet</span>`;
+  }
+
   const alsoIn = item.also_in || [];
   const alsoMore = alsoIn.length > 6 ? ` and ${alsoIn.length - 6} more` : "";
   const also = alsoIn.length
-    ? `<div class="also"><b>Also covered by</b> ${esc(alsoIn.slice(0, 6).join(", "))}${alsoMore}</div>`
+    ? `<div class="also"><span><b>Also covered by</b> ${esc(alsoIn.slice(0, 6).join(", "))}${alsoMore}</span>${pickHint}</div>`
     : "";
 
   const summary = item.summary ? `<p>${esc(item.summary)}</p>` : "";
 
   return `
 <a class="card ${isLead ? "card-lead" : ""} s-${esc(sectorId)}"
-   href="${esc(item.url)}" target="_blank" rel="noopener noreferrer">
+   href="${esc(item.url)}" target="_blank" rel="noopener noreferrer"${pickAttrs}>
   <div class="card-meta">
     <span class="tier tier-${item.tier}" title="Source tier ${item.tier}"></span>
     <span class="src">${esc(item.source)}</span>
@@ -137,6 +161,7 @@ function renderDigest(d) {
       { hour: "2-digit", minute: "2-digit" })} IST`;
 
   renderNav(d.sectors);
+  state.stories = [];
   $("main").innerHTML = d.sectors.map(sectionHtml).join("");
 
   const m = d.meta || {};
@@ -160,6 +185,49 @@ function wireSectionEvents() {
         ? "Show less"
         : `Show ${wrap.children.length} more`;
     });
+  });
+}
+
+/* ---------------------------------------------------------- outlet picker */
+
+function openPicker(story) {
+  const { item, links, sectorId } = story;
+  const dlg = $("picker");
+  dlg.className = `picker s-${sectorId}`;
+  $("pickerKicker").textContent = `Read this story at one of ${links.length} outlets`;
+  $("pickerTitle").textContent = item.title;
+  $("pickerList").innerHTML = links.map((l, i) => {
+    // show an outlet's own headline only when it is worded differently
+    const own = l.title && l.title !== item.title
+      ? `<span class="pick-title">${esc(l.title)}</span>` : "";
+    return `
+<li><a class="pick" href="${esc(l.url)}" target="_blank" rel="noopener noreferrer"
+       ${i === 0 ? "autofocus" : ""}>
+  <span class="pick-src">${esc(l.source)}</span>${own}
+</a></li>`;
+  }).join("");
+  dlg.showModal();
+}
+
+function wirePicker() {
+  const dlg = $("picker");
+  $("pickerClose").addEventListener("click", () => dlg.close());
+  // a click on the dialog element itself (not its body) is a click on the backdrop
+  dlg.addEventListener("click", (e) => {
+    if (e.target === dlg) dlg.close();
+    // the chosen link opens in a new tab as usual; just get out of the way
+    else if (e.target.closest(".pick")) dlg.close();
+  });
+
+  // Plain click on a multi-outlet card asks which outlet to open. Ctrl/Cmd/
+  // Shift-click and middle-click still open the card's own article directly.
+  document.addEventListener("click", (e) => {
+    const card = e.target.closest("[data-story]");
+    if (!card || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const story = state.stories[Number(card.dataset.story)];
+    if (!story) return;
+    e.preventDefault();
+    openPicker(story);
   });
 }
 
@@ -217,6 +285,7 @@ async function boot() {
   $("prevDay").addEventListener("click", () => step(1));   // older
   $("nextDay").addEventListener("click", () => step(-1));  // newer
   $("datePicker").addEventListener("change", (e) => loadDate(e.target.value));
+  wirePicker();
 
   document.addEventListener("click", (e) => {
     const chip = e.target.closest("[data-jump]");
@@ -225,6 +294,7 @@ async function boot() {
 
   document.addEventListener("keydown", (e) => {
     if (e.target.tagName === "SELECT" || e.metaKey || e.ctrlKey) return;
+    if ($("picker").open) return;   // the dialog handles its own keys (Esc, Tab)
     const n = parseInt(e.key, 10);
     if (n >= 1 && n <= 9) {
       document.querySelectorAll(".navchip")[n - 1]

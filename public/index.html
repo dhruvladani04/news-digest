@@ -46,6 +46,18 @@
   </p>
 </footer>
 
+<!-- outlet picker: opened when a story was reported by several outlets -->
+<dialog id="picker" class="picker" aria-labelledby="pickerTitle">
+  <div class="picker-body">
+    <div class="picker-head">
+      <p class="picker-kicker" id="pickerKicker">Read this story at</p>
+      <button class="icon-btn" id="pickerClose" title="Close" aria-label="Close">✕</button>
+    </div>
+    <h3 id="pickerTitle"></h3>
+    <ul class="picker-list" id="pickerList"></ul>
+  </div>
+</dialog>
+
 <script src="app.js"></script>
 </body>
 </html>

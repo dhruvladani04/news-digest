@@ -102,6 +102,37 @@ def test_same_outlet_under_two_names_counts_once():
                   url="https://hollywoodreporter.com/corenswet?utm_source=gn")
     out = run([a, b])
     assert len(out) == 1 and out[0]["also_in"] == [] and out[0]["corroboration"] == 1
+    assert out[0]["also_links"] == []
+
+
+def test_merged_outlets_keep_their_own_links():
+    """The dashboard lets a reader pick which outlet's article to open, so each
+    merged outlet keeps its own URL and headline."""
+    title = "James Gunn and Peter Safran Exit DC Studios, With Former Marvel Executive Taking Over"
+    face = make_item(title, source="Variety", tier=1, url="https://variety.com/gunn")
+    a = make_item(title, source="Deadline", tier=2, url="https://deadline.com/gunn")
+    b = make_item(title + " (Updated)", source="The Hollywood Reporter", tier=2,
+                  url="https://hollywoodreporter.com/gunn")
+    dup = make_item(title, source="Hollywood Reporter", tier=3,
+                    url="https://news.google.com/rss/articles/xyz")
+    out = run([face, a, b, dup])
+    assert len(out) == 1
+    story = out[0]
+    assert story["source"] == "Variety" and story["url"] == "https://variety.com/gunn"
+    links = {l["source"]: l for l in story["also_links"]}
+    assert set(links) == {"Deadline", "The Hollywood Reporter"}   # THR counted once
+    assert links["Deadline"]["url"] == "https://deadline.com/gunn"
+    assert links["The Hollywood Reporter"]["title"].endswith("(Updated)")
+    assert [l["source"] for l in story["also_links"]] == story["also_in"]
+
+
+def test_outlets_known_only_by_name_have_no_link():
+    """Replayed archive items carry also_in names without URLs; those stay in
+    also_in (they count as corroboration) but get no link."""
+    item = make_item("Wall Street begins 23-hour trading", source="Reuters", tier=1)
+    item["also_in"] = ["Economic Times"]
+    out = run([item])
+    assert out[0]["also_in"] == ["Economic Times"] and out[0]["also_links"] == []
 
 
 # --------------------------------------------------------- with embeddings
