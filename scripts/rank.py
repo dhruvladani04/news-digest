@@ -2,12 +2,21 @@
 Dedupe and ranking.
 
 Two stories are "the same story" if they share a canonical URL, or if their
-titles overlap enough after normalisation. When several outlets carry the same
-story that is strong evidence it matters, so duplicates are merged into one
-entry and the merge count becomes a ranking signal.
+headlines mean the same thing. Meaning is judged by headline embeddings
+(see similarity.py) backed by IDF-weighted word overlap; without embeddings
+the word overlap is used alone. When several outlets carry the same story that
+is strong evidence it matters, so duplicates are merged into one entry and the
+number of distinct outlets becomes a ranking signal.
+
+Merging is deliberately strict. A second, looser pass (select_top) keeps the
+headline slots from filling up with different angles on one event: those are
+not merged away, just moved below the fold.
 """
 
+import math
 import re
+import unicodedata
+from collections import Counter
 from datetime import datetime, timezone
 from urllib.parse import urlparse, urlunparse, parse_qsl, urlencode
 
@@ -22,8 +31,38 @@ RECENCY_MAX = 5.0
 
 # Each *additional* outlet carrying the story. Deliberately steep: cross-outlet
 # corroboration is the single best "is this actually big" signal we have.
+# Counted once per story, over distinct outlets (see outlet_key).
 CORROBORATION_BONUS = 4.0
 CORROBORATION_CAP = 16.0
+
+# ----------------------------------------------------------------- dedupe knobs
+#
+# Tuned on 124 hand-labelled borderline headline pairs from the Aug-Dec 2026
+# archive (cosine similarity of all-MiniLM-L6-v2 headline embeddings, and
+# word overlap as computed by word_overlap below). The set is deliberately the
+# hard middle -- clear duplicates score 0.85+ and merge trivially. On it the
+# old single rule (word Jaccard >= 0.62) found 10 of 71 true duplicates with
+# 10 false merges; these rules find 41 with 4, all near-misses inside one
+# franchise. The misses are mostly "same event, different angle", which
+# select_top keeps out of the top 10 instead.
+
+MERGE_EMB_ALONE = 0.76        # this similar in meaning -> same story
+MERGE_EMB_WITH_WORDS = 0.70   # ...or this similar AND
+MERGE_WORDS_MID = 0.30        #    this much word overlap
+MERGE_EMB_FLOOR = 0.60        # ...or this similar AND
+MERGE_WORDS_HIGH = 0.50       #    this much word overlap (3+ words each side)
+
+# Two clusters whose average headlines are this similar are one story.
+MERGE_CLUSTERS = 0.80
+
+# Without embeddings: word overlap alone, stricter (and 4+ shared words).
+MERGE_WORDS_ONLY = 0.55
+
+# Headline slots: no two shown stories may be at least this similar. Lower than
+# the merge bar on purpose -- "Israel election: results" and "Israel election:
+# explainer" are different articles, but ten of them is not a news digest.
+DIVERSITY_EMB = 0.60
+DIVERSITY_WORDS = 0.50        # fallback without embeddings
 
 STOPWORDS = {
     "a", "an", "the", "and", "or", "but", "of", "in", "on", "at", "to", "for",
@@ -31,6 +70,11 @@ STOPWORDS = {
     "its", "this", "that", "these", "those", "will", "would", "can", "could",
     "has", "have", "had", "not", "no", "new", "says", "say", "said", "after",
     "over", "into", "amid", "how", "why", "what", "who", "his", "her", "their",
+    "he", "she", "they", "them", "you", "your", "we", "our", "my", "than",
+    "then", "there", "here", "about", "up", "out", "off", "just", "now", "more",
+    "most", "very", "also", "only", "all", "any", "some", "per", "via", "vs",
+    "amp", "watch", "video", "live", "update", "updates", "report", "reports",
+    "reportedly", "exclusive", "breaking", "news", "today",
 }
 
 # Keyword boosts. Sector -> [(regex, points)]
@@ -73,16 +117,52 @@ KEYWORD_BOOSTS = {
     ],
 }
 
+# A bare "DC" is Washington outside Entertainment ("Trump ... DC arch"), so
+# outside that sector the DC tag needs DC-the-publisher words.
 FRANCHISE_TAGS = [
     ("Marvel", r"\b(marvel|mcu|avengers|spider[- ]?man|x[- ]men|deadpool|thor|"
                r"loki|fantastic four|doctor strange|wakanda|daredevil|punisher|"
-               r"kevin feige)\b"),
-    ("DC",     r"\b(dc(u|eu)?\b|batman|superman|wonder woman|joker|justice league|"
-               r"james gunn|aquaman|the flash|peacemaker|supergirl)"),
+               r"kevin feige)\b", None),
+    ("DC",     r"\b(dcu|dceu|dc studios|dc comics|dc universe|batman|superman|"
+               r"wonder woman|joker|justice league|james gunn|aquaman|the flash|"
+               r"peacemaker|supergirl)\b", r"\bdc\b"),
 ]
 
 TRACKING_PARAMS = re.compile(
     r"^(utm_|fbclid|gclid|mc_cid|mc_eid|ref|ref_src|source|cmpid|ncid|at_|__twitter)"
+)
+
+# Outlets that arrive under more than one name (direct feed vs. Google News
+# suffix). Keys are outlet_key() output; values are the canonical key.
+OUTLET_ALIASES = {
+    "film": "slashfilm",                 # "/Film"
+    "thr": "hollywoodreporter",
+    "ap": "apnews",
+    "associatedpress": "apnews",
+    "bbc": "bbcworld",
+    "bbcnews": "bbcworld",
+    "reutersworld": "reuters",
+    "nytimes": "newyorktimes",
+    "wsj": "wallstreetjournal",
+    "ft": "financialtimes",
+    "et": "economictimes",
+    "theeconomictimes": "economictimes",
+    "mint": "livemint",
+    "livemintmarkets": "livemint",
+    "gizmodoio9": "gizmodo",
+    "io9": "gizmodo",
+}
+
+# Coupon / shopping-roundup pages that some tech feeds publish as articles.
+COMMERCE_RE = re.compile(
+    r"\b(promo|coupon|discount|voucher)\s+codes?\b"
+    r"|\bcoupons?\b.*\b(20\d\d|off)\b"
+    r"|\b(up to\s+)?\$?\d+\s?(%|percent)\s+off\b"
+    r"|\b(black friday|cyber monday|prime day)\s+(deals?|bargains?|sales? on)\b"
+    r"|\b(deals?|bargains?|discounts?|off)\b[^.]{0,40}\b(for|this)\s+(black friday|cyber monday|prime day)\b"
+    r"|\b(biggest|lowest)\s+(discount|price)\s+(ever|yet|since)\b"
+    r"|\bbest\b[^.]{0,40}\bdeals\b",
+    re.I,
 )
 
 
@@ -107,15 +187,105 @@ def canonical_url(url: str) -> str:
     return urlunparse(("https", netloc, path, "", urlencode(q), ""))
 
 
+def is_commerce(title: str) -> bool:
+    return bool(COMMERCE_RE.search(title or ""))
+
+
+def outlet_key(name: str) -> str:
+    """'The Hollywood Reporter', 'Hollywood Reporter' -> 'hollywoodreporter'."""
+    s = unicodedata.normalize("NFKD", name or "").encode("ascii", "ignore").decode().lower()
+    s = re.sub(r"^the\s+", "", s.strip())
+    s = re.sub(r"\.(com|co\.uk|co\.in|in|org|net|io)$", "", s)
+    s = re.sub(r"[^a-z0-9]+", "", s)
+    return OUTLET_ALIASES.get(s, s)
+
+
+def _ascii_lower(text: str) -> str:
+    s = unicodedata.normalize("NFKD", text or "").encode("ascii", "ignore").decode().lower()
+    s = re.sub(r"['’]s\b", "", s)           # possessives
+    return re.sub(r"[^a-z0-9 ]+", " ", s)
+
+
+def _stem(w: str) -> str:
+    for suf in ("ing", "ed", "es", "s"):
+        if len(w) > len(suf) + 3 and w.endswith(suf):
+            return w[: -len(suf)]
+    return w
+
+
 def title_tokens(title: str) -> frozenset:
-    t = re.sub(r"[^a-z0-9 ]+", " ", (title or "").lower())
-    return frozenset(w for w in t.split() if len(w) > 2 and w not in STOPWORDS)
+    """Content words of a headline, lightly stemmed. Keeps 2-letter words
+    ('DC', 'AI', 'UK') that the old len > 2 rule threw away; drops bare numbers,
+    which are what template headlines vary ('Sets Rs 12-13 IPO Price Band')."""
+    return frozenset(
+        _stem(w) for w in _ascii_lower(title).split()
+        if len(w) >= 2 and w not in STOPWORDS and not w.isdigit()
+    )
 
 
 def jaccard(a: frozenset, b: frozenset) -> float:
     if not a or not b:
         return 0.0
     return len(a & b) / len(a | b)
+
+
+def idf_for(items):
+    """IDF over the headlines being deduped, so 'superman' on a Superman-heavy
+    day counts for less than 'corenswet'."""
+    df = Counter()
+    for it in items:
+        df.update(it["_tokens"])
+    n = len(items)
+    return lambda t: math.log((n + 1) / (df[t] + 0.5)) + 1.0
+
+
+def word_overlap(a: frozenset, b: frozenset, idf) -> float:
+    """IDF-weighted overlap coefficient: shared weight / weight of the shorter
+    headline. Unlike Jaccard it does not punish a long headline for carrying
+    extra detail ('...: "I'm the Last One to Find Out"')."""
+    shared = a & b
+    if len(shared) < 2:
+        return 0.0
+    wa = sum(idf(t) for t in a)
+    wb = sum(idf(t) for t in b)
+    return sum(idf(t) for t in shared) / max(min(wa, wb), 1e-9)
+
+
+def templated_pair(a: frozenset, b: frozenset) -> bool:
+    """Short headlines that differ only by a swapped word: '2026 U.S. Senate
+    Election Results' vs '2026 U.S. House Election Results'. Embeddings rate
+    these as near-identical; they are different stories."""
+    da, db = a - b, b - a
+    return (bool(da) and bool(db) and len(da) + len(db) <= 3
+            and len(a & b) >= 2 and max(len(a), len(b)) <= 6)
+
+
+def swapped_subject(a: frozenset, b: frozenset) -> bool:
+    """Same template, different subject: 'Fibe Sets IPO Price Band, Eyes Cr
+    Valuation' vs 'OYO Parent PRISM Sets IPO Price Band...', or 'audio quality
+    on Apple CarPlay' vs '...on Android Auto'. Everything is shared except a
+    few words on each side, and those few words are the story."""
+    da, db = a - b, b - a
+    return bool(da) and bool(db) and len(da) <= 3 and len(db) <= 3 and len(a & b) >= 3
+
+
+def same_story(a, b, sim, idf) -> bool:
+    """sim: cosine similarity of the two headline embeddings, or None."""
+    ta, tb = a["_tokens"], b["_tokens"]
+    if templated_pair(ta, tb):
+        return False
+    words = word_overlap(ta, tb, idf)
+    if sim is None:
+        return words >= MERGE_WORDS_ONLY and len(ta & tb) >= 4 and not swapped_subject(ta, tb)
+    if sim >= MERGE_EMB_ALONE:
+        return True
+    if swapped_subject(ta, tb):
+        return False
+    if sim >= MERGE_EMB_WITH_WORDS and words >= MERGE_WORDS_MID:
+        return True
+    if sim >= MERGE_EMB_FLOOR and words >= MERGE_WORDS_HIGH and min(len(ta), len(tb)) >= 3:
+        return True
+    return False
 
 
 def keyword_score(text: str, sector: str) -> float:
@@ -127,9 +297,14 @@ def keyword_score(text: str, sector: str) -> float:
     return total
 
 
-def franchise_tags(text: str):
+def franchise_tags(text: str, sector: str = "entertainment"):
     text = (text or "").lower()
-    return [name for name, pat in FRANCHISE_TAGS if re.search(pat, text)]
+    tags = []
+    for name, pat, sector_only in FRANCHISE_TAGS:
+        if re.search(pat, text) or (
+                sector_only and sector == "entertainment" and re.search(sector_only, text)):
+            tags.append(name)
+    return tags
 
 
 def recency_points(published_iso: str, now: datetime) -> float:
@@ -147,59 +322,161 @@ def recency_points(published_iso: str, now: datetime) -> float:
 
 # ----------------------------------------------------------------------- dedupe
 
-def dedupe(items, title_threshold=0.62):
+def dedupe(items, vectors=None):
     """
-    Collapse duplicate stories. Keeps the highest-tier version as the canonical
-    entry and records every other outlet that ran it in `also_in`.
+    Collapse duplicate stories into one entry per story.
 
-    Deliberately O(n * buckets) rather than O(n^2): titles are bucketed by their
-    rarest two tokens so only plausible candidates get compared.
+    items   : dicts with title, source, tier, summary, published, canonical_url,
+              also_in and _tokens.
+    vectors : optional (n, d) array of unit-length headline embeddings in the
+              same order as items (similarity.Embedder.encode). None -> word
+              overlap only.
+
+    Clustering is leader-based, not transitive: a story joins a cluster only if
+    it is the same story as that cluster's leader (or near-identical to one of
+    its members and still close to the leader). Transitive linking lets a big
+    day chain the news, the analysis and the reaction pieces into one blob.
+
+    Each cluster becomes one entry: the best-tier member closest to the rest of
+    the cluster is the face of it, every other outlet lands in also_in, the
+    earliest timestamp is kept (when the story broke).
     """
-    items = sorted(items, key=lambda i: (i["tier"], -len(i.get("summary") or "")))
+    if not items:
+        return []
+    for k, it in enumerate(items):
+        it["_i"] = k
+    order = sorted(items, key=lambda i: (i["tier"], -len(i.get("summary") or "")))
+    idf = idf_for(items)
+    sim_matrix = (vectors @ vectors.T) if vectors is not None else None
 
+    def sim(a, b):
+        return None if sim_matrix is None else float(sim_matrix[a["_i"], b["_i"]])
+
+    clusters = []        # list of lists of items; [0] is the leader
     by_url = {}
-    for it in items:
-        cu = it["canonical_url"]
+    buckets = {}         # token -> cluster indexes (candidates without embeddings)
+
+    for it in order:
+        cu = it.get("canonical_url")
         if cu and cu in by_url:
-            _merge(by_url[cu], it)
+            clusters[by_url[cu]].append(it)
+            continue
+
+        if sim_matrix is not None:
+            row = sim_matrix[it["_i"]]
+            candidates = [c for c, members in enumerate(clusters)
+                          if max(row[m["_i"]] for m in members) >= MERGE_EMB_FLOOR]
         else:
-            by_url[cu or id(it)] = it
+            candidates = {c for tok in it["_tokens"] for c in buckets.get(tok, ())}
 
-    survivors = []
-    buckets = {}          # token -> [index into survivors]
-    for it in by_url.values():
-        toks = it["_tokens"]
-        cand_idx = set()
-        for tok in toks:
-            cand_idx.update(buckets.get(tok, ()))
+        best, best_score = None, -1.0
+        for c in candidates:
+            leader = clusters[c][0]
+            s_lead = sim(it, leader)
+            joins = same_story(it, leader, s_lead, idf)
+            if not joins and sim_matrix is not None and s_lead >= MERGE_EMB_FLOOR:
+                # same story as a member already in the cluster, and still
+                # close to its leader (the second condition stops chaining)
+                joins = any(sim(it, m) >= MERGE_EMB_ALONE and same_story(it, m, sim(it, m), idf)
+                            for m in clusters[c][1:])
+            if joins:
+                score = s_lead if s_lead is not None else word_overlap(
+                    it["_tokens"], leader["_tokens"], idf)
+                if score > best_score:
+                    best, best_score = c, score
 
-        hit = None
-        for idx in cand_idx:
-            if jaccard(toks, survivors[idx]["_tokens"]) >= title_threshold:
-                hit = survivors[idx]
+        if best is None:
+            clusters.append([it])
+            best = len(clusters) - 1
+            for tok in it["_tokens"]:
+                buckets.setdefault(tok, []).append(best)
+        else:
+            clusters[best].append(it)
+        if cu:
+            by_url.setdefault(cu, best)
+
+    if vectors is not None:
+        clusters = _merge_close_clusters(clusters, vectors, idf)
+    return [_collapse(members, sim_matrix, vectors) for members in clusters]
+
+
+def _merge_close_clusters(clusters, vectors, idf):
+    """Second pass: a big story can open two or three clusters whose leaders
+    are worded too differently to match each other. Their centroids -- the
+    average of every member headline -- still sit together, and unlike single
+    members they do not drift toward neighbouring stories."""
+    import numpy as np
+
+    def centroid(members):
+        c = vectors[[m["_i"] for m in members]].mean(axis=0)
+        return c / (np.linalg.norm(c) or 1.0)
+
+    merged = []
+    cents = []
+    for members in clusters:
+        c = centroid(members)
+        target = None
+        for k, other in enumerate(merged):
+            if (float(c @ cents[k]) >= MERGE_CLUSTERS
+                    and not templated_pair(members[0]["_tokens"], other[0]["_tokens"])
+                    and not swapped_subject(members[0]["_tokens"], other[0]["_tokens"])):
+                target = k
                 break
-
-        if hit is not None:
-            _merge(hit, it)
+        if target is None:
+            merged.append(list(members))
+            cents.append(c)
         else:
-            survivors.append(it)
-            pos = len(survivors) - 1
-            for tok in toks:
-                buckets.setdefault(tok, []).append(pos)
-
-    return survivors
+            merged[target].extend(members)
+            cents[target] = centroid(merged[target])
+    return merged
 
 
-def _merge(keeper, other):
-    if other["source"] != keeper["source"] and other["source"] not in keeper["also_in"]:
-        keeper["also_in"].append(other["source"])
+def _collapse(members, sim_matrix, vectors):
+    best_tier = min(m["tier"] for m in members)
+    faces = [m for m in members if m["tier"] == best_tier]
+    if sim_matrix is not None and len(members) > 2 and len(faces) > 1:
+        # the most typical headline, not the longest summary: on 10 Nov the old
+        # rule fronted an analysis piece instead of the announcement
+        idx = [m["_i"] for m in members]
+        faces.sort(key=lambda f: -float(sim_matrix[f["_i"], idx].mean()))
+    keeper = faces[0]
+    seen = {outlet_key(keeper["source"])}
+    keeper["also_in"] = _unique_outlets(keeper.get("also_in") or [], seen)
+    for m in members:
+        if m is keeper:
+            continue
+        _merge(keeper, m, seen)
+    if vectors is not None:
+        import numpy as np
+        centroid = vectors[[m["_i"] for m in members]].mean(axis=0)
+        keeper["_vec"] = centroid / (np.linalg.norm(centroid) or 1.0)
+    return keeper
+
+
+def _unique_outlets(names, seen):
+    out = []
+    for n in names:
+        k = outlet_key(n)
+        if k and k not in seen:
+            seen.add(k)
+            out.append(n)
+    return out
+
+
+def _merge(keeper, other, seen):
+    for name in [other["source"], *(other.get("also_in") or [])]:
+        k = outlet_key(name)
+        if k and k not in seen:
+            seen.add(k)
+            keeper["also_in"].append(name)
     # keep the earliest publication time we saw -- that is when the story broke
     if other.get("published") and (
         not keeper.get("published") or other["published"] < keeper["published"]
     ):
         keeper["published"] = other["published"]
-    # prefer a real summary over an empty one
-    if len(other.get("summary") or "") > len(keeper.get("summary") or ""):
+    # the face keeps its own summary (it matches its headline); borrow one only
+    # if it has none
+    if not keeper.get("summary") and other.get("summary"):
         keeper["summary"] = other["summary"]
 
 
@@ -210,7 +487,7 @@ def score_all(items, now: datetime):
         blob = f"{it['title']} {it.get('summary') or ''}"
         corro = min(len(it["also_in"]) * CORROBORATION_BONUS, CORROBORATION_CAP)
         it["corroboration"] = len(it["also_in"]) + 1
-        it["tags"] = franchise_tags(blob)
+        it["tags"] = franchise_tags(blob, it["sector"])
         it["score"] = round(
             TIER_WEIGHT.get(it["tier"], 1.0)
             + recency_points(it.get("published"), now)
@@ -219,3 +496,28 @@ def score_all(items, now: datetime):
             2,
         )
     return sorted(items, key=lambda i: (-i["score"], i.get("published") or ""))
+
+
+def select_top(ranked, n):
+    """
+    Fill the n headline slots in score order, skipping any story too close to
+    one already shown. Skipped stories are not dropped: they lead the list
+    behind "show more", still in score order.
+    """
+    top = []
+    have_vecs = bool(ranked) and all("_vec" in it for it in ranked)
+    idf = idf_for(ranked) if not have_vecs and ranked else None
+    for it in ranked:
+        if len(top) >= n:
+            break
+        if not any(_too_close(it, t, have_vecs, idf) for t in top):
+            top.append(it)
+    shown = {id(t) for t in top}
+    rest = [it for it in ranked if id(it) not in shown]
+    return top, rest
+
+
+def _too_close(a, b, have_vecs, idf):
+    if have_vecs:
+        return float(a["_vec"] @ b["_vec"]) >= DIVERSITY_EMB
+    return word_overlap(a["_tokens"], b["_tokens"], idf) >= DIVERSITY_WORDS

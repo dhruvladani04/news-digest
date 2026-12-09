@@ -2,8 +2,10 @@ name: Daily news digest
 
 on:
   schedule:
-    # 00:20 UTC = 05:50 IST. GitHub's scheduler can run late under load,
-    # so this is set 10 minutes early to land close to 06:00 IST.
+    # 00:20 UTC = 05:50 IST. In practice GitHub has been starting this between
+    # 03:00 and 14:00 IST, so it is now the fallback: the on-time trigger is an
+    # external cron calling workflow_dispatch (README -> "On-time runs"). When
+    # that already built today's digest, the scheduled run exits early.
     - cron: "20 0 * * *"
   workflow_dispatch:
     inputs:
@@ -28,18 +30,40 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Skip if today's digest already exists
+        id: guard
+        if: github.event_name == 'schedule'
+        run: |
+          today=$(TZ=Asia/Kolkata date +%Y-%m-%d)
+          if [ -f "data/${today}.json" ]; then
+            echo "data/${today}.json already built by an on-time trigger; nothing to do."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/setup-python@v5
+        if: steps.guard.outputs.skip != 'true'
         with:
           python-version: "3.12"
           cache: pip
 
       - name: Install dependencies
+        if: steps.guard.outputs.skip != 'true'
         run: pip install -r requirements.txt
 
+      # The dedupe model (~87 MB) is downloaded once and reused across runs.
+      - name: Cache embedding model
+        if: steps.guard.outputs.skip != 'true'
+        uses: actions/cache@v4
+        with:
+          path: .cache/fastembed
+          key: fastembed-all-MiniLM-L6-v2-v1
+
       - name: Build digest
+        if: steps.guard.outputs.skip != 'true'
         run: python scripts/fetch.py --hours "${{ github.event.inputs.hours || '24' }}"
 
       - name: Commit and push
+        if: steps.guard.outputs.skip != 'true'
         run: |
           git config user.name  "digest-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
