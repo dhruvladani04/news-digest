@@ -2,7 +2,7 @@ name: Tests
 
 on:
   push:
-    paths: ["scripts/**", "tests/**", "requirements.txt", ".github/workflows/test.yml"]
+    paths: ["scripts/**", "tests/**", "requirements.txt", "share/**", "public/index.html", ".github/workflows/test.yml"]
   pull_request:
   workflow_dispatch:
 
@@ -26,3 +26,22 @@ jobs:
           key: fastembed-all-MiniLM-L6-v2-v1
 
       - run: python -m pytest -q
+
+  # share images and link previews (share/), run by the Netlify build
+  share:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: share
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: share/package-lock.json
+
+      - run: npm ci --no-audit --no-fund
+      - run: npm test

@@ -3,6 +3,8 @@
    No build step, no dependencies. */
 
 const $ = (id) => document.getElementById(id);
+// analytics.js defines window.track; it does nothing until analytics is switched on
+const track = (name, data) => window.track?.(name, data);
 
 const state = {
   index: null,
@@ -23,6 +25,7 @@ function toggleTheme() {
   const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
   document.documentElement.dataset.theme = next;
   localStorage.setItem(THEME_KEY, next);
+  track("theme_toggle", { to: next });
 }
 
 /* ------------------------------------------------------------- utilities */
@@ -105,7 +108,7 @@ function storyCard(item, sectorId, isLead) {
   const summary = item.summary ? `<p>${esc(item.summary)}</p>` : "";
 
   return `
-<a class="card ${isLead ? "card-lead" : ""} s-${esc(sectorId)}"
+<a class="card ${isLead ? "card-lead" : ""} s-${esc(sectorId)}" data-sector="${esc(sectorId)}"
    href="${esc(item.url)}" target="_blank" rel="noopener noreferrer"${pickAttrs}>
   <div class="card-meta">
     <span class="tier tier-${item.tier}" title="Source tier ${item.tier}"></span>
@@ -181,6 +184,7 @@ function wireSectionEvents() {
     btn.addEventListener("click", () => {
       const wrap = $(`more-${btn.dataset.more}`);
       const open = wrap.classList.toggle("open");
+      if (open) track("more_open", { sector: btn.dataset.more });
       btn.textContent = open
         ? "Show less"
         : `Show ${wrap.children.length} more`;
@@ -194,6 +198,7 @@ function openPicker(story) {
   const { item, links, sectorId } = story;
   const dlg = $("picker");
   dlg.className = `picker s-${sectorId}`;
+  dlg.dataset.sector = sectorId;
   $("pickerKicker").textContent = `Read this story at one of ${links.length} outlets`;
   $("pickerTitle").textContent = item.title;
   $("pickerList").innerHTML = links.map((l, i) => {
@@ -207,6 +212,7 @@ function openPicker(story) {
 </a></li>`;
   }).join("");
   dlg.showModal();
+  track("picker_open", { sector: sectorId, outlets: links.length });
 }
 
 function wirePicker() {
@@ -216,7 +222,10 @@ function wirePicker() {
   dlg.addEventListener("click", (e) => {
     if (e.target === dlg) dlg.close();
     // the chosen link opens in a new tab as usual; just get out of the way
-    else if (e.target.closest(".pick")) dlg.close();
+    else if (e.target.closest(".pick")) {
+      track("story_open", { from: "picker", sector: dlg.dataset.sector });
+      dlg.close();
+    }
   });
 
   // Plain click on a multi-outlet card asks which outlet to open. Ctrl/Cmd/
@@ -229,6 +238,90 @@ function wirePicker() {
     e.preventDefault();
     openPicker(story);
   });
+
+  // Every other way out to an article: single-outlet cards, and modified or
+  // middle clicks that skip the picker.
+  const countCard = (e) => {
+    const card = e.target.closest("a.card");
+    if (!card) return;
+    const picks = card.dataset.story && e.button === 0 &&
+      !(e.metaKey || e.ctrlKey || e.shiftKey || e.altKey);
+    if (!picks) track("story_open", { from: "card", sector: card.dataset.sector });
+  };
+  document.addEventListener("click", countCard);
+  document.addEventListener("auxclick", (e) => { if (e.button === 1) countCard(e); });
+}
+
+/* ------------------------------------------------------------ share sheet */
+
+function shareLink(date) {
+  return `${location.origin}/d/${date}/`;
+}
+
+function openShare() {
+  const date = state.date;
+  if (!date) return;
+  const dlg = $("share");
+  const link = shareLink(date);
+  const img = $("shareImg");
+  $("shareTitle").textContent = `The digest for ${prettyDate(date)}`;
+  $("shareStatus").textContent = "";
+  $("shareCopy").textContent = "Copy link";
+  $("shareNote").textContent = "Posts of this link show the picture above.";
+  img.hidden = false;
+  $("shareDownload").hidden = false;
+  img.alt = `Share picture for ${prettyDate(date)}: one block of columns per sector, ` +
+    "column height showing how many outlets carried each story.";
+  img.onerror = () => {
+    img.hidden = true;
+    $("shareDownload").hidden = true;
+    $("shareNote").textContent =
+      "The picture for this day is drawn when the site deploys, so it is not available here. The link still works.";
+  };
+  img.src = `share/${date}.png`;
+  $("shareDownload").href = `share/${date}.png`;
+  $("shareDownload").setAttribute("download", `daily-digest-${date}.png`);
+  $("shareNative").hidden = !navigator.share;
+  dlg.dataset.link = link;
+  dlg.showModal();
+  track("share_open", { latest: date === state.index.dates[0] });
+}
+
+function wireShare() {
+  const dlg = $("share");
+  $("shareDay").addEventListener("click", openShare);
+  $("shareClose").addEventListener("click", () => dlg.close());
+  dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
+
+  $("shareCopy").addEventListener("click", async () => {
+    const link = dlg.dataset.link;
+    try {
+      // some browsers leave the promise pending instead of refusing; give up after 2s
+      await Promise.race([
+        navigator.clipboard.writeText(link),
+        new Promise((_, no) => setTimeout(() => no(new Error("clipboard timeout")), 2000)),
+      ]);
+      $("shareCopy").textContent = "Copied";
+      $("shareStatus").textContent = "Link copied.";
+      track("share", { method: "copy" });
+    } catch {
+      // clipboard blocked (plain http, or permission refused): show it to copy by hand
+      $("shareStatus").textContent = `Copy this link: ${link}`;
+    }
+  });
+
+  $("shareNative").addEventListener("click", async () => {
+    try {
+      await navigator.share({
+        title: `Daily Digest for ${prettyDate(state.date)}`,
+        url: dlg.dataset.link,
+      });
+      track("share", { method: "native" });
+      dlg.close();
+    } catch { /* closing the system share sheet is not an error */ }
+  });
+
+  $("shareDownload").addEventListener("click", () => track("share", { method: "download" }));
 }
 
 /* highlight the sector chip for whatever is on screen */
@@ -272,36 +365,45 @@ function updateArrows() {
   $("prevDay").disabled = i < 0 || i >= state.index.dates.length - 1;
 }
 
-function step(delta) {
+function step(delta, via) {
   const i = state.index.dates.indexOf(state.date);
   const next = state.index.dates[i + delta];
-  if (next) loadDate(next);
+  if (!next) return;
+  track("day_change", { via });
+  loadDate(next);
 }
 
 async function boot() {
   initTheme();
 
   $("themeToggle").addEventListener("click", toggleTheme);
-  $("prevDay").addEventListener("click", () => step(1));   // older
-  $("nextDay").addEventListener("click", () => step(-1));  // newer
-  $("datePicker").addEventListener("change", (e) => loadDate(e.target.value));
+  $("prevDay").addEventListener("click", () => step(1, "button"));   // older
+  $("nextDay").addEventListener("click", () => step(-1, "button"));  // newer
+  $("datePicker").addEventListener("change", (e) => {
+    track("day_change", { via: "menu" });
+    loadDate(e.target.value);
+  });
   wirePicker();
+  wireShare();
 
   document.addEventListener("click", (e) => {
     const chip = e.target.closest("[data-jump]");
-    if (chip) $(chip.dataset.jump)?.scrollIntoView({ behavior: "smooth", block: "start" });
+    if (!chip) return;
+    $(chip.dataset.jump)?.scrollIntoView({ behavior: "smooth", block: "start" });
+    // number keys dispatch a synthetic click, which is not "trusted"
+    track("sector_jump", { via: e.isTrusted ? "chip" : "key" });
   });
 
   document.addEventListener("keydown", (e) => {
     if (e.target.tagName === "SELECT" || e.metaKey || e.ctrlKey) return;
-    if ($("picker").open) return;   // the dialog handles its own keys (Esc, Tab)
+    if ($("picker").open || $("share").open) return;   // dialogs handle their own keys (Esc, Tab)
     const n = parseInt(e.key, 10);
     if (n >= 1 && n <= 9) {
       document.querySelectorAll(".navchip")[n - 1]
         ?.dispatchEvent(new Event("click", { bubbles: true }));
     }
-    if (e.key === "ArrowLeft") step(1);
-    if (e.key === "ArrowRight") step(-1);
+    if (e.key === "ArrowLeft") step(1, "key");
+    if (e.key === "ArrowRight") step(-1, "key");
     if (e.key === "t") toggleTheme();
   });
 
@@ -321,8 +423,14 @@ async function boot() {
   $("datePicker").innerHTML = state.index.dates
     .map((d) => `<option value="${d}">${shortDate(d)}</option>`).join("");
 
-  const wanted = new URLSearchParams(location.search).get("date");
+  const params = new URLSearchParams(location.search);
+  const wanted = params.get("date");
   const start = state.index.dates.includes(wanted) ? wanted : state.index.dates[0];
+  // arrived from a shared link (/d/<date>/ sends people here with from=share)
+  if (params.get("from") === "share") {
+    track("share_arrival", { latest: start === state.index.dates[0] });
+    history.replaceState(null, "", `?date=${start}`);
+  }
   if (!start) {
     $("main").innerHTML = `<div class="err"><strong>Archive is empty</strong>
       No digest files have been generated yet.</div>`;

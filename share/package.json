@@ -1,0 +1,16 @@
+{
+  "name": "digest-share",
+  "private": true,
+  "description": "Builds a share image and a link-preview page for every day in the archive. Runs during the Netlify build.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "2.6.2"
+  }
+}

@@ -22,6 +22,8 @@ Startups, Science & Energy · Entertainment (Marvel/DC weighted)
 - [TLS interception](#tls-interception)
 - [Data contract](#data-contract)
 - [Operations](#operations)
+- [Sharing](#sharing)
+- [Analytics](#analytics)
 - [Design decisions](#design-decisions)
 - [Extending it](#extending-it)
 
@@ -107,7 +109,8 @@ Step 2 is the one people miss. Without write permission the fetch succeeds and
 the push fails with a 403, so the run goes red having done all the work.
 
 Netlify reads `netlify.toml`, so build command and publish directory are already
-configured. Nothing to fill in.
+configured. Nothing to fill in. Analytics is optional and off until you add one
+environment variable; see [Analytics](#analytics).
 
 ---
 
@@ -557,6 +560,8 @@ demand, writing a table into the run summary.
 | Digest arrives late | GitHub cron drift — has started anywhere from 03:00 to 14:00 IST | set up the external trigger in "On-time runs" |
 | `dedupe: words only` in the log | embedding model failed to load | check the warning line; the digest still builds, with more duplicates |
 | Netlify build fails on first deploy | `data/` empty | run the digest workflow once first; `netlify.toml` tolerates it either way |
+| `share images skipped` in the Netlify log | `npm ci` or `share/build.mjs` failed | the digest still deployed; read the lines above it, run `cd share && npm test` |
+| Shared link previews show an old picture | the social site cached it | images redraw on every deploy; most sites refetch within a day |
 | Feeds fail locally, fine in CI | TLS interception | `scripts/diagnose_tls.py` — see above |
 
 ### Cost and limits
@@ -566,6 +571,8 @@ demand, writing a table into the run summary.
 | Actions minutes | ~2 min/day | unlimited on public repos |
 | Netlify builds | ~30/month | 300/month |
 | Netlify bandwidth | negligible | 100 GB/month |
+| Netlify build time | ~25 s extra for share images | 300 min/month |
+| Umami Cloud events | a few hundred a day at today's audience | 100K/month (Hobby) |
 | Repo size | see below | 1 GB soft limit |
 
 **Archive growth**, measured against the real story shape rather than guessed:
@@ -585,6 +592,79 @@ If you ever want it smaller, the levers in order of effect: drop `MORE_N` from
 25 (the "show more" tail is most of the bytes), cut `SUMMARY_CHARS` from 420, or
 stop emitting `canonical_url` in the output — it exists for deduplication and
 the dashboard never reads it.
+
+---
+
+## Sharing
+
+Every day in the archive has a share picture and a link that shows it.
+
+```
+https://<site>/d/2026-12-09/      link-preview page; people are sent on to /?date=2026-12-09
+https://<site>/share/2026-12-09.png  1200x630 picture of that day
+```
+
+The **Share** button in the dashboard opens a sheet with the picture, *Copy link*,
+*Download image*, and the phone's own share sheet where the browser has one.
+
+**How it is made.** `share/build.mjs` runs in the Netlify build. For each date in
+`data/index.json` it draws the day with `share/skyline.mjs` (an SVG: one block of
+columns per sector, height = outlets on a log scale, white-gold lid = rank on the
+digest's score) and renders it with resvg and the bundled Schibsted Grotesk font.
+126 days take about 20 s. Nothing is committed: the pictures and preview pages
+are rebuilt on every deploy, so a change to the design reaches the whole archive.
+
+**Why a separate page per day.** Link previews are read by crawlers that do not run
+JavaScript, so the tags must be in the HTML at the URL being shared. The dashboard
+is one page that picks the day in JavaScript; `/d/<date>/` is a tiny static page
+with that day's tags, which forwards people with a script (not a meta refresh,
+which some crawlers follow to the home page's tags).
+
+**Height scale.** Full height is 16 outlets, not the day's loudest story, so a
+quiet day looks quiet next to a loud one.
+
+```bash
+cd share
+npm ci
+npm test                                     # 11 tests
+node build.mjs --out ../public               # writes public/share/ and public/d/ (git-ignored)
+```
+
+`skyline.mjs` has no dependencies and does no I/O, so the planned Next.js build can
+import it unchanged.
+
+---
+
+## Analytics
+
+[Umami Cloud](https://umami.is) on the free Hobby plan: 100K events a month and six
+months of history. It sets no cookies and stores nothing on the reader's device, so
+there is no consent banner, and browsers that send Do Not Track are not counted.
+
+**Turning it on.** Create a website in Umami Cloud, then in Netlify go to *Site
+configuration → Environment variables* and add `UMAMI_WEBSITE_ID`. The next deploy
+switches it on. It is only ever on for production deploys: previews and local runs
+send nothing. To watch events while developing, run
+`localStorage.digestTrackDebug = "1"` in the console; they are logged there.
+
+**What is counted.** Page views come from Umami itself. The dashboard adds:
+
+| Event | Data | Answers |
+|---|---|---|
+| `story_open` | `from`: card / picker, `sector` | do people leave to read, and from which sectors? |
+| `picker_open` | `sector`, `outlets` | is the outlet choice used? |
+| `day_change` | `via`: button / key / menu | is the archive used, and how? |
+| `sector_jump` | `via`: chip / key | are the sector shortcuts used? |
+| `more_open` | `sector` | is the "show more" tail worth its bytes? |
+| `theme_toggle` | `to` | — |
+| `share_open` | `latest` | how often does someone think of sharing? |
+| `share` | `method`: copy / native / download | which way do they share? |
+| `share_arrival` | `latest` | do shared links bring people in? |
+
+**The number that matters** is readers who come back four or more days a week:
+a daily digest is working when it becomes a habit. Umami counts visitors without
+cookies, so its returning-visitor figures are estimates; read them as a trend, not
+an exact count.
 
 ---
 
@@ -675,7 +755,7 @@ dashboard ignores fields it does not know.
 .github/workflows/
   daily.yml              05:50 IST build + commit
   validate.yml           weekly + on-demand feed health
-  test.yml               pytest on every push to scripts/ or tests/
+  test.yml               pytest, plus the share/ tests, on every push to the code
 scripts/
   fetch.py               pipeline entry point
   feeds.py               feed registry — edit this to add sources
@@ -687,13 +767,18 @@ scripts/
   diagnose_tls.py        identifies TLS interception
 tests/                   dedupe tests built from archived headlines
 data/                    generated; one file per day, permanent
-public/                  dashboard — index.html, app.js, style.css
-netlify.toml             build config (copies data/ into public/)
+public/                  dashboard — index.html, app.js, style.css, analytics.js
+share/                   share pictures + link-preview pages, built on deploy (Node)
+  skyline.mjs            draws one day as a 1200x630 SVG
+  build.mjs              renders every day, finishes index.html for the deploy
+  fonts/                 Schibsted Grotesk (SIL Open Font License, OFL.txt)
+netlify.toml             build config (copies data/, runs share/build.mjs)
 ```
 
 ### Dashboard shortcuts
 
 `1`–`5` jump to a sector · `←` `→` step through the archive · `t` toggles theme.
+The **Share** button is in the top bar.
 
 ---
 
