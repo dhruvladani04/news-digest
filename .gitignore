@@ -8,3 +8,7 @@ feeds_dead.txt
 public/data/
 .cache/
 .pytest_cache/
+# made by share/build.mjs during the Netlify build
+public/share/
+public/d/
+share/node_modules/

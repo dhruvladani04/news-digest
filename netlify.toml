@@ -1,8 +1,14 @@
 [build]
-  # Nothing to compile -- the site is plain HTML/CSS/JS.
-  # The publish step copies data/ next to the static files so the
-  # dashboard can fetch data/<date>.json relative to itself.
-  command = "mkdir -p public/data && cp data/*.json public/data/ 2>/dev/null || echo 'no data yet'"
+  # The site is plain HTML/CSS/JS. The build does two things:
+  # 1. copies data/ next to the static files so the dashboard can fetch
+  #    data/<date>.json relative to itself;
+  # 2. share/build.mjs draws a share image and a link-preview page for every
+  #    day, and switches analytics on for production (see README -> Sharing,
+  #    Analytics). If step 2 fails the digest still deploys, without images.
+  command = """
+    mkdir -p public/data && cp data/*.json public/data/ 2>/dev/null || echo 'no data yet'
+    (cd share && npm ci --no-audit --no-fund && node build.mjs) || echo 'share images skipped'
+  """
   publish = "public"
 
 [build.environment]
@@ -13,6 +19,12 @@
   [headers.values]
     # digests are rebuilt daily; let the browser revalidate
     Cache-Control = "public, max-age=300, must-revalidate"
+
+[[headers]]
+  for = "/share/*"
+  [headers.values]
+    # redrawn on every deploy; past days come out the same
+    Cache-Control = "public, max-age=3600"
 
 [[headers]]
   for = "/*"

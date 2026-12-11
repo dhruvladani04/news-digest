@@ -7,6 +7,21 @@
 <meta name="description" content="A daily cross-sector news digest built from primary RSS sources.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📰</text></svg>">
 <link rel="stylesheet" href="style.css">
+<!-- Link previews. share/build.mjs draws /share/latest.png at deploy time and
+     makes these URLs absolute; each day also gets its own preview at /d/<date>/. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Daily Digest">
+<meta property="og:title" content="Daily Digest">
+<meta property="og:description" content="Five sectors of news, ranked by how many outlets carried each story. Rebuilt every morning from 71 primary RSS sources.">
+<meta property="og:url" content="/">
+<meta property="og:image" content="/share/latest.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="/share/latest.png">
+<!-- Analytics (Umami Cloud, cookieless). Empty means off; the build fills it in
+     from UMAMI_WEBSITE_ID on production deploys only. -->
+<meta name="umami-website-id" content="">
 </head>
 <body>
 
@@ -25,6 +40,7 @@
       <select id="datePicker" aria-label="Choose a date"></select>
       <button id="nextDay" class="icon-btn" title="Next day" aria-label="Next day">›</button>
       <button id="themeToggle" class="icon-btn" title="Toggle theme" aria-label="Toggle theme">◐</button>
+      <button id="shareDay" class="text-btn" aria-haspopup="dialog">Share</button>
     </div>
   </div>
 
@@ -58,6 +74,26 @@
   </div>
 </dialog>
 
+<!-- share sheet: the day's picture, its link, and the image to download -->
+<dialog id="share" class="picker share" aria-labelledby="shareTitle">
+  <div class="picker-body">
+    <div class="picker-head">
+      <p class="picker-kicker">Share this day</p>
+      <button class="icon-btn" id="shareClose" title="Close" aria-label="Close">✕</button>
+    </div>
+    <h3 id="shareTitle"></h3>
+    <img id="shareImg" class="share-img" alt="" width="1200" height="630">
+    <p class="share-note" id="shareNote">Posts of this link show the picture above.</p>
+    <div class="share-actions">
+      <button id="shareNative" class="share-act primary" hidden>Share…</button>
+      <button id="shareCopy" class="share-act">Copy link</button>
+      <a id="shareDownload" class="share-act" download>Download image</a>
+    </div>
+    <p class="share-status" id="shareStatus" role="status" aria-live="polite"></p>
+  </div>
+</dialog>
+
+<script src="analytics.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
