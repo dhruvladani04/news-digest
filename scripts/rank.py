@@ -201,8 +201,10 @@ def outlet_key(name: str) -> str:
 
 
 def _ascii_lower(text: str) -> str:
-    s = unicodedata.normalize("NFKD", text or "").encode("ascii", "ignore").decode().lower()
-    s = re.sub(r"['’]s\b", "", s)           # possessives
+    # possessives first: the ASCII step below deletes the curly apostrophe,
+    # which turned "Google’s" into "googles"
+    s = re.sub(r"['’]s\b", "", text or "")
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
     return re.sub(r"[^a-z0-9 ]+", " ", s)
 
 
