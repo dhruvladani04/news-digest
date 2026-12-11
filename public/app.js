@@ -122,13 +122,45 @@ function storyCard(item, sectorId, isLead) {
 </a>`;
 }
 
+/* top is a list of headline slots: a story, or a topic's stories in a row
+   (each tagged "topic"). Digests before Dec 2026 have no topics. */
+function slotsOf(sec) {
+  const slots = [];
+  for (const it of sec.top) {
+    const last = slots[slots.length - 1];
+    if (it.topic && last && last[0].topic === it.topic) last.push(it);
+    else slots.push([it]);
+  }
+  return slots;
+}
+
+function topicHtml(sec, stories, isLead) {
+  const t = (sec.topics || []).find((x) => x.id === stories[0].topic) || { label: "", id: stories[0].topic };
+  const restId = `topic-${esc(t.id)}`;
+  const others = stories.length - 1;
+  return `
+<div class="topic s-${esc(sec.id)}">
+  <p class="topic-head"><span class="topic-label">${esc(t.label)}</span>
+    <span class="topic-count">${stories.length} stories</span></p>
+  ${storyCard(stories[0], sec.id, isLead)}
+  <button class="topic-btn" data-topic="${restId}" data-sector="${esc(sec.id)}"
+          aria-expanded="false" aria-controls="${restId}">Show the other ${others}</button>
+  <div class="topic-rest" id="${restId}" hidden>
+    ${stories.slice(1).map((it) => storyCard(it, sec.id, false)).join("")}
+  </div>
+</div>`;
+}
+
 function sectionHtml(sec, i) {
-  const lead = sec.top.slice(0, 3).map((it) => storyCard(it, sec.id, true)).join("");
-  const rest = sec.top.slice(3).map((it) => storyCard(it, sec.id, false)).join("");
+  const slots = slotsOf(sec).map((stories, k) => (
+    stories.length > 1 || stories[0].topic
+      ? topicHtml(sec, stories, k < 3)
+      : storyCard(stories[0], sec.id, k < 3)
+  )).join("");
   const more = (sec.more || []).map((it) => storyCard(it, sec.id, false)).join("");
 
   const body = sec.top.length
-    ? lead + rest
+    ? slots
     : `<div class="empty">No stories cleared the bar for this sector today.</div>`;
 
   const moreBlock = more
@@ -180,6 +212,16 @@ function renderDigest(d) {
 }
 
 function wireSectionEvents() {
+  document.querySelectorAll("[data-topic]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const rest = $(btn.dataset.topic);
+      const open = rest.hidden;
+      rest.hidden = !open;
+      btn.setAttribute("aria-expanded", String(open));
+      btn.textContent = open ? "Show fewer" : `Show the other ${rest.children.length}`;
+      if (open) track("topic_open", { sector: btn.dataset.sector, stories: rest.children.length + 1 });
+    });
+  });
   document.querySelectorAll("[data-more]").forEach((btn) => {
     btn.addEventListener("click", () => {
       const wrap = $(`more-${btn.dataset.more}`);

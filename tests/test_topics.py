@@ -97,6 +97,40 @@ def test_label_keeps_hyphenated_names_whole():
     assert R.topic_label(spider, "spider") == "Spider-Man"
 
 
+def test_label_keeps_the_small_words_inside_a_name():
+    films = [make_item(t) for t in ["'Spider-Man: Brand New Day' hits $2 billion",
+                                    "Brand New Day closes in on Top Gun: Maverick",
+                                    "Why Brand New Day made more than Superman"]]
+    assert R.topic_label(films, "brand") == "Brand New Day"
+
+
+def test_label_keeps_apostrophes_and_does_not_shout():
+    ipo = [make_item(t) for t in ["Five details from Anthropic’s IPO filing",
+                                  "Anthropic’s IPO values it at $300B",
+                                  "What Anthropic’s IPO means for OpenAI"]]
+    assert R.topic_label(ipo, "anthropic") == "Anthropic’s IPO"
+    loud = [make_item(t) for t in ["DOOMSDAY POPCORN BUCKET REVEALED",
+                                   "Doomsday merch shows Doom's base",
+                                   "Doomsday runtime update"]]
+    assert R.topic_label(loud, "doomsday") == "Doomsday"
+    acronym = [make_item(t, sector="finance") for t in ["RBI holds rates", "RBI policy today",
+                                                        "Rupee steady before RBI"]]
+    assert R.topic_label(acronym, "rbi") == "RBI"
+
+
+def test_headline_verbs_do_not_make_a_topic():
+    """'Reveals' is how entertainment headlines are written, not a subject."""
+    ranked = toy_entertainment([
+        "Mister Miracle series reveals first look at Darkseid",
+        "Studio reveals new look at two heroes",
+        "Smallville star reveals revival talks",
+        "Netflix reveals first details on new series",
+        "Director reveals runtime after test screening",
+    ])
+    _, _, topics = R.select_slots(ranked, 4, {}, prefix="entertainment")
+    assert topics == []
+
+
 def test_word_share_counts_headlines_not_repeats():
     share = R.word_share([frozenset({"fed", "rate"}), frozenset({"fed"}),
                           frozenset({"gold"}), frozenset({"oil"})])
@@ -298,3 +332,32 @@ def test_10_dec_rate_hike_topic_is_named_by_its_phrase(embedder):
     _, _, topics = R.select_slots(ranked_sector(day, "finance", embedder), 10,
                                   day_share(day), prefix="finance")
     assert [t["label"] for t in topics if t["size"] >= 5] == ["Rate hike"], topics
+
+
+# ------------------------------------------------------------ digest output
+
+def test_the_digest_records_topics_for_the_dashboard(embedder):
+    """fetch.rank_sectors writes each sector's topics and tags their stories,
+    and nothing internal (_vec, _tokens) leaks into the JSON."""
+    from fetch import rank_sectors
+    day = archived_day("2026-12-09")
+    items = []
+    for sec in day["sectors"]:
+        for it in sec["top"] + sec["more"]:
+            it = {k: v for k, v in it.items() if k not in ("topic", "score", "corroboration", "tags")}
+            it["also_in"] = list(it.get("also_in") or [])
+            it["_tokens"] = R.title_tokens(it["title"])
+            items.append(it)
+
+    sectors, kept = rank_sectors(items, embedder, datetime.fromisoformat(day["generated_at"]))
+
+    finance = next(s for s in sectors if s["id"] == "finance")
+    fed = next(t for t in finance["topics"] if t["label"] == "Fed")
+    tagged = [i for i in finance["top"] if i.get("topic") == fed["id"]]
+    assert len(tagged) == fed["size"] >= 8
+    assert len(slots_of(finance["top"])) == 10
+    assert all("topic" not in i for i in finance["more"])
+    assert all(isinstance(s["topics"], list) for s in sectors)
+    text = json.dumps(sectors, ensure_ascii=False)
+    assert '"_vec"' not in text and '"_tokens"' not in text
+    assert kept == sum(len(s["top"]) + len(s["more"]) for s in sectors)

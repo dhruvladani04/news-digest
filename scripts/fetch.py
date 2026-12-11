@@ -227,6 +227,40 @@ def strip_private(item):
     return {k: v for k, v in item.items() if not k.startswith("_")}
 
 
+def rank_sectors(items, embedder, now_utc):
+    """Dedupe, score and lay out each sector. Returns (sectors, stories kept).
+
+    top holds TOP_N headline slots. A topic -- a pile-up of different stories
+    on one subject, see rank.select_slots -- fills one slot with all its
+    stories, each tagged "topic": <id>, so top can hold more than TOP_N
+    stories; the sector's "topics" lists them as {"id", "label", "size"}."""
+    deduped = {}
+    for sec in SECTORS:
+        pool = [i for i in items if i["sector"] == sec["id"]]
+        deduped[sec["id"]] = R.dedupe(pool, embedder.encode([i["title"] for i in pool]))
+    # how common each word is across the whole day, all sectors
+    share = R.word_share([i["_tokens"] for d in deduped.values() for i in d])
+
+    sectors_out = []
+    kept_total = 0
+    for sec in SECTORS:
+        ranked = R.score_all(deduped[sec["id"]], now_utc)
+        top_items, rest, topics = R.select_slots(ranked, TOP_N, share, prefix=sec["id"])
+        top = [strip_private(i) for i in top_items]
+        more = [strip_private(i) for i in rest[:MORE_N]]
+        kept_total += len(top) + len(more)
+        sectors_out.append({
+            "id": sec["id"],
+            "name": sec["name"],
+            "blurb": sec["blurb"],
+            "count": len(ranked),
+            "top": top,
+            "more": more,
+            "topics": topics,
+        })
+    return sectors_out, kept_total
+
+
 def build(window_hours: int):
     now_utc = datetime.now(timezone.utc)
     now_ist = now_utc.astimezone(IST)
@@ -240,25 +274,7 @@ def build(window_hours: int):
     items = [i for i in items if not R.is_commerce(i["title"])]
 
     embedder = Embedder()
-    sectors_out = []
-    kept_total = 0
-    for sec in SECTORS:
-        pool = [i for i in items if i["sector"] == sec["id"]]
-        vectors = embedder.encode([i["title"] for i in pool])
-        deduped = R.dedupe(pool, vectors)
-        ranked = R.score_all(deduped, now_utc)
-        top_items, rest = R.select_top(ranked, TOP_N)
-        top = [strip_private(i) for i in top_items]
-        more = [strip_private(i) for i in rest[:MORE_N]]
-        kept_total += len(top) + len(more)
-        sectors_out.append({
-            "id": sec["id"],
-            "name": sec["name"],
-            "blurb": sec["blurb"],
-            "count": len(ranked),
-            "top": top,
-            "more": more,
-        })
+    sectors_out, kept_total = rank_sectors(items, embedder, now_utc)
 
     digest = {
         "date": now_ist.strftime("%Y-%m-%d"),
@@ -321,7 +337,8 @@ def main():
     print(f"dedupe          {m['dedupe']}  ({m['commerce_filtered']} coupon/deal pages dropped)",
           file=sys.stderr)
     for s in digest["sectors"]:
-        print(f"  {s['name']:<28} {s['count']:>4} unique", file=sys.stderr)
+        grouped = "".join(f", topic: {t['label']} ({t['size']})" for t in s["topics"])
+        print(f"  {s['name']:<28} {s['count']:>4} unique{grouped}", file=sys.stderr)
     if m["failed_feeds"]:
         print(f"failed          {', '.join(f['feed'] for f in m['failed_feeds'])}",
               file=sys.stderr)

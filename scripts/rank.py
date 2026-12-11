@@ -94,6 +94,9 @@ TOPIC_GENERIC_WORDS = """
     big deal plan game games data model models company companies startup study
     research scientist scientists government president minister country war
     people million billion watch time back set get make
+    reveal reveals revealed confirm confirms confirmed announce announces
+    announced explain explains react reacts return returns drop drops share
+    shares hit hits update updates
 """.split()
 
 # ...and words that only name a sector's own beat. Entertainment is weighted
@@ -636,14 +639,28 @@ def topic_label(members, anchor):
     label = spellings[key].most_common(1)[0][0]
     # Find it as written, with any hyphenated parts ("K-pop", "Spider-Man"):
     # the tokens above split on hyphens and drop one-letter pieces.
-    core = r"\W+".join(re.escape(w) for w in label.split())
+    # up to two small words between a phrase's words ("Brand [New] Day")
+    core = r"(?:\W+[^\W_]+){0,2}?\W+".join(re.escape(w) for w in label.split())
     pattern = rf"(?<![\w-])(?:[^\W_]+-)*{core}(?:-[^\W_]+)*(?![\w-])"
     for m in members:
         hit = re.search(pattern, m["title"], re.I)
-        if hit and (key == anchor or not hit.group(0).islower()):
-            label = re.sub(r"[^\w-]+", " ", hit.group(0))
-            break
+        if not hit or (key != anchor and hit.group(0).islower()):
+            continue
+        written = re.sub(r"[^\w'’-]+", " ", hit.group(0))
+        if _shouted(written):
+            continue        # "DOOMSDAY POPCORN BUCKET": look for a calmer headline
+        label = written
+        break
+    else:
+        if _shouted(label):
+            label = label.title()
     return label[:1].upper() + label[1:]
+
+
+def _shouted(text):
+    """All capitals and longer than an acronym ('RBI', 'NASA' are fine)."""
+    letters = re.sub(r"[^A-Za-z]", "", text)
+    return text.isupper() and len(letters) > 4
 
 
 def _anchor(members, share):
