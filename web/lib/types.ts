@@ -50,3 +50,58 @@ export type Digest = {
   sectors: RawSector[];
   meta?: RawMeta;
 };
+
+/* The day as the site uses it (lib/model.ts). Plain data: built on the server
+   for the static page and in the browser when the day changes. */
+
+export type SectorId = "ai_tech" | "finance" | "geopolitics" | "frontier" | "entertainment";
+
+export type Outlet = { source: string; url: string; title: string };
+
+export type Story = {
+  id: string; // `${sector}-${index in top}`
+  title: string;
+  url: string; // "#" unless http(s)
+  source: string;
+  sector: SectorId;
+  outlets: number; // raw corroboration
+  score: number;
+  published: string | null;
+  summary: string;
+  links: Outlet[]; // the story's own outlet first, then each other outlet once
+  topic: string | null;
+  rank: number; // 1 = best score among shown stories
+  g: number; // 1 for rank 1, 0 for the last
+};
+
+export type Slot =
+  | { kind: "story"; id: string; sector: SectorId; story: Story }
+  | { kind: "topic"; id: string; sector: SectorId; label: string; stories: Story[] };
+
+export type SectorModel = {
+  id: SectorId;
+  name: string;
+  blurb: string;
+  count: number;
+  slots: Slot[];
+  more: Story[];
+};
+
+export type DayMeta = {
+  feedsOk: number;
+  feedsTotal: number;
+  fetched: number;
+  commerce: number;
+  unique: number;
+  published: number;
+  shown: number;
+  failedFeeds: string[];
+};
+
+export type DayModel = {
+  date: string;
+  generatedAt: string;
+  sectors: SectorModel[];
+  loudest: Story | null;
+  meta: DayMeta;
+};
