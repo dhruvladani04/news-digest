@@ -54,6 +54,15 @@ export default function Figure({ state, dispatch, onSelect }: Props) {
   }, []);
 
   useEffect(() => { api.current?.show(state.model); }, [state.model]);
+  // the briefing flies to each stop and home at the end (before the selection effect below)
+  const stop = state.brief ? state.brief.stops[state.brief.i] : null;
+  const flying = useRef<string | null>(null);
+  useEffect(() => {
+    const a = api.current;
+    if (a && stop) a.focus(stop);
+    else if (a && flying.current) a.home();
+    flying.current = stop;
+  }, [stop]);
   useEffect(() => { api.current?.select(sel); }, [sel]);
   // the scene reads its first theme from <html data-theme>; this follows later changes
   useEffect(() => { api.current?.setTheme(state.theme); }, [state.theme]);
@@ -62,7 +71,10 @@ export default function Figure({ state, dispatch, onSelect }: Props) {
   const onKeyDown = (e: React.KeyboardEvent) => {
     if (e.metaKey || e.ctrlKey || e.altKey) return;
     const k = e.key;
-    if (k === "Escape") { e.preventDefault(); onSelect(null, "key"); return; }
+    if (k === "Escape") {
+      if (state.brief) return; // the page's Escape stops the briefing (and counts it)
+      e.preventDefault(); onSelect(null, "key"); return;
+    }
     if (k === "Enter") {
       e.preventDefault();
       // in order of preference (a selector list would return the first in document order)

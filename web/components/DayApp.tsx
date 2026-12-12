@@ -7,6 +7,9 @@ import { useRead } from "@/lib/read";
 import { track } from "@/lib/track";
 import { fetchModel, neighbour } from "@/lib/fetch-day";
 import { longDay, prettyDay } from "@/lib/format";
+import { STOP_MS, briefStops } from "@/lib/brief";
+import { SECTOR_SHORT } from "@/lib/encoding";
+import BriefControls from "./BriefControls";
 import Masthead from "./Masthead";
 import Legend from "./Legend";
 import Rail from "./Rail";
@@ -59,6 +62,9 @@ export default function DayApp({ initial, dates }: Props) {
   useEffect(() => { shown.current = model.date; }, [model.date]);
   const ask = useRef(0); // the latest day request; older answers are dropped
   const lastKey = useRef(0);
+  const b = state.brief;
+  const briefLeft = useRef(STOP_MS); // time left on the current stop
+  const briefT0 = useRef(0); // when the current stop's timer started
 
   // the layout's inline script already applied the saved theme; adopt it
   useEffect(() => {
@@ -142,6 +148,45 @@ export default function DayApp({ initial, dates }: Props) {
     addEventListener("popstate", onPop);
     return () => removeEventListener("popstate", onPop);
   }, [goDay, state.dates]);
+  /* the briefing: the five biggest stories, eight seconds each */
+  const startBrief = () => {
+    if (b) { stopBrief(); return; }
+    const stops = briefStops(model);
+    if (!stops.length) return;
+    briefLeft.current = STOP_MS;
+    dispatch({ type: "brief", op: "start", stops });
+    track("briefing_start");
+    document.querySelector(".sky")?.scrollIntoView({ behavior: reduced() ? "auto" : "smooth" });
+  };
+  const stopBrief = () => {
+    if (!b) return;
+    track("briefing_stop", { at: b.i + 1 });
+    dispatch({ type: "brief", op: "stop" });
+  };
+  const nextStop = () => {
+    if (!b) return;
+    if (b.i + 1 >= b.stops.length) track("briefing_complete");
+    briefLeft.current = STOP_MS;
+    dispatch({ type: "brief", op: "next" });
+  };
+  const pauseBrief = () => {
+    if (!b) return;
+    if (b.paused) { dispatch({ type: "brief", op: "resume" }); return; }
+    briefLeft.current = Math.max(300, briefLeft.current - (Date.now() - briefT0.current));
+    dispatch({ type: "brief", op: "pause" });
+  };
+  const advance = useRef(nextStop);
+  useEffect(() => { advance.current = nextStop; });
+  const briefOn = !!b, briefAt = b?.i ?? -1, briefHeld = b?.paused ?? false;
+  useEffect(() => {
+    if (!briefOn || briefHeld) return;
+    briefT0.current = Date.now();
+    const id = setTimeout(() => advance.current(), briefLeft.current);
+    return () => clearTimeout(id);
+  }, [briefOn, briefAt, briefHeld]);
+  const stopSlot = b ? b.stops[b.i] : null;
+  const stopSector = stopSlot ? model.sectors.find((s) => s.slots.some((sl) => sl.id === stopSlot))?.id : undefined;
+
   // page keys: ← older, → newer, T theme, J/K through the story rows. Not in text
   // fields or while a dialog is open; the landscape handles its own arrows.
   useEffect(() => {
@@ -151,6 +196,8 @@ export default function DayApp({ initial, dates }: Props) {
       if (document.querySelector("dialog[open]") || t.closest?.("input, textarea, select, [contenteditable]")) return;
       const k = e.key;
       if (k === "t" || k === "T") { toggleTheme(); return; }
+      if (k === "p" || k === "P") { startBrief(); return; }
+      if (k === "Escape" && b) { e.preventDefault(); stopBrief(); return; }
       if (k === "j" || k === "k") {
         const rows = [...document.querySelectorAll<HTMLElement>("#list .row h3 a, #list .topic-toggle")].filter((x) => x.offsetParent);
         const at = rows.indexOf(document.activeElement as HTMLElement);
@@ -201,10 +248,28 @@ export default function DayApp({ initial, dates }: Props) {
               <ThemeButton theme={theme} onToggle={toggleTheme} />
               <button type="button" className="ed" id="shareDay" onClick={share}>Share</button>
             </>}
-          />
+          >
+            <button type="button" className="ed play" id="play" onClick={startBrief}>
+              {b ? (
+                <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect x="2.5" y="2.5" width="9" height="9" rx="1.5" fill="currentColor" /></svg>
+              ) : (
+                <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor" /></svg>
+              )}
+              <span>{b ? "Stop the briefing" : "Play the briefing"}</span>
+            </button>
+          </Masthead>
           <Figure state={state} dispatch={dispatch} onSelect={select} />
           <Legend topics={hasTopics} />
-          <Probe model={model} slotId={sel} onOpen={(s) => open(s, "probe")} onPick={pick} onJump={jumpTo} />
+          <Probe model={model} slotId={sel} onOpen={(s) => open(s, "probe")} onPick={pick} onJump={jumpTo}
+            paused={b?.paused}
+            head={b && stopSector ? `Briefing, story ${b.i + 1} of ${b.stops.length}, ${SECTOR_SHORT[stopSector]}` : undefined}
+            actions={b ? <BriefControls last={b.i + 1 >= b.stops.length} paused={b.paused} onPause={pauseBrief} onNext={nextStop} onStop={stopBrief} /> : undefined}>
+            {b ? (
+              <div className="prog" aria-hidden="true">
+                {b.stops.map((id, k) => <i key={id} className={k < b.i ? "done" : k === b.i ? "now" : ""} />)}
+              </div>
+            ) : null}
+          </Probe>
         </div>
       </div>
       <div className="wrap">

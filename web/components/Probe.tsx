@@ -11,15 +11,17 @@ type Props = {
   onJump(slotId: string, storyId?: string): void;
   children?: React.ReactNode; // briefing progress and controls (Task 11)
   head?: string; // overrides the kicker (the briefing)
-  actions?: React.ReactNode; // replaces the default actions (the briefing)
+  actions?: React.ReactNode; // replaces the secondary actions (the briefing); Read stays
+  paused?: boolean; // the briefing is paused: its progress bar holds
 };
 
 /** The panel that describes the selected column. */
-export default function Probe({ model, slotId, onOpen, onPick, onJump, children, head, actions }: Props) {
+export default function Probe({ model, slotId, onOpen, onPick, onJump, children, head, actions, paused }: Props) {
+  const held = paused ? " paused" : "";
   const slot = slotId ? model.sectors.flatMap((s) => s.slots).find((s) => s.id === slotId) ?? null : null;
   if (slot?.kind === "topic") {
     return (
-      <aside className={`probe s-${slot.sector}`} id="probe" aria-live="polite">
+      <aside className={`probe s-${slot.sector}${held}`} id="probe" aria-live="polite">
         {children}
         <p className="pk"><i />{head ?? `Topic in ${SECTOR_SHORT[slot.sector]}`}</p>
         <h2>{slot.label}</h2>
@@ -45,7 +47,7 @@ export default function Probe({ model, slotId, onOpen, onPick, onJump, children,
   const link = live ? { href: story.url, target: "_blank", rel: "noopener noreferrer" } : { href: "#", "aria-disabled": true };
   const target = slot?.id ?? model.loudestSlot ?? story.id;
   return (
-    <aside className={`probe s-${story.sector}`} id="probe" aria-live="polite">
+    <aside className={`probe s-${story.sector}${held}`} id="probe" aria-live="polite">
       {children}
       <p className="pk"><i />{head ?? `${slot ? "" : "Loudest today in "}${SECTOR_SHORT[story.sector]}`}</p>
       <h2><a {...link} onClick={(e) => (live ? onOpen(story) : e.preventDefault())}>{story.title}</a></h2>
@@ -53,9 +55,9 @@ export default function Probe({ model, slotId, onOpen, onPick, onJump, children,
         {story.source}{others ? ` and ${plural(others, "other outlet")}` : " only"}. Ranks {ord(story.rank)} of {total} on the digest&apos;s score.
       </p>
       <div className="acts">
+        {live ? <a className="btn go read" {...link} onClick={() => onOpen(story)}>Read at {story.source}</a> : null}
         {actions ?? (
           <>
-            {live ? <a className="btn go read" {...link} onClick={() => onOpen(story)}>Read at {story.source}</a> : null}
             {story.links.length > 1 ? <button type="button" className="btn" onClick={() => onPick(story)}>Choose outlet</button> : null}
             <button type="button" className="btn" onClick={() => onJump(target, story.id)}>Show in list</button>
           </>
