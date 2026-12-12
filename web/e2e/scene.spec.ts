@@ -6,6 +6,9 @@ test.use({
   reducedMotion: "reduce",
 });
 
+// software WebGL renders a few frames a second; these tests wait on it
+test.describe.configure({ timeout: 90_000 });
+
 // window.__landscape (the SceneApi) is declared in components/Figure.tsx; exposed when NEXT_PUBLIC_E2E=1
 
 const errors: string[] = [];
