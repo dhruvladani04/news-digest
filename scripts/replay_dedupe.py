@@ -9,6 +9,7 @@ that were shown. Use it after touching a knob in rank.py:
 
     python scripts/replay_dedupe.py 2026-11-10 2026-12-07
     python scripts/replay_dedupe.py --all --summary
+    python scripts/replay_dedupe.py --all --topics     # topic grouping only
 """
 
 import argparse
@@ -42,13 +43,15 @@ def load_items(sector):
 def replay_day(path, embedder):
     d = json.loads(path.read_text(encoding="utf-8"))
     now = datetime.fromisoformat(d["generated_at"])
+    share = R.word_share([R.title_tokens(i["title"])
+                          for s in d["sectors"] for i in s["top"] + s["more"]])
     out = []
     for sec in d["sectors"]:
         items = load_items(sec)
         vecs = embedder.encode([i["title"] for i in items])
         ranked = R.score_all(R.dedupe(items, vecs), now)
-        top, _ = R.select_top(ranked, TOP_N)
-        out.append((sec, ranked, top))
+        top, _, topics = R.select_slots(ranked, TOP_N, share, prefix=sec["id"])
+        out.append((sec, ranked, top, topics))
     return d, out
 
 
@@ -57,20 +60,29 @@ def main():
     ap.add_argument("dates", nargs="*")
     ap.add_argument("--all", action="store_true")
     ap.add_argument("--summary", action="store_true", help="one line per day/sector")
+    ap.add_argument("--topics", action="store_true", help="only the topics, with their stories")
     args = ap.parse_args()
 
     paths = sorted(DATA.glob("20??-??-??.json")) if args.all else [DATA / f"{d}.json" for d in args.dates]
     emb = Embedder()
     for p in paths:
         d, sectors = replay_day(p, emb)
-        for sec, ranked, top in sectors:
+        for sec, ranked, top, topics in sectors:
+            if args.topics:
+                for t in topics:
+                    print(f"\n{d['date']}  {sec['name']}: {t['label']} ({t['size']} stories)")
+                    for it in top:
+                        if it.get("topic") == t["id"]:
+                            print(f"    {it['title'][:96]}")
+                continue
             if args.summary:
                 print(f"{d['date']}  {sec['name']:<28} {len(sec['top'] + sec['more']):>3} stored -> "
                       f"{len(ranked):>3} stories, top shows {len(top)}")
                 continue
             print(f"\n## {d['date']} · {sec['name']}  (was {len(sec['top'])} cards, now {len(top)} distinct stories)")
             for it in top:
-                print(f"  {it['score']:5.1f}  {it['title'][:88]}  [{it['corroboration']} outlets]")
+                topic = f"  <{it['topic']}>" if it.get("topic") else ""
+                print(f"  {it['score']:5.1f}  {it['title'][:88]}  [{it['corroboration']} outlets]{topic}")
     return 0
 
 

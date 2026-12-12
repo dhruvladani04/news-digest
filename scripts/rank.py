@@ -64,6 +64,53 @@ MERGE_WORDS_ONLY = 0.55
 DIVERSITY_EMB = 0.60
 DIVERSITY_WORDS = 0.50        # fallback without embeddings
 
+# ------------------------------------------------------------------ topic knobs
+#
+# A topic is several *different* stories about one subject -- on 9 Dec 2026
+# seven of Finance's ten slots were markets waiting for the Fed, each a
+# distinct article, none close enough to count as the same story. A topic
+# takes one headline slot and keeps all its stories inside it.
+#
+# Headline embeddings group by subject but also by format ("X releases
+# trailer" sits near "Y releases trailer" whatever X and Y are), so a group
+# is only a topic if most of its headlines share a specific word: "Fed",
+# "Nvidia", "Doomsday". Read on the Aug-Dec 2026 archive; see select_slots.
+
+TOPIC_LINK = 0.35             # average similarity at which groups join
+TOPIC_MIN = 3                 # stories in a topic, at least
+TOPIC_ANCHOR_SHARE = 0.6      # the shared word is in this share of them (and 3+)
+TOPIC_DAY_CAP = 0.12          # ...and in at most this share of the whole day
+TOPIC_LOOSE_MEMBER = 0.40     # a story without the word stays only this close
+TOPIC_ATTACH = 0.28           # a left-out story with the word joins this close
+TOPIC_POOL = 35               # candidates considered: the stories a sector shows
+
+# Words that say what kind of story it is, or which sector, not what it is
+# about. They cannot hold a topic together.
+TOPIC_GENERIC_WORDS = """
+    trailer teaser clip first look official release date season episode series
+    show movie film review interview box office star cast studio studios
+    ai tech stock stocks market markets share shares price prices
+    investor investors rate rates us uk world global year week day top best
+    big deal plan game games data model models company companies startup study
+    research scientist scientists government president minister country war
+    people million billion watch time back set get make
+    reveal reveals revealed confirm confirms confirmed announce announces
+    announced explain explains react reacts return returns drop drops share
+    shares hit hits update updates
+""".split()
+
+# ...and words that only name a sector's own beat. Entertainment is weighted
+# to Marvel and DC on purpose (KEYWORD_BOOSTS), so a run of different James
+# Gunn stories keeps its slots; one film's coverage ("Doomsday") still groups.
+TOPIC_SECTOR_WORDS = {
+    "entertainment": """
+        marvel mcu avengers spider man men deadpool thor loki fantastic four
+        doctor strange wakanda daredevil punisher kevin feige dc dcu dceu comics
+        universe batman superman wonder woman joker justice league james gunn
+        peter safran aquaman flash peacemaker supergirl lantern lanterns
+    """.split(),
+}
+
 STOPWORDS = {
     "a", "an", "the", "and", "or", "but", "of", "in", "on", "at", "to", "for",
     "with", "from", "by", "as", "is", "are", "was", "were", "be", "been", "it",
@@ -201,8 +248,10 @@ def outlet_key(name: str) -> str:
 
 
 def _ascii_lower(text: str) -> str:
-    s = unicodedata.normalize("NFKD", text or "").encode("ascii", "ignore").decode().lower()
-    s = re.sub(r"['’]s\b", "", s)           # possessives
+    # possessives first: the ASCII step below deletes the curly apostrophe,
+    # which turned "Google’s" into "googles"
+    s = re.sub(r"['’]s\b", "", text or "")
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
     return re.sub(r"[^a-z0-9 ]+", " ", s)
 
 
@@ -533,3 +582,235 @@ def _too_close(a, b, have_vecs, idf):
     if have_vecs:
         return float(a["_vec"] @ b["_vec"]) >= DIVERSITY_EMB
     return word_overlap(a["_tokens"], b["_tokens"], idf) >= DIVERSITY_WORDS
+
+
+# ----------------------------------------------------------------------- topics
+
+def _stems(words):
+    return frozenset(_stem(_ascii_lower(w).strip()) for w in words)
+
+
+TOPIC_GENERIC = _stems(TOPIC_GENERIC_WORDS)
+TOPIC_SECTOR = {sector: _stems(words) for sector, words in TOPIC_SECTOR_WORDS.items()}
+
+
+def word_share(token_sets):
+    """Share of headlines each word appears in. Pass every story of the day,
+    all sectors: a word in one headline of eight ('Trump' most days) is too
+    common to name a topic."""
+    n = len(token_sets)
+    counts = Counter(t for ts in token_sets for t in ts)
+    return {t: c / n for t, c in counts.items()} if n else {}
+
+
+def _words(title):
+    """A headline's content words in order, as (token, word as written)."""
+    out = []
+    for w in re.findall(r"[^\W_]+", re.sub(r"['’]s\b", "", title or "")):
+        t = _ascii_lower(w).strip()
+        if len(t) >= 2 and " " not in t and t not in STOPWORDS and not t.isdigit():
+            out.append((_stem(t), w))
+    return out
+
+
+def topic_label(members, anchor):
+    """The shared word, or the two-word phrase it sits in when most of the
+    headlines use that phrase ('Rate hike', 'James Gunn'), in the spelling
+    the headlines use most (ties: the best-ranked headline's)."""
+    need = max(TOPIC_MIN, math.ceil(TOPIC_ANCHOR_SHARE * len(members)))
+    phrases = Counter()
+    spellings = {}       # key -> Counter of how it is written
+    for m in members:
+        words = _words(m["title"])
+        seen = set()
+        for (a, wa), (b, wb) in zip(words, words[1:]):
+            if anchor in (a, b) and a != b and (a, b) not in seen:
+                seen.add((a, b))
+                phrases[(a, b)] += 1
+                spellings.setdefault((a, b), Counter())[f"{wa} {wb}".lower()] += 1
+        for t, w in words:
+            if t == anchor:
+                spellings.setdefault(anchor, Counter())[w] += 1
+    best = max(phrases.items(), key=lambda kv: kv[1], default=(None, 0))
+    key = best[0] if best[1] >= need else anchor
+    if key not in spellings:
+        return anchor
+    # Counter.most_common keeps first-seen order on ties: the best-ranked headline
+    label = spellings[key].most_common(1)[0][0]
+    # Find it as written, with any hyphenated parts ("K-pop", "Spider-Man"):
+    # the tokens above split on hyphens and drop one-letter pieces.
+    # up to two small words between a phrase's words ("Brand [New] Day")
+    core = r"(?:\W+[^\W_]+){0,2}?\W+".join(re.escape(w) for w in label.split())
+    pattern = rf"(?<![\w-])(?:[^\W_]+-)*{core}(?:-[^\W_]+)*(?![\w-])"
+    for m in members:
+        hit = re.search(pattern, m["title"], re.I)
+        if not hit or (key != anchor and hit.group(0).islower()):
+            continue
+        written = re.sub(r"[^\w'’-]+", " ", hit.group(0))
+        if _shouted(written):
+            continue        # "DOOMSDAY POPCORN BUCKET": look for a calmer headline
+        label = written
+        break
+    else:
+        if _shouted(label):
+            label = label.title()
+    return label[:1].upper() + label[1:]
+
+
+def _shouted(text):
+    """All capitals and longer than an acronym ('RBI', 'NASA' are fine)."""
+    letters = re.sub(r"[^A-Za-z]", "", text)
+    return text.isupper() and len(letters) > 4
+
+
+def _anchor(members, share):
+    """The specific word most of a group's headlines share, or None."""
+    need = max(TOPIC_MIN, math.ceil(TOPIC_ANCHOR_SHARE * len(members)))
+    counts = Counter(t for m in members for t in m["_tokens"])
+    beat = TOPIC_SECTOR.get(members[0].get("sector"), frozenset())
+    ok = [(c, -share.get(t, 0.0), t) for t, c in counts.items()
+          if c >= need and t not in TOPIC_GENERIC and t not in beat
+          and share.get(t, 0.0) <= TOPIC_DAY_CAP]
+    if not ok:
+        return None
+    # most headlines first, then the rarer word across the day, then a stable order
+    return min(ok, key=lambda x: (-x[0], -x[1], x[2]))[2]
+
+
+def _average_link(sims, threshold):
+    groups = [[i] for i in range(len(sims))]
+    while len(groups) > 1:
+        best, pair = threshold, None
+        for a in range(len(groups)):
+            for b in range(a + 1, len(groups)):
+                s = float(sims[groups[a]][:, groups[b]].mean())
+                if s >= best:
+                    best, pair = s, (a, b)
+        if pair is None:
+            break
+        a, b = pair
+        groups[a] += groups.pop(b)
+    return groups
+
+
+def find_topics(candidates, share):
+    """
+    Topics among candidates (stories in score order, each with _vec): groups
+    of TOPIC_MIN+ stories that are about one subject.
+
+    1. Average-linkage clustering of headline embeddings at TOPIC_LINK.
+    2. A group needs a specific word in most of its headlines (_anchor); a
+       group without one is a format ("...trailer") or a sector ("AI ...")
+       and is dropped. Stories in it without the word must be close to the
+       rest (TOPIC_LOOSE_MEMBER) or leave.
+    3. Stories left over that do carry a topic's word join it if they are
+       reasonably close (TOPIC_ATTACH): "India bonds bolted in place as Fed
+       decision looms" is a Fed story worded unlike the others.
+
+    Returns lists of members in score order, best-ranked topic first, each
+    with its anchor word as the list's .anchor attribute (see _Topic).
+    """
+    if len(candidates) < TOPIC_MIN:
+        return []
+    import numpy as np
+    vecs = np.stack([c["_vec"] for c in candidates])
+    sims = vecs @ vecs.T
+
+    topics = []
+    for group in _average_link(sims, TOPIC_LINK):
+        if len(group) < TOPIC_MIN:
+            continue
+        anchor = _anchor([candidates[i] for i in group], share)
+        if anchor is None:
+            continue
+        with_word = [i for i in group if anchor in candidates[i]["_tokens"]]
+        kept = [i for i in group if i in with_word or
+                float(sims[i, [j for j in with_word if j != i]].mean()) >= TOPIC_LOOSE_MEMBER]
+        if len(kept) >= TOPIC_MIN:
+            topics.append(_Topic(anchor, kept))
+
+    taken = {i for t in topics for i in t}
+    for i in range(len(candidates)):
+        if i in taken:
+            continue
+        fits = [(float(sims[i, t].mean()), k) for k, t in enumerate(topics)
+                if t.anchor in candidates[i]["_tokens"]]
+        best = max(fits, default=(0.0, None))
+        if best[0] >= TOPIC_ATTACH:
+            topics[best[1]].append(i)
+
+    out = []
+    for t in sorted(topics, key=min):
+        members = _Topic(t.anchor, [candidates[i] for i in sorted(t)])
+        out.append(members)
+    return out
+
+
+class _Topic(list):
+    """A list of members that remembers the word holding it together."""
+    def __init__(self, anchor, members):
+        super().__init__(members)
+        self.anchor = anchor
+
+
+def distinct_stories(ranked):
+    """Stories in score order, skipping any too close to one already kept:
+    the candidates for headline slots (see select_top)."""
+    out = []
+    for it in ranked:
+        if not any(_too_close(it, d, True, None) for d in out):
+            out.append(it)
+    return out
+
+
+def select_slots(ranked, n, share, prefix="topic"):
+    """
+    Fill n headline slots like select_top, except that a pile-up -- a topic
+    (find_topics) with TOPIC_MIN+ stories among the n that would be shown --
+    takes one slot, where its best story ranks, and brings all its stories
+    with it. That frees the slots it used to fill for other news.
+
+    Returns (top, rest, topics):
+      top    : stories in slot order; a topic's members are consecutive and
+               carry "topic": its id
+      rest   : everything else, in score order -- nothing is dropped
+      topics : [{"id", "label", "size"}] for the topics that got a slot
+
+    Without embeddings there are no topics, and the result is select_top's.
+    """
+    if not ranked or not all("_vec" in it for it in ranked):
+        top, rest = select_top(ranked, n)
+        return top, rest, []
+
+    distinct = distinct_stories(ranked)
+    # Only a pile-up becomes a topic: TOPIC_MIN+ of its stories would have
+    # filled headline slots on their own. Three unrelated OpenAI stories spread
+    # down the page are news, not a pile-up, and stay as they are.
+    would_show = {id(it) for it in distinct[:n]}
+    groups = [g for g in find_topics(distinct[:TOPIC_POOL], share)
+              if sum(id(m) in would_show for m in g) >= TOPIC_MIN]
+    group_of = {id(m): k for k, g in enumerate(groups) for m in g}
+
+    slots, placed = [], set()
+    for it in distinct:
+        if len(slots) >= n:
+            break
+        k = group_of.get(id(it))
+        if k is None:
+            slots.append([it])
+        elif k not in placed:
+            placed.add(k)
+            slots.append(groups[k])
+
+    topics = []
+    for slot in slots:
+        if isinstance(slot, _Topic):
+            tid = f"{prefix}-{len(topics) + 1}"
+            for m in slot:
+                m["topic"] = tid
+            topics.append({"id": tid, "label": topic_label(slot, slot.anchor), "size": len(slot)})
+
+    top = [it for slot in slots for it in slot]
+    shown = {id(it) for it in top}
+    rest = [it for it in ranked if id(it) not in shown]
+    return top, rest, topics

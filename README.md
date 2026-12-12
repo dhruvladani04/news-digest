@@ -293,6 +293,39 @@ single viral item cannot bury everything else.
 reporting — lower `CORROBORATION_BONUS` in `rank.py`. All the knobs sit at the
 top of that file, deliberately.
 
+### Topics
+
+On 9 Dec 2026 seven of Finance's ten headline slots were markets waiting for the
+Fed: different articles from different desks, none close enough to merge as one
+story, together crowding out everything else. `select_slots` now gives such a
+pile-up **one slot**, where its best story ranks, with all its stories inside;
+the dashboard shows the best one and "Show the other 9". The freed slots go to
+other news (that morning: a Houthi strike on Riyadh, Spotify layoffs).
+
+A group of stories is a topic when all three hold:
+
+| Rule | Why |
+|---|---|
+| Headline embeddings cluster at ≥ 0.35 average similarity | subject, loosely |
+| 60%+ of the headlines share a specific word, in ≤ 12% of the day's headlines | embeddings also cluster by format: five unrelated trailers look alike to them. "Trailer", "stocks", "AI", "reveals" — and in Entertainment the Marvel/DC names, which are weighted up on purpose — cannot hold a topic |
+| 3+ of its stories would have been shown anyway | it is a pile-up. Three unrelated OpenAI stories spread down the page stay as they are |
+
+Stories without the shared word must stay close to the rest (≥ 0.40), and
+stories with it that the clustering missed join at ≥ 0.28. The label is the
+shared word or phrase as the headlines write it: "Fed", "Rate hike", "K-pop".
+
+Across the Aug–Dec 2026 archive (126 days) this makes 146 topics, about one
+sector-day in four: mostly Finance (65: "Fed", "Rate hike", "RBI", "Oil"), then
+AI & Tech (35), Geopolitics (30), Entertainment (10, single films such as
+"Brand New Day") and Science (6).
+Known miss: "Investors bet on higher interest rates into 2029" is a Fed story
+that never says Fed, and is no closer to the others than unrelated news is.
+To see what the rules do after changing a knob:
+
+```bash
+python scripts/replay_dedupe.py --all --topics
+```
+
 ---
 
 ## Fetching against hostile networks
@@ -449,8 +482,12 @@ data/
       "name": "Entertainment",
       "blurb": "Film, television and the comic-book universes",
       "count": 47,                    // unique stories after dedupe
-      "top":  [ /* 10 Story objects */ ],
-      "more": [ /* next 25 */ ]
+      "top":  [ /* 10 headline slots: Story objects; a topic's stories
+                   sit together in one slot, so top can hold more than 10 */ ],
+      "more": [ /* next 25 */ ],
+      "topics": [                     // pile-ups grouped into one slot; [] most days
+        { "id": "finance-1", "label": "Fed", "size": 10 }
+      ]                               // absent in digests before Dec 2026
     }
   ],
   "meta": {
@@ -489,6 +526,7 @@ data/
       "title": "…" }                          // (those cards open directly)
   ],
   "corroboration": 3,                         // 1 + len(also_in)
+  "topic": "finance-1",                       // only on a topic's stories, all in top
   "tags": ["Marvel"],
   "score": 29.07
 }

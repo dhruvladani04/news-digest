@@ -99,3 +99,20 @@ test("the renderer turns the SVG into a PNG with the bundled font", () => {
   assert.equal(png.readUInt32BE(16), 1200);
   assert.equal(png.readUInt32BE(20), 630);
 });
+
+test("a topic is drawn as a cluster of its best 3 inside one slot, and every slot is drawn", () => {
+  const fed = [1, 2, 3, 4].map((k) => story(`Fed story ${k}`, 2, 30 - k, { topic: "finance-1" }));
+  const singles = Array.from({ length: 9 }, (_, k) => story(`Single ${k}`, 1, 10 - k));
+  const d = digest();
+  d.sectors[1] = { id: "finance", name: "Finance", top: [...fed, ...singles],
+                   topics: [{ id: "finance-1", label: "Fed", size: 4 }] };
+  const svg = shareSvg(d);
+  const bars = [...svg.matchAll(/<rect x="([\d.]+)" y="[\d.]+" width="([\d.]+)" height="[\d.]+" rx="2" fill="#00C48C" fill-opacity/g)]
+    .map((m) => ({ x: Number(m[1]), w: Number(m[2]) }));
+  assert.equal(bars.length, 12, "the topic's best 3 + 9 single stories");
+  const [a, b, c] = bars;
+  assert.ok(a.w >= 3, "each topic column stays visible");
+  assert.ok(a.w < bars[3].w, "topic columns are thinner than a single story's");
+  assert.ok(c.x + c.w <= bars[3].x, "the cluster fits in the first slot");
+  assert.ok(b.x > a.x);
+});

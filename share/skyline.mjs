@@ -22,7 +22,8 @@ const FONT = "Schibsted Grotesk";
 const PAD = 64;
 const SKY_TOP = 340;   // tallest column reaches here
 const SKY_BASE = 566;  // ground line
-const SLOTS = 10;      // columns per sector block (the digest's top 10)
+const SLOTS = 10;      // headline slots per sector block (the digest's top 10)
+const CLUSTER = 3;     // columns drawn for a topic's slot
 
 /* height and glow follow the prototype exactly, so the image matches the page */
 export const heightOf = (outlets) => 0.42 + 1.15 * Math.log2(Math.max(1, outlets || 1));
@@ -97,6 +98,23 @@ const n = (x) => Number(x || 0).toLocaleString("en-GB");
 const plural = (k, word) => `${n(k)} ${word}${k === 1 ? "" : "s"}`;
 const f1 = (x) => x.toFixed(1);
 
+/* A sector's top as headline slots: a story, or a topic's stories (tagged
+   "topic", consecutive), which share one slot as a cluster of thin columns. */
+function slotted(top) {
+  const slots = [];
+  for (const it of top) {
+    const last = slots[slots.length - 1];
+    if (it.topic && last && last[0].topic === it.topic) last.push(it);
+    else slots.push([it]);
+  }
+  // A topic draws its best CLUSTER stories (top is in score order); twelve
+  // columns in one slot would be hairlines.
+  return slots.slice(0, SLOTS).flatMap((members, slot) => {
+    const shown = members.slice(0, CLUSTER);
+    return shown.map((it, k) => ({ it, slot, k, of: shown.length }));
+  });
+}
+
 /* What the image says, separate from how it is drawn: the build also uses it
    for the link preview's title and description. */
 export function summarize(digest) {
@@ -104,11 +122,12 @@ export function summarize(digest) {
     id: s.id,
     name: SECTORS[s.id]?.name || s.name || s.id,
     color: SECTORS[s.id]?.color || FALLBACK_COLOR,
-    items: (s.top || []).slice(0, SLOTS).map((it) => ({
+    items: slotted(s.top || []).map(({ it, slot, k, of }) => ({
       title: clean(it.title),
       source: it.source,
       outlets: Math.max(1, it.corroboration || 1),
       score: Number(it.score) || 0,
+      slot, k, of,
     })),
   }));
 
@@ -183,22 +202,24 @@ function skyline(sum) {
   let labels = "";
   sum.sectors.forEach((s, si) => {
     const gx = PAD + si * (gw + gap);
-    s.items.forEach((it, i) => {
+    s.items.forEach((it) => {
       const h = Math.max(4, (heightOf(it.outlets) / maxH) * (SKY_BASE - SKY_TOP));
-      const x = gx + i * slot + (slot - bar) / 2;
+      // a topic's stories split their slot's column into thinner ones
+      const w = it.of > 1 ? bar / it.of - 1 : bar;
+      const x = gx + it.slot * slot + (slot - bar) / 2 + it.k * (bar / it.of);
       const y = SKY_BASE - h;
       const lit = glowOf(it.g);
       const op = 0.62 + 0.38 * it.g;
-      bars += `<rect x="${f1(x)}" y="${f1(y)}" width="${f1(bar)}" height="${f1(h)}" rx="2" fill="${s.color}" fill-opacity="${op.toFixed(2)}"/>`;
-      bars += `<rect x="${f1(x)}" y="${f1(y)}" width="${f1(bar)}" height="${f1(h)}" rx="2" fill="url(#shade)"/>`;
+      bars += `<rect x="${f1(x)}" y="${f1(y)}" width="${f1(w)}" height="${f1(h)}" rx="2" fill="${s.color}" fill-opacity="${op.toFixed(2)}"/>`;
+      bars += `<rect x="${f1(x)}" y="${f1(y)}" width="${f1(w)}" height="${f1(h)}" rx="2" fill="url(#shade)"/>`;
       if (lit > 0.05) {
-        lids += `<rect x="${f1(x)}" y="${f1(y - 4)}" width="${f1(bar)}" height="5" rx="1.5" fill="${LID}" fill-opacity="${lit.toFixed(2)}"/>`;
+        lids += `<rect x="${f1(x)}" y="${f1(y - 4)}" width="${f1(w)}" height="5" rx="1.5" fill="${LID}" fill-opacity="${lit.toFixed(2)}"/>`;
       }
       if (lit > 0.6) {
-        halos += `<circle cx="${f1(x + bar / 2)}" cy="${f1(y - 2)}" r="${f1(bar * 1.7)}" fill="url(#halo)" opacity="${lit.toFixed(2)}"/>`;
+        halos += `<circle cx="${f1(x + w / 2)}" cy="${f1(y - 2)}" r="${f1(bar * 1.7)}" fill="url(#halo)" opacity="${lit.toFixed(2)}"/>`;
       }
       if (it === sum.loudest) {
-        labels += `<text x="${f1(x + bar / 2)}" y="${f1(y - 14)}" text-anchor="middle" font-size="22" font-weight="800" fill="#FFE1A0">${it.outlets}</text>`;
+        labels += `<text x="${f1(x + w / 2)}" y="${f1(y - 14)}" text-anchor="middle" font-size="22" font-weight="800" fill="#FFE1A0">${it.outlets}</text>`;
       }
     });
     const name = esc(s.name);

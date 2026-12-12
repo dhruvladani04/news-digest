@@ -49,6 +49,14 @@ def test_tokens_keep_short_names_and_drop_numbers():
     assert "12" not in toks and "13" not in toks
 
 
+def test_curly_and_straight_possessives_give_the_same_word():
+    """'Google’s' (curly apostrophe, as most feeds write it) used to become
+    'googl', so it never matched 'Google' in another headline."""
+    assert R.title_tokens("I wore Google’s new AI glasses") \
+        == R.title_tokens("I wore Google's new AI glasses")
+    assert "google" in R.title_tokens("I wore Google’s new AI glasses")
+
+
 def test_outlet_aliases_collapse_spellings():
     assert R.outlet_key("The Hollywood Reporter") == R.outlet_key("Hollywood Reporter")
     assert R.outlet_key("/Film") == R.outlet_key("SlashFilm")
