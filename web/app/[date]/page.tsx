@@ -1,5 +1,6 @@
-import DayPlaceholder from "@/components/DayPlaceholder";
+import DayApp from "@/components/DayApp";
 import { listDates, loadDigest } from "@/lib/data";
+import { buildModel } from "@/lib/model";
 
 export const dynamicParams = false;
 
@@ -9,5 +10,5 @@ export function generateStaticParams() {
 
 export default async function DayPage(props: PageProps<"/[date]">) {
   const { date } = await props.params;
-  return <DayPlaceholder digest={loadDigest(date)} />;
+  return <DayApp initial={buildModel(loadDigest(date))} dates={listDates()} />;
 }
