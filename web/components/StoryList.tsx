@@ -9,9 +9,10 @@ type Props = {
   onOpen(story: Story): void;
   onPick?(story: Story): void;
   onTopic?(label: string, open: boolean): void;
+  onMore?(sector: string): void;
 };
 
-export default function StoryList({ model, read, onOpen, onPick, onTopic }: Props) {
+export default function StoryList({ model, read, onOpen, onPick, onTopic, onMore }: Props) {
   const g = model.generatedAt;
   return (
     <main id="list">
@@ -32,7 +33,7 @@ export default function StoryList({ model, read, onOpen, onPick, onTopic }: Prop
             ),
           )}
           {s.more.length ? (
-            <details className="more">
+            <details className="more" onToggle={(e) => { if (e.currentTarget.open) onMore?.(s.id); }}>
               <summary>{s.more.length} more from {s.name}</summary>
               {s.more.map((x) => (
                 <StoryRow key={x.id} story={x} slotId={null} generatedAt={g} more read={read.has(x.url)} onOpen={onOpen} onPick={onPick} />

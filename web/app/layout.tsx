@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 
 /* Set the saved theme before first paint, so night readers don't see a flash
    of sunrise. DayApp reads it back from the attribute. */
-const THEME_SCRIPT = `try{var t=localStorage.getItem("landscape-theme");document.documentElement.dataset.theme=t==="night"?"night":"sunrise"}catch(e){document.documentElement.dataset.theme="sunrise"}`;
+const THEME_SCRIPT = `(function(){var d=document.documentElement;try{d.dataset.theme=localStorage.getItem("landscape-theme")==="night"?"night":"sunrise"}catch(e){d.dataset.theme="sunrise"}})()`;
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (

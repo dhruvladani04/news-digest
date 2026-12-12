@@ -138,6 +138,7 @@ dialog::backdrop{background:rgb(10 6 30 / .5)}
 .pl li{border-bottom:1px solid var(--mist)}
 .pl a,.pl span{display:block;padding:11px 8px;text-decoration:none;border-radius:8px}
 .pl a:hover{background:var(--panel)}
+.pl a:focus-visible{outline-offset:-2px}
 .pl b{display:block;font-size:15px}
 .pl em{font-style:normal;font-size:13px;color:var(--slate)}
 @media (max-width:899px){.wrap{grid-template-columns:minmax(0,1fr);gap:8px;padding-top:12px}.rail{top:var(--strip);z-index:5;display:flex;overflow-x:auto;scrollbar-width:none;background:var(--bg);margin:0 calc(-1 * max(4vw,16px));padding:6px max(4vw,16px)}.rail a{flex:none;background:var(--panel)}.top{grid-template-columns:minmax(0,1fr);grid-template-areas:"mast" "fig" "legend" "probe";gap:14px}.probe{min-height:0}}

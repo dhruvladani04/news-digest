@@ -36,23 +36,23 @@ function brief(s: State, a: Extract<Action, { type: "brief" }>): State {
     case "next":
       if (!b) return s;
       return b.i + 1 >= b.stops.length
-        ? { ...s, brief: null }
+        ? { ...s, brief: null, pinned: null }
         : { ...s, brief: { ...b, i: b.i + 1, paused: false }, pinned: b.stops[b.i + 1] };
     case "pause":
       return b ? { ...s, brief: { ...b, paused: true } } : s;
     case "resume":
       return b ? { ...s, brief: { ...b, paused: false } } : s;
     case "stop":
-      return { ...s, brief: null };
+      return { ...s, brief: null, pinned: null };
   }
 }
 
 export function reducer(s: State, a: Action): State {
   switch (a.type) {
-    case "select":
-      return { ...s, pinned: a.id, hovered: null };
-    case "hover":
-      return s.hovered === a.id ? s : { ...s, hovered: a.id };
+    case "select": // the reader taking over ends the briefing
+      return { ...s, pinned: a.id, hovered: null, brief: null };
+    case "hover": // the briefing holds the probe while it plays
+      return s.brief || s.hovered === a.id ? s : { ...s, hovered: a.id };
     case "theme":
       return { ...s, theme: a.to ?? (s.theme === "night" ? "sunrise" : "night") };
     case "day":

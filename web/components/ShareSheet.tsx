@@ -19,7 +19,7 @@ function Sheet({ date, onClose }: { date: string; onClose(): void }) {
   const [status, setStatus] = useState("");
   const [copied, setCopied] = useState(false);
   const [noImage, setNoImage] = useState(false);
-  const link = `${location.origin}${BASE}/${date}/`;
+  const link = `${location.origin}${BASE}/${date}/?from=share`; // marks arrivals for share_arrival
   const img = `/share/${date}.png`;
   const canShare = typeof navigator !== "undefined" && !!navigator.share;
 

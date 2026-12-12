@@ -20,7 +20,7 @@ test("the share sheet offers the day's picture and its own link", async ({ page 
   await page.locator("#shareDay").click();
   const dlg = page.locator("dialog[open]");
   await expect(dlg.locator("#shareTitle")).toHaveText("The digest for Wednesday 9 December");
-  await expect(dlg.locator(".share-link a")).toHaveText(/\/new\/2026-12-09\/$/);
+  await expect(dlg.locator(".share-link a")).toHaveText(/\/new\/2026-12-09\/\?from=share$/);
   // the picture is drawn only on Netlify; locally it is missing and the sheet says so
   await expect(dlg.locator(".share-note")).toContainText(/picture/);
   await dlg.getByRole("button", { name: "Close" }).click();
@@ -54,4 +54,20 @@ test("opening a story is counted", async ({ page, context }) => {
 
 test("analytics stays off without a website id", async ({ page }) => {
   await expect(page.locator("script[src*='umami']")).toHaveCount(0);
+});
+
+test("arriving from a shared link is counted and the marker removed", async ({ page }) => {
+  const logs: string[] = [];
+  page.on("console", (m) => logs.push(m.text()));
+  await page.goto("/new/2026-12-09/?from=share");
+  await expect.poll(() => logs.some((l) => l.includes("share_arrival"))).toBe(true);
+  await expect(page).toHaveURL(/\/new\/2026-12-09\/$/);
+});
+
+test("picking an outlet opens it and closes the picker", async ({ page, context }) => {
+  await page.locator("button.meter").first().click();
+  const popup = context.waitForEvent("page");
+  await page.locator("dialog[open] .pl a[href^='http']").first().click();
+  await (await popup).close();
+  await expect(page.locator("dialog[open]")).toHaveCount(0);
 });

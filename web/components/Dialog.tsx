@@ -6,6 +6,7 @@ export default function Dialog({ open, onClose, labelledBy, className, children 
   open: boolean; onClose(): void; labelledBy: string; className?: string; children: React.ReactNode;
 }) {
   const ref = useRef<HTMLDialogElement>(null);
+  const downOnBackdrop = useRef(false); // a text selection that ends on the backdrop must not close it
   useEffect(() => {
     const d = ref.current;
     if (!d) return;
@@ -18,7 +19,8 @@ export default function Dialog({ open, onClose, labelledBy, className, children 
       className={className}
       aria-labelledby={labelledBy}
       onClose={onClose}
-      onClick={(e) => { if (e.target === e.currentTarget) onClose(); }}
+      onPointerDown={(e) => { downOnBackdrop.current = e.target === e.currentTarget; }}
+      onClick={(e) => { if (e.target === e.currentTarget && downOnBackdrop.current) onClose(); }}
     >
       {open ? children : null}
     </dialog>

@@ -68,3 +68,29 @@ describe("reducer", () => {
     expect(s.pinned).toBe("b");
   });
 });
+
+describe("reducer: the reader and the briefing", () => {
+  const playing = () => reducer(base(), { type: "brief", op: "start", stops });
+
+  it("selecting a story ends the briefing", () => {
+    const s = reducer(playing(), { type: "select", id: "finance-3", via: "click" });
+    expect(s.brief).toBeNull();
+    expect(s.pinned).toBe("finance-3");
+  });
+
+  it("hovering is ignored while the briefing plays", () => {
+    const s = playing();
+    expect(reducer(s, { type: "hover", id: "finance-3" })).toBe(s);
+  });
+
+  it("stopping the briefing clears its selection", () => {
+    expect(reducer(playing(), { type: "brief", op: "stop" }).pinned).toBeNull();
+  });
+
+  it("finishing the briefing clears its selection", () => {
+    let s = playing();
+    for (let k = 0; k < 5; k++) s = reducer(s, { type: "brief", op: "next" });
+    expect(s.brief).toBeNull();
+    expect(s.pinned).toBeNull();
+  });
+});

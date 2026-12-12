@@ -45,9 +45,10 @@ export default function DayApp({ initial, dates }: Props) {
   useEffect(() => {
     if (document.documentElement.dataset.theme === "night") dispatch({ type: "theme", to: "night" });
   }, []);
-  const themed = useRef(false);
+  const adopted = useRef(false);
   useEffect(() => {
-    if (!themed.current) { themed.current = true; return; } // first run: the attribute is already right
+    // until the saved theme is adopted, the attribute set before paint is the truth
+    if (!adopted.current) { if (document.documentElement.dataset.theme === theme) adopted.current = true; else return; }
     document.documentElement.dataset.theme = theme;
     try { localStorage.setItem("landscape-theme", theme); } catch {}
   }, [theme]);
@@ -57,15 +58,24 @@ export default function DayApp({ initial, dates }: Props) {
   const newer = i > 0 ? state.dates[i - 1] : null;
   const hasTopics = model.sectors.some((s) => s.slots.some((sl) => sl.kind === "topic"));
 
-  const open = useCallback((s: Story, from = "row") => {
+  const open = useCallback((s: Story, from = "card") => {
     markRead(s.url);
     track("story_open", { from, sector: s.sector });
   }, [markRead]);
   const openRow = useCallback((s: Story) => open(s), [open]);
   const pick = useCallback((s: Story) => {
     setPicking(s);
-    track("picker_open", { outlets: s.outlets });
+    track("picker_open", { outlets: s.outlets, sector: s.sector });
   }, []);
+  const onMore = useCallback((sector: string) => track("more_open", { sector }), []);
+  // arrived from a shared link: count it once, then drop the marker from the address
+  useEffect(() => {
+    const url = new URL(location.href);
+    if (url.searchParams.get("from") !== "share") return;
+    track("share_arrival", { latest: state.dates[0] === initial.date });
+    url.searchParams.delete("from");
+    history.replaceState(history.state, "", url.pathname + url.search + url.hash);
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps -- once, on arrival
   const onTopic = useCallback((label: string, isOpen: boolean) => { if (isOpen) track("topic_open", { label }); }, []);
   const select = useCallback((id: string | null, via: string) => {
     dispatch({ type: "select", id, via });
@@ -118,11 +128,11 @@ export default function DayApp({ initial, dates }: Props) {
       <div className="wrap">
         <Rail model={model} read={read} />
         <div {...listEvents}>
-          <StoryList model={model} read={read} onOpen={openRow} onPick={pick} onTopic={onTopic} />
+          <StoryList model={model} read={read} onOpen={openRow} onPick={pick} onTopic={onTopic} onMore={onMore} />
         </div>
       </div>
       <Footer model={model} />
-      <OutletPicker story={picking} onClose={() => setPicking(null)} onOpen={(s) => open(s, "picker")} />
+      <OutletPicker story={picking} onClose={() => setPicking(null)} onOpen={(s) => { open(s, "picker"); setPicking(null); }} />
       <ShareSheet date={sharing} onClose={() => setSharing(null)} />
     </>
   );

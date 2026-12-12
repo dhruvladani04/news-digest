@@ -20,7 +20,8 @@ export default function OutletPicker({ story, onClose, onOpen }: Props) {
                 {l.url === "#" ? (
                   <span><b>{l.source}</b><em>No usable link was kept</em></span>
                 ) : (
-                  <a href={l.url} target="_blank" rel="noopener noreferrer" onClick={() => onOpen(story, l.url)}>
+                  <a href={l.url} target="_blank" rel="noopener noreferrer" onClick={() => onOpen(story, l.url)}
+                    onAuxClick={(e) => { if (e.button === 1) onOpen(story, l.url); }}>
                     <b>{l.source}</b>
                     {l.title && l.title !== story.title ? <em>{l.title}</em> : null}
                   </a>
