@@ -24,6 +24,7 @@ Startups, Science & Energy · Entertainment (Marvel/DC weighted)
 - [Operations](#operations)
 - [Sharing](#sharing)
 - [Analytics](#analytics)
+- [New site (web/)](#new-site-web)
 - [Design decisions](#design-decisions)
 - [Extending it](#extending-it)
 
@@ -699,10 +700,75 @@ send nothing. To watch events while developing, run
 | `share` | `method`: copy / native / download | which way do they share? |
 | `share_arrival` | `latest` | do shared links bring people in? |
 
+The new site at `/new/` (see [New site (web/)](#new-site-web)) sends the same events,
+with `story_open` `from` = card / picker / probe and `day_change` `via` = button / key /
+history, and adds:
+
+| Event | Data | Answers |
+|---|---|---|
+| `landscape_select` | `via`: click / row / strip / key | is the landscape used to explore? |
+| `topic_open` | `label` | do readers open grouped topics? |
+| `briefing_start` | — | is the briefing found? |
+| `briefing_stop` | `at`: stop 1–5 | where do people give up on it? |
+| `briefing_complete` | — | how many reach story 5? |
+| `how_open` | — | does anyone read how it works? |
+
 **The number that matters** is readers who come back four or more days a week:
 a daily digest is working when it becomes a habit. Umami counts visitors without
 cookies, so its returning-visitor figures are estimates; read them as a trend, not
 an exact count.
+
+---
+
+## New site (web/)
+
+The landscape redesign lives in `web/`: a Next.js app, statically exported, served
+at `/new/` beside the current dashboard until it replaces it. The day's stories are
+drawn as a 3D landscape (one column per story; height is how many outlets ran it,
+glow is the digest's rank) above the same ranked list. It reads the same files as
+the dashboard (`data/<date>.json`, `data/index.json`, see [Data contract](#data-contract))
+and changes nothing in the pipeline. The spec is
+`docs/superpowers/specs/2026-12-12-landscape-site.md`.
+
+**How it is built and served.** `next build` reads `data/` at build time and writes
+one static page per day (`out/<date>/index.html`) plus the front page (the newest
+day), each with its own link preview: title, the day's finding, and the share
+picture `share/build.mjs` draws (`/share/<date>.png`, see [Sharing](#sharing)).
+Netlify's build (`netlify.toml`, step 3) copies `web/out` to `public/new/`; if that
+step fails the current dashboard still deploys. In the browser, changing day
+fetches `/data/<date>.json` and redraws in place with a real URL. The 3D scene
+(three.js) loads after the page and falls back to a flat skyline without WebGL.
+
+**Running it.**
+
+```bash
+cd web
+npm ci
+npm run dev          # http://localhost:3000/new/ (copies data/ to public/data first)
+npm test             # unit tests (Vitest)
+npx playwright test  # builds, serves out/ like Netlify on :4321, drives Chrome
+```
+
+The e2e tests need Google Chrome installed (`channel: "chrome"`). They build with
+`NEXT_PUBLIC_E2E=1`, which exposes the scene as `window.__landscape` for the tests;
+production builds never set it.
+
+**Keyboard.** Tab into the landscape, arrows move between columns, Home/End, Enter
+goes to the story's link, Esc clears. Anywhere on the page: ← → change day, T theme,
+P plays the briefing, J/K move through the list.
+
+**Moving it from `/new/` to `/`.**
+
+1. In `web/next.config.ts` set `BASE_PATH = ""`.
+2. In `netlify.toml`, step 3: copy `web/out/*` into `public/` instead of
+   `public/new/`, after the data and share steps, so `public/data/` and
+   `public/share/` stay. Point the not-found redirect at `/*` → `/404.html` and the
+   immutable cache header at `/_next/static/*`.
+3. Delete the old dashboard (`public/index.html`, `app.js`, `style.css`,
+   `analytics.js`) and stop `share/build.mjs` writing `public/d/`: every day's own
+   page now carries its link preview, so old `/d/<date>/` links can redirect to
+   `/<date>/`.
+4. In `web/e2e/serve.mjs` serve `out/` at `/`, and update the e2e URLs.
 
 ---
 

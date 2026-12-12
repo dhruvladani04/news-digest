@@ -6,7 +6,7 @@ import { initialState, reducer, type Theme } from "@/lib/state";
 import { useRead } from "@/lib/read";
 import { track } from "@/lib/track";
 import { fetchModel, neighbour } from "@/lib/fetch-day";
-import { longDay, prettyDay } from "@/lib/format";
+import { longDay, pageTitle } from "@/lib/format";
 import { STOP_MS, briefStops } from "@/lib/brief";
 import { SECTOR_SHORT } from "@/lib/encoding";
 import BriefControls from "./BriefControls";
@@ -30,8 +30,6 @@ const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 const DAY_PATH = /\/(\d{4}-\d{2}-\d{2})\/?$/;
 const KEY_GAP = 700; // ms between day changes from the arrow keys
 
-/** "Daily Digest for Wednesday 9 December 2026" */
-const titleOf = (date: string) => `Daily Digest for ${prettyDay(date)} ${date.slice(0, 4)}`;
 
 /** Scroll the list to a slot's row (or a story inside a topic) and flash it. */
 function jumpTo(slotId: string, storyId?: string) {
@@ -126,7 +124,7 @@ export default function DayApp({ initial, dates }: Props) {
       const m = await fetchModel(date);
       if (n !== ask.current) return;
       dispatch({ type: "day", model: m });
-      document.title = titleOf(date);
+      document.title = pageTitle(date);
       if (push) history.pushState({ date }, "", `${BASE}/${date}/`);
       track("day_change", { via });
     } catch {

@@ -6,7 +6,12 @@ import "./globals.css";
 const ui = Schibsted_Grotesk({ subsets: ["latin"], weight: ["400", "600", "700", "800"], variable: "--font-ui" });
 const read = Literata({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-read" });
 
+/* Netlify sets URL (the site's address) at build time; link previews need absolute
+   image URLs. Local builds fall back to the dev server's address. */
+const SITE_URL = process.env.URL || "http://localhost:3000";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: "Daily Digest",
   description: "The day's news in five sectors, drawn as a landscape.",
 };
