@@ -120,7 +120,7 @@ export default function DayApp({ initial, dates }: Props) {
               <button type="button" className="ed" id="shareDay" onClick={share}>Share</button>
             </>}
           />
-          <Figure state={state} dispatch={dispatch} />
+          <Figure state={state} dispatch={dispatch} onSelect={select} />
           <Legend topics={hasTopics} />
           <Probe model={model} slotId={sel} onOpen={(s) => open(s, "probe")} onPick={pick} onJump={jumpTo} />
         </div>

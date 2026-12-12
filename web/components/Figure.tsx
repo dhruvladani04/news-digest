@@ -1,18 +1,64 @@
-import type { Dispatch } from "react";
+"use client";
+import { useEffect, useRef, useState, type Dispatch } from "react";
 import type { Action, State } from "@/lib/state";
+import type { SceneApi } from "@/lib/scene/scene";
 import Skyline from "./Skyline";
 
-type Props = { state: State; dispatch: Dispatch<Action> };
+type Props = { state: State; dispatch: Dispatch<Action>; onSelect(id: string | null, via: string): void };
 
-/** The landscape. Drawn flat until the 3D scene lands (Task 8), and flat
-    wherever WebGL is missing. */
-export default function Figure({ state, dispatch }: Props) {
+declare global { interface Window { __landscape?: SceneApi } }
+
+const reduced = () => typeof matchMedia !== "undefined" && matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/** The landscape: the 3D scene where WebGL works, the flat skyline where it does not. */
+export default function Figure({ state, dispatch, onSelect }: Props) {
   const sel = state.hovered ?? state.pinned;
+  const host = useRef<HTMLDivElement>(null);
+  const api = useRef<SceneApi | null>(null);
+  const [mode, setMode] = useState<"pending" | "3d" | "flat">("pending");
+  // the latest values, for the scene that arrives after an async import
+  const live = useRef({ model: state.model, sel, theme: state.theme, onSelect, dispatch });
+  useEffect(() => { live.current = { model: state.model, sel, theme: state.theme, onSelect, dispatch }; });
+
+  useEffect(() => {
+    let gone = false;
+    let made: SceneApi | null = null;
+    import("@/lib/scene/scene").then(({ createScene }) => {
+      if (gone || !host.current) return;
+      made = createScene(host.current, {
+        reducedMotion: reduced(),
+        onPick: (id) => live.current.onSelect(id, "click"),
+        onHover: (id) => live.current.dispatch({ type: "hover", id }),
+      });
+      if (!made) { setMode("flat"); return; }
+      api.current = made;
+      made.show(live.current.model);
+      made.select(live.current.sel);
+      if (process.env.NEXT_PUBLIC_E2E === "1") window.__landscape = made;
+      setMode("3d");
+    }, () => { if (!gone) setMode("flat"); });
+    return () => {
+      gone = true;
+      made?.dispose();
+      api.current = null;
+      if (window.__landscape === made) delete window.__landscape;
+    };
+  }, []);
+
+  useEffect(() => { api.current?.show(state.model); }, [state.model]);
+  useEffect(() => { api.current?.select(sel); }, [sel]);
+  // the scene reads its first theme from <html data-theme>; this follows later changes
+  useEffect(() => { api.current?.setTheme(state.theme); }, [state.theme]);
+
   return (
-    <div className="fig" id="fig" tabIndex={0} role="group" aria-roledescription="landscape"
+    <div ref={host} className="fig" id="fig" tabIndex={0} role="group" aria-roledescription="landscape"
       aria-label="Landscape of the day's stories. Arrow keys move between stories, Enter reads the selected one, Escape steps back.">
-      <Skyline model={state.model} sel={sel} labels onSelect={(id) => dispatch({ type: "select", id, via: "click" })} />
-      <p className="nogl">This browser can&apos;t draw the 3D landscape, so here it is flat.</p>
+      {mode === "flat" ? (
+        <>
+          <Skyline model={state.model} sel={sel} labels onSelect={(id) => onSelect(id, "click")} />
+          <p className="nogl">This browser can&apos;t draw the 3D landscape, so here it is flat.</p>
+        </>
+      ) : null}
     </div>
   );
 }
