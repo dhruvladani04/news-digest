@@ -18,7 +18,7 @@ export default function TopicRow({ slot, generatedAt, read, onOpen, onPick, onTo
   const sources = [...new Set(slot.stories.map((s) => s.source))].join(", ");
   const panel = `tp-${slot.id}`;
   return (
-    <div className="topic" id={`st-${slot.id}`} data-slot-id={slot.id}>
+    <div className="topic" id={`slot-${slot.id}`} data-slot-id={slot.id}>
       <button
         type="button"
         className="topic-toggle"
@@ -37,7 +37,7 @@ export default function TopicRow({ slot, generatedAt, read, onOpen, onPick, onTo
       </button>
       <div id={panel} hidden={!open}>
         {slot.stories.map((s) => (
-          <StoryRow key={s.id} story={s} generatedAt={generatedAt} read={read.has(s.url)} onOpen={onOpen} onPick={onPick} />
+          <StoryRow key={s.id} story={s} slotId={slot.id} generatedAt={generatedAt} read={read.has(s.url)} onOpen={onOpen} onPick={onPick} />
         ))}
       </div>
     </div>

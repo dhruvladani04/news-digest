@@ -4,6 +4,7 @@ import { ago, ord, plural } from "@/lib/text";
 
 type Props = {
   story: Story;
+  slotId: string | null; // null for "more" stories, which have no slot
   generatedAt: string;
   lead?: boolean;
   more?: boolean;
@@ -28,7 +29,7 @@ export function Meter({ story, onPick }: { story: Story; onPick?(story: Story): 
       type="button"
       className="meter"
       aria-haspopup="dialog"
-      aria-label={`${story.outlets} outlets ran this; choose one`}
+      aria-label={`${plural(story.outlets, "outlet")} ran this${story.g >= 0.75 ? `, ranks ${ord(story.rank)} today` : ""}; choose one`}
       onClick={(e) => { e.stopPropagation(); onPick?.(story); }}
     >
       {inner}
@@ -36,7 +37,7 @@ export function Meter({ story, onPick }: { story: Story; onPick?(story: Story): 
   );
 }
 
-export default function StoryRow({ story, generatedAt, lead, more, read, onOpen, onPick }: Props) {
+export default function StoryRow({ story, slotId, generatedAt, lead, more, read, onOpen, onPick }: Props) {
   const [open, setOpen] = useState(false);
   const when = ago(story.published, generatedAt);
   const live = story.url !== "#";
@@ -45,6 +46,7 @@ export default function StoryRow({ story, generatedAt, lead, more, read, onOpen,
       className={`row${lead ? " lead" : ""}${read ? " read" : ""}`}
       id={`st-${story.id}`}
       data-story-id={story.id}
+      data-slot-id={slotId ?? undefined}
       data-more={more ? "" : undefined}
     >
       <Meter story={story} onPick={onPick} />
@@ -55,13 +57,20 @@ export default function StoryRow({ story, generatedAt, lead, more, read, onOpen,
             href={story.url}
             {...(live ? { target: "_blank", rel: "noopener noreferrer" } : { "aria-disabled": true })}
             onClick={(e) => { if (!live) e.preventDefault(); else onOpen(story); }}
+            onAuxClick={(e) => { if (live && e.button === 1) onOpen(story); }}
           >
             {story.title}
           </a>
         </h3>
         <p className="by">{story.source}{when ? `, ${when}` : ""}.</p>
         {lead && story.summary ? (
-          <p className={`sum${open ? " open" : ""}`} title={open ? undefined : "Show the whole summary"} onClick={() => setOpen(true)}>
+          <p
+            className={`sum${open ? " open" : ""}`}
+            title={open ? undefined : "Show the whole summary"}
+            {...(open ? {} : { role: "button", tabIndex: 0, "aria-expanded": false })}
+            onClick={() => setOpen(true)}
+            onKeyDown={(e) => { if (!open && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); setOpen(true); } }}
+          >
             {story.summary}
           </p>
         ) : null}

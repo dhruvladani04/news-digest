@@ -17,7 +17,14 @@ function links(r: RawStory): Outlet[] {
   return out;
 }
 
+/** Outlets counted in also_in that have no link to offer. */
+function unlinked(r: RawStory, have: Outlet[]): string[] {
+  const named = new Set(have.map((l) => l.source));
+  return [...new Set(r.also_in ?? [])].filter((n) => !named.has(n));
+}
+
 function story(r: RawStory, sector: SectorId, id: string): Story {
+  const ls = links(r);
   return {
     id,
     title: r.title,
@@ -28,7 +35,8 @@ function story(r: RawStory, sector: SectorId, id: string): Story {
     score: r.score ?? 0,
     published: r.published ?? null,
     summary: r.summary ?? "",
-    links: links(r),
+    links: ls,
+    unlinked: unlinked(r, ls),
     topic: r.topic ?? null,
     rank: 0,
     g: 0,

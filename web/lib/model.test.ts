@@ -178,3 +178,20 @@ describe("buildModel, review follow-ups", () => {
     expect(finding(buildModel(d))).toContain("Every Finance, Geopolitics and Frontier story came from a single outlet.");
   });
 });
+
+describe("outlets without a link", () => {
+  it("lists outlets the pipeline counted but kept no link for", () => {
+    const d: Digest = clone(dec9());
+    const s = d.sectors[0].top[0];
+    s.also_in = ["A", "B", "C"];
+    s.also_links = [{ source: "A", url: "https://a.example/1", title: "a" }];
+    const slot = buildModel(d).sectors[0].slots[0];
+    expect(slot.kind === "story" && slot.story.unlinked).toEqual(["B", "C"]);
+  });
+
+  it("an old digest's outlets are all unlinked except the story's own", () => {
+    const m = buildModel(loadDigest("2026-08-06"));
+    const multi = allStories(m).find((s) => s.outlets > 1)!;
+    expect(multi.unlinked.length).toBe(multi.outlets - 1);
+  });
+});

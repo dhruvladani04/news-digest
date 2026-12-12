@@ -7,7 +7,8 @@ type Props = {
   model: DayModel;
   older: string | null;
   newer: string | null;
-  children?: React.ReactNode; // extra edition buttons (briefing, theme, how it works)
+  children?: React.ReactNode; // edition buttons before the day links (the briefing)
+  after?: React.ReactNode; // edition buttons after them (theme, share, how it works)
   onDay?(date: string, e: React.MouseEvent): void;
 };
 
@@ -18,7 +19,7 @@ function Finding({ text }: { text: string }) {
   return <p className="finding">{m[1]}<b>{m[2]}</b>{m[3]}</p>;
 }
 
-export default function Masthead({ model, older, newer, children, onDay }: Props) {
+export default function Masthead({ model, older, newer, children, after, onDay }: Props) {
   return (
     <header className="mast">
       <p className="brand">Daily Digest</p>
@@ -42,6 +43,7 @@ export default function Masthead({ model, older, newer, children, onDay }: Props
         ) : (
           <button className="ed" id="next" disabled aria-label="No later day">›</button>
         )}
+        {after}
       </div>
     </header>
   );

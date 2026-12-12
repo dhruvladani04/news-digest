@@ -9,6 +9,7 @@ const nextConfig: NextConfig = {
   basePath: BASE_PATH,
   trailingSlash: true, // /new/2026-12-09/ -> 2026-12-09/index.html
   images: { unoptimized: true },
+  env: { NEXT_PUBLIC_BASE_PATH: BASE_PATH }, // for absolute share links
   // cacheComponents and partialPrefetching are not supported with static export
 };
 

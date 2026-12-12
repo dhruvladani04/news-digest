@@ -69,6 +69,7 @@ export type Story = {
   published: string | null;
   summary: string;
   links: Outlet[]; // the story's own outlet first, then each other outlet once
+  unlinked: string[]; // outlets counted (also_in) with no link kept
   topic: string | null;
   rank: number; // 1 = best score among shown stories; 0 = not shown (a "more" story)
   g: number; // 1 for rank 1, 0 for the last shown; 0 for "more" stories
