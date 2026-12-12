@@ -56,3 +56,17 @@ test("switching to night repaints the scene at night without errors; screenshots
   await page.locator("#fig").screenshot({ path: "test-results/scene-night.png" });
   expect(errors).toEqual([]);
 });
+
+test("changing day morphs the scene to the new day without errors", async ({ page }) => {
+  await ready(page);
+  await page.locator('.row[data-slot-id="finance-0"]').click();
+  await expect.poll(() => page.evaluate(() => window.__landscape!.selected())).toBe("finance-0");
+  await page.locator("#prev").click();
+  await expect(page.locator("h1#day")).toHaveText("Tuesday 8 December");
+  await expect.poll(() => page.evaluate(() => window.__landscape!.selected())).toBeNull();
+  await expect(page.locator("#fig .tag.peak").filter({ hasText: "28" })).toBeVisible();
+  await page.locator("#next").click();
+  await expect(page.locator("h1#day")).toHaveText("Wednesday 9 December");
+  await expect(page.locator("#fig .tag.peak").filter({ hasText: "15" })).toBeVisible();
+  expect(errors).toEqual([]);
+});

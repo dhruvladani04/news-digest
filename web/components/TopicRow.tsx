@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { Slot, Story } from "@/lib/types";
 import { plural } from "@/lib/text";
 import StoryRow from "./StoryRow";
@@ -14,11 +14,19 @@ type Props = {
 
 export default function TopicRow({ slot, generatedAt, read, onOpen, onPick, onToggle }: Props) {
   const [open, setOpen] = useState(false);
+  const wrap = useRef<HTMLDivElement>(null);
+  // "Show in list" asks a topic to open (see jumpTo in DayApp)
+  useEffect(() => {
+    const el = wrap.current;
+    const onOpenAsk = () => setOpen(true);
+    el?.addEventListener("topic-open", onOpenAsk);
+    return () => el?.removeEventListener("topic-open", onOpenAsk);
+  }, []);
   const outlets = slot.stories.reduce((n, s) => n + s.outlets, 0);
   const sources = [...new Set(slot.stories.map((s) => s.source))].join(", ");
   const panel = `tp-${slot.id}`;
   return (
-    <div className="topic" id={`slot-${slot.id}`} data-slot-id={slot.id}>
+    <div ref={wrap} className="topic" id={`slot-${slot.id}`} data-slot-id={slot.id}>
       <button
         type="button"
         className="topic-toggle"

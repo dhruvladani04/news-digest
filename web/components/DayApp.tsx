@@ -5,6 +5,8 @@ import type { DayModel, Story } from "@/lib/types";
 import { initialState, reducer, type Theme } from "@/lib/state";
 import { useRead } from "@/lib/read";
 import { track } from "@/lib/track";
+import { fetchModel, neighbour } from "@/lib/fetch-day";
+import { longDay, prettyDay } from "@/lib/format";
 import Masthead from "./Masthead";
 import Legend from "./Legend";
 import Rail from "./Rail";
@@ -20,15 +22,28 @@ import Strip from "./Strip";
 const StoryList = memo(StoryListRaw);
 const reduced = () => typeof matchMedia !== "undefined" && matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-/** Scroll the list to a slot's row and flash it. */
-function jumpTo(slotId: string) {
-  const el = document.getElementById(`slot-${slotId}`) ?? document.getElementById(`st-${slotId}`);
-  if (!el) return;
-  el.closest("details")?.setAttribute("open", "");
-  el.scrollIntoView({ behavior: reduced() ? "auto" : "smooth", block: "center" });
-  el.classList.remove("flash");
-  void (el as HTMLElement).offsetWidth;
-  el.classList.add("flash");
+const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+const DAY_PATH = /\/(\d{4}-\d{2}-\d{2})\/?$/;
+const KEY_GAP = 700; // ms between day changes from the arrow keys
+
+/** "Daily Digest for Wednesday 9 December 2026" */
+const titleOf = (date: string) => `Daily Digest for ${prettyDay(date)} ${date.slice(0, 4)}`;
+
+/** Scroll the list to a slot's row (or a story inside a topic) and flash it. */
+function jumpTo(slotId: string, storyId?: string) {
+  const wrap = document.getElementById(`slot-${slotId}`) ?? document.getElementById(`st-${slotId}`);
+  if (!wrap) return;
+  wrap.closest("details")?.setAttribute("open", "");
+  const topic = wrap.classList.contains("topic");
+  if (topic) wrap.dispatchEvent(new Event("topic-open")); // TopicRow opens itself
+  const go = () => {
+    const el = (topic && storyId && document.getElementById(`st-${storyId}`)) || wrap;
+    el.scrollIntoView({ behavior: reduced() ? "auto" : "smooth", block: "center" });
+    el.classList.remove("flash");
+    void (el as HTMLElement).offsetWidth;
+    el.classList.add("flash");
+  };
+  if (topic) requestAnimationFrame(go); else go();
 }
 
 type Props = { initial: DayModel; dates: string[] };
@@ -40,6 +55,10 @@ export default function DayApp({ initial, dates }: Props) {
   const [picking, setPicking] = useState<Story | null>(null);
   const [sharing, setSharing] = useState<string | null>(null);
   const sel = state.hovered ?? state.pinned;
+  const shown = useRef(model.date);
+  useEffect(() => { shown.current = model.date; }, [model.date]);
+  const ask = useRef(0); // the latest day request; older answers are dropped
+  const lastKey = useRef(0);
 
   // the layout's inline script already applied the saved theme; adopt it
   useEffect(() => {
@@ -91,6 +110,57 @@ export default function DayApp({ initial, dates }: Props) {
     track("share_open", { latest: i === 0 });
   };
 
+  /** Show another day in place. `push` adds a history entry; popstate passes false. */
+  const goDay = useCallback(async (date: string, via: string, push = true) => {
+    if (date === shown.current && push) return;
+    const n = ++ask.current;
+    dispatch({ type: "loading", date });
+    try {
+      const m = await fetchModel(date);
+      if (n !== ask.current) return;
+      dispatch({ type: "day", model: m });
+      document.title = titleOf(date);
+      if (push) history.pushState({ date }, "", `${BASE}/${date}/`);
+      track("day_change", { via });
+    } catch {
+      if (n !== ask.current) return;
+      if (!push) { location.reload(); return; } // the address already moved: load its static page
+      dispatch({ type: "error", message: `Couldn't load ${longDay(date)}` });
+    }
+  }, []);
+  const onDay = useCallback((date: string, e: React.MouseEvent) => {
+    if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return; // new tab etc.
+    e.preventDefault();
+    goDay(date, "button");
+  }, [goDay]);
+  // Back and Forward
+  useEffect(() => {
+    const onPop = () => {
+      const date = location.pathname.match(DAY_PATH)?.[1] ?? state.dates[0];
+      if (date && date !== shown.current) goDay(date, "history", false);
+    };
+    addEventListener("popstate", onPop);
+    return () => removeEventListener("popstate", onPop);
+  }, [goDay, state.dates]);
+  // ← older, → newer, from anywhere but a text field, a dialog or the landscape (its own arrows)
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+      if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey || e.shiftKey) return;
+      const t = e.target as HTMLElement;
+      if (t.closest?.("input, textarea, select, [contenteditable], dialog, #fig")) return;
+      e.preventDefault();
+      const now = performance.now();
+      if (now - lastKey.current < KEY_GAP) return;
+      const to = neighbour(state.dates, shown.current, e.key === "ArrowLeft" ? 1 : -1);
+      if (!to) return;
+      lastKey.current = now;
+      goDay(to, "key");
+    };
+    addEventListener("keydown", onKey);
+    return () => removeEventListener("keydown", onKey);
+  }, [goDay, state.dates]);
+
   // hovering a row lights its column; clicking a row (not a link or button) selects it
   const slotOf = (t: EventTarget) => (t as Element).closest?.("[data-slot-id]")?.getAttribute("data-slot-id") ?? null;
   const listEvents = {
@@ -115,6 +185,8 @@ export default function DayApp({ initial, dates }: Props) {
             model={model}
             older={older}
             newer={newer}
+            onDay={onDay}
+            status={state.error ? <p className="err" role="alert">{state.error}</p> : null}
             after={<>
               <ThemeButton theme={theme} onToggle={toggleTheme} />
               <button type="button" className="ed" id="shareDay" onClick={share}>Share</button>
@@ -128,7 +200,7 @@ export default function DayApp({ initial, dates }: Props) {
       <div className="wrap">
         <Rail model={model} read={read} />
         <div {...listEvents}>
-          <StoryList model={model} read={read} onOpen={openRow} onPick={pick} onTopic={onTopic} onMore={onMore} />
+          <StoryList key={model.date} model={model} read={read} onOpen={openRow} onPick={pick} onTopic={onTopic} onMore={onMore} />
         </div>
       </div>
       <Footer model={model} />

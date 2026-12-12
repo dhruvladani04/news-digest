@@ -8,7 +8,7 @@ type Props = {
   slotId: string | null; // the hovered or pinned slot; null shows the loudest story
   onOpen(story: Story): void;
   onPick(story: Story): void;
-  onJump(slotId: string): void;
+  onJump(slotId: string, storyId?: string): void;
   children?: React.ReactNode; // briefing progress and controls (Task 11)
   head?: string; // overrides the kicker (the briefing)
   actions?: React.ReactNode; // replaces the default actions (the briefing)
@@ -57,7 +57,7 @@ export default function Probe({ model, slotId, onOpen, onPick, onJump, children,
           <>
             {live ? <a className="btn go read" {...link} onClick={() => onOpen(story)}>Read at {story.source}</a> : null}
             {story.links.length > 1 ? <button type="button" className="btn" onClick={() => onPick(story)}>Choose outlet</button> : null}
-            <button type="button" className="btn" onClick={() => onJump(target)}>Show in list</button>
+            <button type="button" className="btn" onClick={() => onJump(target, story.id)}>Show in list</button>
           </>
         )}
       </div>

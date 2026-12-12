@@ -79,7 +79,8 @@ h1{margin:0;font-weight:800;font-size:clamp(32px,4.6vw,52px);line-height:1.05;le
 .sh p{margin:0;font-size:14px;color:var(--slate)}
 .row{display:grid;grid-template-columns:76px minmax(0,1fr);gap:16px;padding:14px 8px;border-bottom:1px solid var(--mist);border-radius:6px;transition:background-color .2s;cursor:pointer}
 .row.lit{background:color-mix(in srgb,var(--sec) 12%,transparent)}
-.row.flash{animation:flash 1.4s ease}
+.row.flash,.topic.flash>.topic-toggle{animation:flash 1.4s ease}
+.mast .err{margin:10px 0 0;font-size:15px;font-weight:600;color:#FFD27A}
 @keyframes flash{0%,40%{background:color-mix(in srgb,#FFB547 30%,transparent)}100%{background:transparent}}
 .row.read h3,.row.read .sum{opacity:.55}
 .sum{cursor:pointer}

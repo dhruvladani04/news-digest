@@ -10,6 +10,7 @@ type Props = {
   children?: React.ReactNode; // edition buttons before the day links (the briefing)
   after?: React.ReactNode; // edition buttons after them (theme, share, how it works)
   onDay?(date: string, e: React.MouseEvent): void;
+  status?: React.ReactNode; // a day that failed to load
 };
 
 /** The finding with its outlet count in bold, as in the prototype. */
@@ -19,7 +20,7 @@ function Finding({ text }: { text: string }) {
   return <p className="finding">{m[1]}<b>{m[2]}</b>{m[3]}</p>;
 }
 
-export default function Masthead({ model, older, newer, children, after, onDay }: Props) {
+export default function Masthead({ model, older, newer, children, after, onDay, status }: Props) {
   return (
     <header className="mast">
       <p className="brand">Daily Digest</p>
@@ -45,6 +46,7 @@ export default function Masthead({ model, older, newer, children, after, onDay }
         )}
         {after}
       </div>
+      {status}
     </header>
   );
 }
