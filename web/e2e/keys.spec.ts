@@ -10,7 +10,7 @@ test.beforeEach(async ({ page }) => {
 });
 
 async function tabIntoFigure(page: Page) {
-  await page.locator("#shareDay").focus();
+  await page.locator(".edition a.howb").focus(); // the last control before the landscape
   await page.keyboard.press("Tab");
   await expect(page.locator("#fig")).toBeFocused();
 }
