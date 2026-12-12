@@ -47,8 +47,9 @@ const easeIO = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2
 /** True when this browser can give us a WebGL2 context (three r187 needs it). */
 function hasWebGL() {
   try {
-    const c = document.createElement("canvas");
-    return !!c.getContext("webgl2");
+    const gl = document.createElement("canvas").getContext("webgl2");
+    gl?.getExtension("WEBGL_lose_context")?.loseContext(); // don't hold a context just for the check
+    return !!gl;
   } catch {
     return false;
   }
@@ -63,6 +64,9 @@ export function createScene(host: HTMLElement, opts: SceneOpts): SceneApi | null
     return null;
   }
   const RM = opts.reducedMotion;
+  // render as the approved r128 prototype did: hex colours mixed as they are, linear output
+  THREE.ColorManagement.enabled = false;
+  renderer.outputColorSpace = THREE.LinearSRGBColorSpace;
   renderer.setPixelRatio(Math.min(2, window.devicePixelRatio || 1));
   renderer.setClearColor(0x000000, 0);
   renderer.shadowMap.enabled = true;
@@ -108,13 +112,15 @@ export function createScene(host: HTMLElement, opts: SceneOpts): SceneApi | null
     r.addColorStop(1, "rgba(255,180,90,0)");
     g.fillStyle = r;
     g.fillRect(0, 0, 64, 64);
-    const t = new THREE.CanvasTexture(c);
-    t.colorSpace = THREE.SRGBColorSpace;
-    return t;
+    return new THREE.CanvasTexture(c);
   })();
 
   const SECC = Object.fromEntries(SECTOR_IDS.map((id) => [id, new THREE.Color(SECTOR_COLOR[id])])) as Record<SectorId, THREE.Color>;
   const SOD = new THREE.Color(LID_COLOR), WHITE = new THREE.Color(0xffffff);
+  const moodColours = (m: (typeof PAL)["sunrise"]) => ({
+    bg: new THREE.Color(m.bg), hs: new THREE.Color(m.hs), hg: new THREE.Color(m.hg), rim: new THREE.Color(m.rim), mote: new THREE.Color(m.mote),
+  });
+  const PC = moodColours(PAL.sunrise), QC = moodColours(PAL.night);
   let tt = document.documentElement.dataset.theme === "night" ? 1 : 0;
   let ttTarget = tt;
   const bgNow = new THREE.Color();
@@ -209,23 +215,24 @@ export function createScene(host: HTMLElement, opts: SceneOpts): SceneApi | null
   }
   function paintWorld() {
     const P = PAL.sunrise, Q = PAL.night;
-    bgNow.copy(P.bg).lerp(Q.bg, tt);
+    bgNow.copy(PC.bg).lerp(QC.bg, tt);
     bands.forEach(({ id, plate }) => {
       const m = plate.material as THREE.MeshStandardMaterial;
       m.color.copy(SECC[id]).lerp(bgNow, lerp(P.band, Q.band, tt));
       m.emissive.copy(SECC[id]).multiplyScalar(0.12);
     });
-    hemi.color.copy(P.hs).lerp(Q.hs, tt);
-    hemi.groundColor.copy(P.hg).lerp(Q.hg, tt);
+    hemi.color.copy(PC.hs).lerp(QC.hs, tt);
+    hemi.groundColor.copy(PC.hg).lerp(QC.hg, tt);
     hemi.intensity = lerp(P.hi, Q.hi, tt) * LIGHT.hemi;
-    rim.color.copy(P.rim).lerp(Q.rim, tt);
+    rim.color.copy(PC.rim).lerp(QC.rim, tt);
     rim.intensity = lerp(P.ri, Q.ri, tt) * LIGHT.rim;
-    (motes.material as THREE.PointsMaterial).color.copy(P.mote).lerp(Q.mote, tt);
+    (motes.material as THREE.PointsMaterial).color.copy(PC.mote).lerp(QC.mote, tt);
     (motes.material as THREE.PointsMaterial).opacity = lerp(P.moteOpacity, Q.moteOpacity, tt);
     const a = lerp(0.12, -0.25, tt) * Math.PI; // a low sunrise sun that sinks away at night
     sun.position.set(15 * Math.cos(a), Math.max(0.4, 7 + 10 * Math.sin(a)), 10);
     const sunK = Math.max(0, 1 - tt * 1.15);
     sun.intensity = LIGHT.sun * sunK;
+    sun.shadow.autoUpdate = sunK > 0; // no shadow pass at night, when the sun is out
     moon.position.set(-10, 14, -4);
     moon.intensity = LIGHT.moon * tt;
     ground.material.opacity = lerp(P.sh, Q.sh, tt) * sunK;
@@ -440,13 +447,16 @@ export function createScene(host: HTMLElement, opts: SceneOpts): SceneApi | null
     opts.onHover(id);
   }
   let sx = 0, sy = 0, moved = 0, pid: number | null = null;
-  const onDown = (e: PointerEvent) => { dragging = true; moved = 0; sx = e.clientX; sy = e.clientY; pid = e.pointerId; kick(); };
+  const onDown = (e: PointerEvent) => {
+    if (e.pointerType === "mouse" && e.button !== 0) return; // right and middle buttons are the browser's
+    dragging = true; moved = 0; sx = e.clientX; sy = e.clientY; pid = e.pointerId; kick(); };
   const onMove = (e: PointerEvent) => {
     if (dragging && e.pointerId === pid) {
       const dx = e.clientX - sx, dy = e.clientY - sy;
       moved += Math.abs(dx) + Math.abs(dy);
       sx = e.clientX; sy = e.clientY;
       if (moved < 6) return;
+      tweens.delete("cam"); // the reader's hand wins over a camera flight
       userAz = clamp(userAz - dx * 0.005, -0.9, 0.9);
       if (e.pointerType === "mouse") userEl = clamp(userEl + dy * 0.004, 0.2, 0.95);
       if (mode === "overview") Object.assign(cur, overview());

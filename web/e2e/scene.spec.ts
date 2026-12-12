@@ -36,6 +36,8 @@ test("clicking the loudest column selects it", async ({ page }) => {
   const p = await page.evaluate((id) => window.__landscape!.labels().find((l) => l.slotId === id)!, loud);
   const box = (await page.locator("#fig canvas").boundingBox())!;
   await page.mouse.click(box.x + p.x, box.y + p.y);
+  // moving away ends the hover: only a real click keeps it selected
+  await page.mouse.move(5, 5);
   await expect.poll(() => page.evaluate(() => window.__landscape!.selected())).toBe(loud);
   await expect(page.locator("#probe .pk")).toHaveText("Entertainment");
 });

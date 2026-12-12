@@ -37,7 +37,14 @@ export default function Figure({ state, dispatch, onSelect }: Props) {
       made.select(live.current.sel);
       if (process.env.NEXT_PUBLIC_E2E === "1") window.__landscape = made;
       setMode("3d");
-    }, () => { if (!gone) setMode("flat"); });
+    }).catch(() => {
+      // the module failed to load, or the scene threw while starting: draw it flat
+      if (gone) return;
+      made?.dispose();
+      made = null;
+      api.current = null;
+      setMode("flat");
+    });
     return () => {
       gone = true;
       made?.dispose();
