@@ -15,8 +15,8 @@ export default function HowItWorks({ model }: { model: DayModel }) {
       <div>
         <h2 id="howT">{fmt(t.fetched)} headlines in, {fmt(t.shown)} columns out</h2>
         <p className="lede">
-          How the digest for {prettyDay(model.date)} was made, with that day&apos;s real numbers. It all runs once a day on a
-          free GitHub Actions machine, and the site is plain static files, so there is no server to keep alive.
+          How the digest is made today, with the real numbers for {prettyDay(model.date)}. It all runs once a day on a free
+          GitHub Actions machine, and the site is plain static files, so there is no server to keep alive.
         </p>
         <div className="funnel">
           {rows.map((r) => (

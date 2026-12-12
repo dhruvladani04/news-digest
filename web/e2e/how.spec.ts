@@ -17,6 +17,13 @@ test("it shows the day's funnel with real numbers", async ({ page }) => {
   await expect(page.locator("#how .lede")).toContainText("Wednesday 9 December");
 });
 
+test("it describes today's pipeline, not each archive day's", async ({ page }) => {
+  await page.goto("/new/2026-08-06/");
+  await expect(page.locator("#how .lede")).toContainText("How the digest is made today");
+  await expect(page.locator("#how .fr")).toHaveCount(4);
+  await expect(page.locator("#how")).not.toContainText("dropping shop and deal pages");
+});
+
 test("it states how success is measured", async ({ page }) => {
   await expect(page.locator("#how")).toContainText("North star: readers who come back on 4 or more days a week.");
   await expect(page.locator("#how")).not.toContainText(/\barcs?\b/i);

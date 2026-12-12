@@ -21,6 +21,7 @@ export type Action =
   | { type: "theme"; to?: Theme }
   | { type: "day"; model: DayModel }
   | { type: "loading"; date: string }
+  | { type: "idle" } // a pending day load was abandoned
   | { type: "error"; message: string }
   | { type: "brief"; op: "start" | "next" | "pause" | "resume" | "stop"; stops?: string[] };
 
@@ -59,6 +60,8 @@ export function reducer(s: State, a: Action): State {
       return { ...s, model: a.model, pinned: null, hovered: null, brief: null, loading: null, error: null };
     case "loading":
       return { ...s, loading: a.date, error: null };
+    case "idle":
+      return s.loading ? { ...s, loading: null } : s;
     case "error":
       return { ...s, loading: null, error: a.message };
     case "brief":

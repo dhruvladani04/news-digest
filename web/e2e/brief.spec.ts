@@ -59,6 +59,19 @@ test("Stop ends the briefing and the camera returns home", async ({ page }) => {
   expect(events.some((e) => e.includes("briefing_stop"))).toBe(true);
 });
 
+test("stopping or finishing from the probe's buttons puts focus on the Play button", async ({ page }) => {
+  await page.locator("#play").click();
+  await page.locator("#probe button", { hasText: "Stop" }).focus();
+  await page.keyboard.press("Enter");
+  await expect(page.locator("#play")).toBeFocused();
+  await page.keyboard.press("Enter"); // starts it again
+  for (let k = 2; k <= 5; k++) await page.locator("#probe button", { hasText: "Next story" }).click();
+  await page.locator("#probe button", { hasText: "Finish" }).focus();
+  await page.keyboard.press("Enter");
+  await expect(pk(page)).toHaveText("Loudest today in Entertainment");
+  await expect(page.locator("#play")).toBeFocused();
+});
+
 test("P starts the briefing and Escape ends it", async ({ page }) => {
   await page.locator("h1#day").click();
   await page.keyboard.press("p");

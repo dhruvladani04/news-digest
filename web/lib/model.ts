@@ -95,7 +95,7 @@ export function buildModel(d: Digest): DayModel {
       feedsOk: d.meta?.feeds_ok ?? 0,
       feedsTotal: d.meta?.feeds_total ?? 0,
       fetched: d.meta?.items_fetched ?? 0,
-      commerce: d.meta?.commerce_filtered ?? 0,
+      commerce: d.meta?.commerce_filtered ?? null,
       unique: sectors.reduce((n, s) => n + s.count, 0),
       published: d.meta?.items_published ?? 0,
       shown: 0,

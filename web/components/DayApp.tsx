@@ -60,7 +60,7 @@ export default function DayApp({ initial, dates }: Props) {
   const shown = useRef(model.date);
   useEffect(() => { shown.current = model.date; }, [model.date]);
   const ask = useRef(0); // the latest day request; older answers are dropped
-  const lastKey = useRef(0);
+  const lastKey = useRef(-Infinity); // when the last day-changing key was pressed (event time)
   const b = state.brief;
   const briefLeft = useRef(STOP_MS); // time left on the current stop
   const briefT0 = useRef(0); // when the current stop's timer started
@@ -142,7 +142,9 @@ export default function DayApp({ initial, dates }: Props) {
   useEffect(() => {
     const onPop = () => {
       const date = location.pathname.match(DAY_PATH)?.[1] ?? state.dates[0];
-      if (date && date !== shown.current) goDay(date, "history", false);
+      if (!date) return;
+      if (date === shown.current) { ask.current++; dispatch({ type: "idle" }); return; } // drop a load still on its way
+      goDay(date, "history", false);
     };
     addEventListener("popstate", onPop);
     return () => removeEventListener("popstate", onPop);
@@ -157,14 +159,19 @@ export default function DayApp({ initial, dates }: Props) {
     track("briefing_start");
     document.querySelector(".sky")?.scrollIntoView({ behavior: reduced() ? "auto" : "smooth" });
   };
+  // the probe's briefing buttons vanish when it ends; keep keyboard focus on the page
+  const focusPlay = () => {
+    if (document.activeElement?.closest("#probe")) document.getElementById("play")?.focus(); // #play is always there
+  };
   const stopBrief = () => {
     if (!b) return;
+    focusPlay();
     track("briefing_stop", { at: b.i + 1 });
     dispatch({ type: "brief", op: "stop" });
   };
   const nextStop = () => {
     if (!b) return;
-    if (b.i + 1 >= b.stops.length) track("briefing_complete");
+    if (b.i + 1 >= b.stops.length) { track("briefing_complete"); focusPlay(); }
     briefLeft.current = STOP_MS;
     dispatch({ type: "brief", op: "next" });
   };
@@ -206,7 +213,7 @@ export default function DayApp({ initial, dates }: Props) {
       }
       if ((k !== "ArrowLeft" && k !== "ArrowRight") || e.shiftKey || t.closest?.("#fig")) return;
       e.preventDefault();
-      const now = performance.now();
+      const now = e.timeStamp; // when it was pressed, not when a busy page got to it
       if (now - lastKey.current < KEY_GAP) return;
       const to = neighbour(state.dates, shown.current, k === "ArrowLeft" ? 1 : -1);
       if (!to) return;

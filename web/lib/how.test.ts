@@ -16,6 +16,16 @@ describe("funnel", () => {
     ]);
   });
 
+  it("leaves out the deal-page step on days from before that filter existed", () => {
+    const f = funnel(buildModel(loadDigest("2026-08-06")));
+    expect(f.map((r) => r.label)).toEqual([
+      "Headlines fetched from the feeds",
+      "Distinct stories once duplicates are grouped",
+      "Published in the digest",
+      "Drawn on the landscape",
+    ]);
+  });
+
   it("never goes up from one stage to the next on any day this week", () => {
     for (const d of ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-10"]) {
       const v = funnel(buildModel(loadDigest(d))).map((r) => r.value);

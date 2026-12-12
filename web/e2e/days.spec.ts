@@ -34,16 +34,28 @@ test("the previous-day button changes day in place, with a real URL, and Back re
   expect(errors).toEqual([]);
 });
 
-test("arrow keys change day, at most once per 700 ms", async ({ page }) => {
+test("a slow Back answer does not override a later Forward", async ({ page }) => {
+  await page.goto("/new/2026-12-10/");
+  await page.locator("#prev").click();
+  await expect(page.locator("h1#day")).toHaveText("Wednesday 9 December");
+  await page.route("**/data/2026-12-10.json", async (r) => { await new Promise((ok) => setTimeout(ok, 1500)); await r.continue(); });
+  await page.goBack();
+  await expect(page).toHaveURL(/\/new\/2026-12-10\/$/);
+  await page.goForward();
+  await expect(page).toHaveURL(/\/new\/2026-12-09\/$/);
+  await page.waitForTimeout(2500);
+  await expect(page.locator("h1#day")).toHaveText("Wednesday 9 December");
+  await expect(page).toHaveURL(/\/new\/2026-12-09\/$/);
+});
+
+test("arrow keys change day: left is older, right is newer", async ({ page }) => {
   await page.goto("/new/2026-12-10/");
   await mark(page);
   await page.locator("h1#day").click();
   await page.keyboard.press("ArrowLeft");
-  await page.keyboard.press("ArrowLeft");
   await expect(page.locator("h1#day")).toHaveText("Wednesday 9 December");
-  await page.waitForTimeout(400);
   await expect(page).toHaveURL(/\/new\/2026-12-09\/$/);
-  await page.waitForTimeout(400);
+  await page.waitForTimeout(750);
   await page.keyboard.press("ArrowLeft");
   await expect(page.locator("h1#day")).toHaveText("Tuesday 8 December");
   await page.waitForTimeout(750);

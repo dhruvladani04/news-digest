@@ -92,7 +92,7 @@ export type DayMeta = {
   feedsOk: number;
   feedsTotal: number;
   fetched: number;
-  commerce: number;
+  commerce: number | null; // null on days from before the deal-page filter
   unique: number;
   published: number;
   shown: number;
