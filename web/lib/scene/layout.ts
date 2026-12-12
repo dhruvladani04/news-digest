@@ -26,7 +26,15 @@ export type Column = {
   g: number; // rank position, 1 = best
 };
 
-export type Move = { key: string; kind: "glide" | "sink" | "rise"; from: number; to: number; delay: number; dur: number };
+/** One column's move. Heights go from -> to and the footprint from (fx, fz) to (x, z):
+    a glide can change place, because a topic forming earlier in its sector moves
+    every later slot forward. The scene starts each tween from the mesh's live
+    state, so a day change during a morph does not jump. */
+export type Move = {
+  key: string; kind: "glide" | "sink" | "rise";
+  from: number; to: number; fx: number; fz: number; x: number; z: number;
+  delay: number; dur: number;
+};
 
 export const bandX = (si: number) => (si - 2) * STEP;
 export const slotPos = (si: number, i: number) => ({ x: bandX(si) + (i % 2 ? LANE : -LANE), z: 2.4 - Math.floor(i / 2) * ROWZ });
@@ -57,7 +65,7 @@ export function layoutDay(m: DayModel): Column[] {
     the tallest first. */
 export function planMorph(prev: Column[] | null, next: Column[]): Move[] {
   if (!prev) {
-    return [...next].sort((a, b) => b.h - a.h).map((c, k) => ({ key: c.key, kind: "rise", from: 0, to: c.h, delay: k * 22, dur: 750 }));
+    return [...next].sort((a, b) => b.h - a.h).map((c, k) => ({ key: c.key, kind: "rise", from: 0, to: c.h, fx: c.x, fz: c.z, x: c.x, z: c.z, delay: k * 22, dur: 750 }));
   }
   const before = new Map(prev.map((c) => [c.key, c]));
   const after = new Map(next.map((c) => [c.key, c]));
@@ -65,10 +73,10 @@ export function planMorph(prev: Column[] | null, next: Column[]): Move[] {
   for (const c of next) {
     const p = before.get(c.key);
     moves.push(p
-      ? { key: c.key, kind: "glide", from: p.h, to: c.h, delay: 120, dur: 800 }
-      : { key: c.key, kind: "rise", from: 0, to: c.h, delay: 380, dur: 650 });
+      ? { key: c.key, kind: "glide", from: p.h, to: c.h, fx: p.x, fz: p.z, x: c.x, z: c.z, delay: 120, dur: 800 }
+      : { key: c.key, kind: "rise", from: 0, to: c.h, fx: c.x, fz: c.z, x: c.x, z: c.z, delay: 380, dur: 650 });
   }
-  for (const p of prev) if (!after.has(p.key)) moves.push({ key: p.key, kind: "sink", from: p.h, to: 0, delay: 0, dur: 450 });
+  for (const p of prev) if (!after.has(p.key)) moves.push({ key: p.key, kind: "sink", from: p.h, to: 0, fx: p.x, fz: p.z, x: p.x, z: p.z, delay: 0, dur: 450 });
   return moves;
 }
 
@@ -98,9 +106,9 @@ export function projectPoint(p: V3, target: V3, R: number, az: number, el: numbe
   return { x: dot(d, r) / (depth * t * aspect), y: dot(d, u) / (depth * t) };
 }
 
-/** The smallest orbit radius at which the whole day fits, with the prototype's margins. */
-export function fitRadius(cols: Column[], aspect: number, fovDeg: number, el: number, az: number, target: V3 = CAMERA.target): number {
-  const pts = sceneBounds(cols);
+/** The smallest orbit radius at which every point fits, with the prototype's margins.
+    90 is a cap: below an aspect of about 0.4 nothing fits and the edges clip. */
+export function fitPoints(pts: V3[], aspect: number, fovDeg: number, el: number, az: number, target: V3 = CAMERA.target): number {
   const fits = (R: number) => pts.every((p) => {
     const q = projectPoint(p, target, R, az, el, fovDeg, aspect);
     return Math.abs(q.x) < 0.96 && q.y < 0.88 && q.y > -0.9;
@@ -111,4 +119,9 @@ export function fitRadius(cols: Column[], aspect: number, fovDeg: number, el: nu
     if (fits(mid)) hi = mid; else lo = mid;
   }
   return hi;
+}
+
+/** The smallest orbit radius at which the whole day fits. */
+export function fitRadius(cols: Column[], aspect: number, fovDeg: number, el: number, az: number, target: V3 = CAMERA.target): number {
+  return fitPoints(sceneBounds(cols), aspect, fovDeg, el, az, target);
 }

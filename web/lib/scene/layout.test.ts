@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { loadDigest } from "../data";
 import { buildModel } from "../model";
 import type { Digest } from "../types";
-import { CAMERA, STEP, bandX, fitRadius, layoutDay, planMorph, projectPoint, sceneBounds } from "./layout";
+import { CAMERA, STEP, bandX, fitPoints, fitRadius, layoutDay, planMorph, projectPoint, sceneBounds } from "./layout";
 
 const dec9 = buildModel(loadDigest("2026-12-09"));
 const dec10 = buildModel(loadDigest("2026-12-10"));
@@ -76,6 +76,23 @@ describe("planMorph", () => {
     expect(moves.length).toBe(new Set([...keysA, ...keysB]).size);
   });
 
+  it("a glide carries the column from its old place to its new one", () => {
+    const d = clone(loadDigest("2026-12-09"));
+    d.sectors[1].top.slice(1, 4).forEach((s) => (s.topic = "finance-1"));
+    d.sectors[1].topics = [{ id: "finance-1", label: "Fed", size: 3 }];
+    const a = layoutDay(dec9), b = layoutDay(buildModel(d));
+    const m = planMorph(a, b).find((x) => x.key === "finance-4")!;
+    const pa = a.find((c) => c.key === "finance-4")!, pb = b.find((c) => c.key === "finance-4")!;
+    expect(m.kind).toBe("glide");
+    expect(pb.z).not.toBe(pa.z);
+    expect(m).toMatchObject({ fx: pa.x, fz: pa.z, x: pb.x, z: pb.z });
+  });
+
+  it("rises and sinks stay where they stand", () => {
+    const moves = planMorph(layoutDay(dec9), layoutDay(dec10));
+    moves.filter((m) => m.kind !== "glide").forEach((m) => expect([m.fx, m.fz]).toEqual([m.x, m.z]));
+  });
+
   it("a slot that turns into a topic sinks and its thin columns rise", () => {
     const d = clone(loadDigest("2026-12-09"));
     d.sectors[1].top.slice(1, 4).forEach((s) => (s.topic = "finance-1"));
@@ -111,5 +128,12 @@ describe("fitRadius", () => {
     const a = 1240 / 540;
     expect(fitRadius(layoutDay(buildModel(loadDigest("2026-12-08"))), a, CAMERA.fov, CAMERA.el, CAMERA.az))
       .toBeGreaterThan(fitRadius(layoutDay(buildModel(quiet)), a, CAMERA.fov, CAMERA.el, CAMERA.az));
+  });
+});
+
+describe("fitPoints", () => {
+  it("is the search fitRadius runs over the day's bounds", () => {
+    const cols = layoutDay(dec9);
+    expect(fitPoints(sceneBounds(cols), 1.6, CAMERA.fov, CAMERA.el, CAMERA.az)).toBe(fitRadius(cols, 1.6, CAMERA.fov, CAMERA.el, CAMERA.az));
   });
 });
