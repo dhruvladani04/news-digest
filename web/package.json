@@ -10,7 +10,7 @@
     "start": "node e2e/serve.mjs 4321",
     "lint": "eslint",
     "typecheck": "next typegen && tsc --noEmit",
-    "test": "node -e \"for (const d of ['node_modules/.vite', 'node_modules/.vite-temp']) require('fs').rmSync(d, { recursive: true, force: true })\" && vitest run",
+    "test": "node scripts/test.mjs",
     "e2e": "playwright test"
   },
   "dependencies": {
