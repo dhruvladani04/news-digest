@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState, type Dispatch } from "react";
 import type { Action, State } from "@/lib/state";
 import type { SceneApi } from "@/lib/scene/scene";
+import { moveSelection, type NavKey } from "@/lib/nav";
 import Skyline from "./Skyline";
 
 type Props = { state: State; dispatch: Dispatch<Action>; onSelect(id: string | null, via: string): void };
@@ -50,8 +51,32 @@ export default function Figure({ state, dispatch, onSelect }: Props) {
   // the scene reads its first theme from <html data-theme>; this follows later changes
   useEffect(() => { api.current?.setTheme(state.theme); }, [state.theme]);
 
+  // arrows move between columns, Home/End jump, Enter goes to the story's link, Escape clears
+  const onKeyDown = (e: React.KeyboardEvent) => {
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    const k = e.key;
+    if (k === "Escape") { e.preventDefault(); onSelect(null, "key"); return; }
+    if (k === "Enter") {
+      e.preventDefault();
+      // in order of preference (a selector list would return the first in document order)
+      const to = ["#probe a.read", "#probe h2 a", "#probe button"].map((q) => document.querySelector<HTMLElement>(q)).find(Boolean);
+      to?.focus();
+      return;
+    }
+    if (!["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown", "Home", "End"].includes(k)) return;
+    e.preventDefault();
+    e.stopPropagation(); // the page's ← → change day; here they move between columns
+    const to = moveSelection(state.model, state.pinned, k as NavKey);
+    if (to && to !== state.pinned) onSelect(to, "key");
+  };
+  // arriving by keyboard with nothing selected starts at the loudest story
+  const onFocus = (e: React.FocusEvent<HTMLDivElement>) => {
+    if (e.target !== e.currentTarget || state.pinned || state.brief) return;
+    if (e.currentTarget.matches(":focus-visible") && state.model.loudestSlot) onSelect(state.model.loudestSlot, "key");
+  };
+
   return (
-    <div ref={host} className="fig" id="fig" tabIndex={0} role="group" aria-roledescription="landscape"
+    <div ref={host} className="fig" id="fig" tabIndex={0} role="group" aria-roledescription="landscape" onKeyDown={onKeyDown} onFocus={onFocus}
       aria-label="Landscape of the day's stories. Arrow keys move between stories, Enter reads the selected one, Escape steps back.">
       {mode === "flat" ? (
         <>

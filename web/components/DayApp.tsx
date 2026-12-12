@@ -142,24 +142,34 @@ export default function DayApp({ initial, dates }: Props) {
     addEventListener("popstate", onPop);
     return () => removeEventListener("popstate", onPop);
   }, [goDay, state.dates]);
-  // ← older, → newer, from anywhere but a text field, a dialog or the landscape (its own arrows)
+  // page keys: ← older, → newer, T theme, J/K through the story rows. Not in text
+  // fields or while a dialog is open; the landscape handles its own arrows.
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
-      if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey || e.shiftKey) return;
+      if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey) return;
       const t = e.target as HTMLElement;
-      if (t.closest?.("input, textarea, select, [contenteditable], dialog, #fig")) return;
+      if (document.querySelector("dialog[open]") || t.closest?.("input, textarea, select, [contenteditable]")) return;
+      const k = e.key;
+      if (k === "t" || k === "T") { toggleTheme(); return; }
+      if (k === "j" || k === "k") {
+        const rows = [...document.querySelectorAll<HTMLElement>("#list .row h3 a, #list .topic-toggle")].filter((x) => x.offsetParent);
+        const at = rows.indexOf(document.activeElement as HTMLElement);
+        const n = rows[at < 0 ? 0 : Math.max(0, Math.min(rows.length - 1, at + (k === "j" ? 1 : -1)))];
+        if (n) { e.preventDefault(); n.focus({ preventScroll: true }); n.scrollIntoView({ block: "center", behavior: reduced() ? "auto" : "smooth" }); }
+        return;
+      }
+      if ((k !== "ArrowLeft" && k !== "ArrowRight") || e.shiftKey || t.closest?.("#fig")) return;
       e.preventDefault();
       const now = performance.now();
       if (now - lastKey.current < KEY_GAP) return;
-      const to = neighbour(state.dates, shown.current, e.key === "ArrowLeft" ? 1 : -1);
+      const to = neighbour(state.dates, shown.current, k === "ArrowLeft" ? 1 : -1);
       if (!to) return;
       lastKey.current = now;
       goDay(to, "key");
     };
     addEventListener("keydown", onKey);
     return () => removeEventListener("keydown", onKey);
-  }, [goDay, state.dates]);
+  });
 
   // hovering a row lights its column; clicking a row (not a link or button) selects it
   const slotOf = (t: EventTarget) => (t as Element).closest?.("[data-slot-id]")?.getAttribute("data-slot-id") ?? null;
