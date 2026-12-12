@@ -1,4 +1,4 @@
-"""Build the prototype's data.js from three archived digests.
+"""Build the prototype's data.js from the seven archived digests of 4 to 10 Dec 2026.
 
 Cross-sector links: the project's own embedder (cosine on headlines) across
 sectors, top 10 + more. Topics: 9 Dec Finance "Fed decision" group, by rule.
@@ -10,7 +10,7 @@ import json, re, sys, os
 sys.path.insert(0, os.path.join(os.getcwd(), "scripts"))
 from similarity import Embedder
 
-DAYS = sorted(json.load(open("data/index.json", encoding="utf-8"))["dates"])[-7:]
+DAYS = [f"2026-12-{d:02d}" for d in range(4, 11)]  # the days the approved prototype shows
 THREAD = float(os.getenv("XT", "0.62"))
 prev_pool, next_th = [], [0]
 THRESH = float(os.getenv("XS", "0.62"))

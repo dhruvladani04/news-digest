@@ -3,7 +3,8 @@ import { SECTOR_IDS, SECTOR_SHORT, safeUrl } from "./encoding";
 import type { DayModel, Digest, Outlet, RawStory, SectorId, SectorModel, Slot, Story } from "./types";
 
 const plural = (n: number, w: string) => `${n} ${n === 1 ? w : w.replace(/y$/, "ie") + "s"}`;
-const asSector = (id: string): SectorId => (SECTOR_IDS.includes(id as SectorId) ? (id as SectorId) : "ai_tech");
+const known = (id: string): id is SectorId => SECTOR_IDS.includes(id as SectorId);
+const andList = (xs: string[]) => (xs.length < 2 ? xs.join("") : `${xs.slice(0, -1).join(", ")} and ${xs[xs.length - 1]}`);
 
 function links(r: RawStory): Outlet[] {
   const out: Outlet[] = [{ source: r.source, url: safeUrl(r.url), title: r.title }];
@@ -46,8 +47,10 @@ export const slotOutlets = (s: Slot) => Math.max(...slotStories(s).map((x) => x.
 const SLOTS = 10;
 
 export function buildModel(d: Digest): DayModel {
-  const sectors: SectorModel[] = d.sectors.map((raw) => {
-    const id = asSector(raw.id);
+  const unknown = d.sectors.filter((s) => !known(s.id)).map((s) => s.id);
+  if (unknown.length) console.warn(`Digest ${d.date}: skipping unknown sectors ${unknown.join(", ")}`);
+  const sectors: SectorModel[] = d.sectors.filter((s) => known(s.id)).map((raw) => {
+    const id = raw.id as SectorId;
     const labels = new Map((raw.topics ?? []).map((t) => [t.id, t.label]));
     const slots: Slot[] = [];
     const topicSlot = new Map<string, Extract<Slot, { kind: "topic" }>>();
@@ -79,6 +82,7 @@ export function buildModel(d: Digest): DayModel {
     generatedAt: d.generated_at,
     sectors,
     loudest: null,
+    loudestSlot: null,
     meta: {
       feedsOk: d.meta?.feeds_ok ?? 0,
       feedsTotal: d.meta?.feeds_total ?? 0,
@@ -102,6 +106,9 @@ export function buildModel(d: Digest): DayModel {
     (p, c) => (!p || c.outlets > p.outlets || (c.outlets === p.outlets && c.score > p.score) ? c : p),
     null,
   );
+  m.loudestSlot = m.loudest
+    ? m.sectors.flatMap((s) => s.slots).find((sl) => slotStories(sl).some((x) => x.id === m.loudest!.id))!.id
+    : null;
   return m;
 }
 
@@ -110,6 +117,6 @@ export function finding(m: DayModel): string {
   if (!m.loudest) return "No stories were published for this day.";
   let f = `The loudest story reached ${plural(m.loudest.outlets, "outlet")}, in ${SECTOR_SHORT[m.loudest.sector]}.`;
   const quiet = m.sectors.filter((s) => s.slots.length > 0 && s.slots.every((sl) => slotOutlets(sl) <= 1));
-  if (quiet.length) f += ` Every ${quiet.map((s) => SECTOR_SHORT[s.id]).join(" and ")} story came from a single outlet.`;
+  if (quiet.length) f += ` Every ${andList(quiet.map((s) => SECTOR_SHORT[s.id]))} story came from a single outlet.`;
   return f;
 }

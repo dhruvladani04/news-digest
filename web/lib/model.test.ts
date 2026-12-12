@@ -105,3 +105,76 @@ describe("buildModel edge cases", () => {
     expect(story.story.title).toBe("<b>&</b>");
   });
 });
+
+describe("buildModel, review follow-ups", () => {
+  it("keeps every story of a topic when top holds more than ten (the pipeline's shape)", () => {
+    const d: Digest = clone(dec9());
+    const fin = d.sectors[1];
+    // 16 stories: a 7-story topic at slot 1 plus 9 single slots
+    fin.top = [...fin.top, ...fin.more.slice(0, 6)];
+    fin.top.slice(1, 8).forEach((s) => (s.topic = "finance-1"));
+    fin.topics = [{ id: "finance-1", label: "Fed", size: 7 }];
+    const m = buildModel(d);
+    const sec = m.sectors[1];
+    expect(fin.top.length).toBe(16);
+    expect(sec.slots.length).toBe(10);
+    expect(sec.slots[2].id).toBe("finance-8");
+    expect(sec.slots.flatMap((s) => (s.kind === "story" ? [s.story] : s.stories)).length).toBe(16);
+    expect(allStories(m).map((s) => s.rank).sort((a, b) => a - b)).toEqual(Array.from({ length: 56 }, (_, i) => i + 1));
+  });
+
+  it("groups topic members that are not next to each other, and ignores unknown topic ids", () => {
+    const d: Digest = clone(dec9());
+    const fin = d.sectors[1];
+    [1, 4, 6].forEach((i) => (fin.top[i].topic = "finance-1"));
+    fin.top[8].topic = "finance-9"; // not listed in topics
+    fin.topics = [{ id: "finance-1", label: "Fed", size: 3 }];
+    const sec = buildModel(d).sectors[1];
+    expect(sec.slots.length).toBe(8);
+    const t = sec.slots[1];
+    expect(t.kind === "topic" && t.stories.map((s) => s.id)).toEqual(["finance-1", "finance-4", "finance-6"]);
+    expect(sec.slots.some((s) => s.kind === "story" && s.id === "finance-8")).toBe(true);
+  });
+
+  it("drops a sector it does not know, so ids stay unique", () => {
+    const d: Digest = clone(dec9());
+    d.sectors[4].id = "sports";
+    const m = buildModel(d);
+    expect(m.sectors.map((s) => s.id)).toEqual(["ai_tech", "finance", "geopolitics", "frontier"]);
+    const ids = allStories(m).map((s) => s.id);
+    expect(new Set(ids).size).toBe(ids.length);
+  });
+
+  it("does not list the story's own article twice", () => {
+    const d: Digest = clone(dec9());
+    const s = d.sectors[0].top[0];
+    s.also_links = [{ source: "Sister feed", url: s.url, title: s.title }];
+    const slot = buildModel(d).sectors[0].slots[0];
+    expect(slot.kind === "story" && slot.story.links.length).toBe(1);
+  });
+
+  it("spaces g evenly between the best and the worst rank", () => {
+    const stories = allStories(buildModel(dec9()));
+    const r11 = stories.find((s) => s.rank === 11)!;
+    expect(r11.g).toBeCloseTo(1 - 10 / 49, 10);
+  });
+
+  it("names the loudest story's slot", () => {
+    const d: Digest = clone(dec9());
+    const ent = d.sectors[4];
+    const loudIdx = ent.top.findIndex((s) => s.corroboration === 15);
+    ent.top[loudIdx - 1 >= 0 ? loudIdx - 1 : loudIdx + 1].topic = "entertainment-1";
+    ent.top[loudIdx].topic = "entertainment-1";
+    ent.topics = [{ id: "entertainment-1", label: "Batman", size: 2 }];
+    const m = buildModel(d);
+    const slot = m.sectors[4].slots.find((s) => s.id === m.loudestSlot)!;
+    expect(slot.kind).toBe("topic");
+    expect(buildModel(dec9()).loudestSlot).toBe(buildModel(dec9()).loudest!.id);
+  });
+
+  it("lists three single-outlet sectors as A, B and C", () => {
+    const d: Digest = clone(dec9());
+    [1, 2, 3].forEach((i) => d.sectors[i].top.forEach((s) => (s.corroboration = 1)));
+    expect(finding(buildModel(d))).toContain("Every Finance, Geopolitics and Frontier story came from a single outlet.");
+  });
+});

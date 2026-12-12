@@ -2,7 +2,7 @@ name: Tests
 
 on:
   push:
-    paths: ["scripts/**", "tests/**", "requirements.txt", "share/**", "web/**", "data/index.json", "public/index.html", ".github/workflows/test.yml"]
+    paths: ["scripts/**", "tests/**", "requirements.txt", "share/**", "web/**", "public/index.html", ".github/workflows/test.yml"]
   pull_request:
   workflow_dispatch:
 
@@ -39,7 +39,7 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "22"
           cache: npm
           cache-dependency-path: share/package-lock.json
 

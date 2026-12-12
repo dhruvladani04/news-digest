@@ -70,8 +70,8 @@ export type Story = {
   summary: string;
   links: Outlet[]; // the story's own outlet first, then each other outlet once
   topic: string | null;
-  rank: number; // 1 = best score among shown stories
-  g: number; // 1 for rank 1, 0 for the last
+  rank: number; // 1 = best score among shown stories; 0 = not shown (a "more" story)
+  g: number; // 1 for rank 1, 0 for the last shown; 0 for "more" stories
 };
 
 export type Slot =
@@ -103,5 +103,6 @@ export type DayModel = {
   generatedAt: string;
   sectors: SectorModel[];
   loudest: Story | null;
+  loudestSlot: string | null; // id of the slot holding the loudest story
   meta: DayMeta;
 };

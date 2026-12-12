@@ -7,10 +7,10 @@ export default defineConfig({
   fullyParallel: true,
   retries: process.env.CI ? 1 : 0,
   reporter: process.env.CI ? "github" : "list",
-  use: { baseURL: `http://localhost:${PORT}`, channel: "chrome", trace: "retain-on-failure" },
+  use: { baseURL: `http://127.0.0.1:${PORT}`, channel: "chrome", trace: "retain-on-failure" },
   webServer: {
     command: `npm run build && node e2e/serve.mjs ${PORT}`,
-    url: `http://localhost:${PORT}/new/`,
+    url: `http://127.0.0.1:${PORT}/new/`,
     reuseExistingServer: !process.env.CI,
     timeout: 300_000,
   },

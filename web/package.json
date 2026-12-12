@@ -5,9 +5,11 @@
   "scripts": {
     "predev": "node scripts/sync-data.mjs",
     "dev": "cross-env NEXT_PUBLIC_DATA_URL=/new/data next dev",
+    "prebuild": "node -e \"require('fs').rmSync('public/data',{recursive:true,force:true})\"",
     "build": "next build",
     "start": "node e2e/serve.mjs 4321",
     "lint": "eslint",
+    "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run",
     "e2e": "playwright test"
   },

@@ -21,8 +21,10 @@ const types = { ".html": "text/html; charset=utf-8", ".js": "text/javascript", "
 function resolve(urlPath) {
   for (const [prefix, dir] of roots) {
     if (!urlPath.startsWith(prefix)) continue;
-    let file = path.join(dir, decodeURIComponent(urlPath.slice(prefix.length)));
-    if (!file.startsWith(dir)) return null;
+    let rel;
+    try { rel = decodeURIComponent(urlPath.slice(prefix.length)); } catch { return null; }
+    let file = path.join(dir, rel);
+    if (path.relative(dir, file).startsWith("..")) return null;
     if (fs.existsSync(file) && fs.statSync(file).isDirectory()) file = path.join(file, "index.html");
     return fs.existsSync(file) ? file : null;
   }
@@ -37,4 +39,4 @@ http.createServer((req, res) => {
   if (!file) { res.writeHead(404, { "Content-Type": "text/plain" }); return res.end("Not found"); }
   res.writeHead(200, { "Content-Type": types[path.extname(file)] ?? "application/octet-stream" });
   fs.createReadStream(file).pipe(res);
-}).listen(port, () => console.log(`serving on http://localhost:${port}/new/`));
+}).listen(port, "127.0.0.1", () => console.log(`serving on http://127.0.0.1:${port}/new/`));

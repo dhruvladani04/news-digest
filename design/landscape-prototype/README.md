@@ -17,8 +17,9 @@ from the day before" sparkline.
 - `index.html`: markup and all CSS.
 - `app.js`: behaviour; the three.js scene is the `scene3` block. It loads
   three r128 from a CDN, so it needs a network connection.
-- `data.js`: 7 archived days (5 to 11 Dec 2026) baked into one file, with
-  hand-made cross-sector links and one topic (9 Dec Finance, the Fed decision).
+- `data.js`: 7 archived days (4 to 10 Dec 2026) baked into one file, with
+  cross-sector links from the project's headline embedder and one topic
+  (9 Dec Finance, the Fed decision) grouped by rule.
 - `extract.py`: rebuilds `data.js`. From the repo root, with the project's
   virtualenv (it uses `scripts/similarity.py` for the links):
 
