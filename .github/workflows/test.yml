@@ -2,7 +2,7 @@ name: Tests
 
 on:
   push:
-    paths: ["scripts/**", "tests/**", "requirements.txt", "share/**", "public/index.html", ".github/workflows/test.yml"]
+    paths: ["scripts/**", "tests/**", "requirements.txt", "share/**", "web/**", "public/index.html", ".github/workflows/test.yml"]
   pull_request:
   workflow_dispatch:
 
@@ -39,9 +39,29 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "22"
           cache: npm
           cache-dependency-path: share/package-lock.json
 
       - run: npm ci --no-audit --no-fund
       - run: npm test
+
+  # the landscape site (web/): unit tests, then a static build driven in Chrome
+  web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - run: npm ci --no-audit --no-fund
+      - run: npm test
+      - run: npx playwright test
