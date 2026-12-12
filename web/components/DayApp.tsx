@@ -1,6 +1,6 @@
 "use client";
 /* The client root: owns the day shown and everything interactive. */
-import { useEffect, useReducer, useRef, useState } from "react";
+import { memo, useCallback, useEffect, useReducer, useRef, useState } from "react";
 import type { DayModel, Story } from "@/lib/types";
 import { initialState, reducer, type Theme } from "@/lib/state";
 import { useRead } from "@/lib/read";
@@ -8,11 +8,28 @@ import { track } from "@/lib/track";
 import Masthead from "./Masthead";
 import Legend from "./Legend";
 import Rail from "./Rail";
-import StoryList from "./StoryList";
+import StoryListRaw from "./StoryList";
 import Footer from "./Footer";
 import ThemeButton from "./ThemeButton";
 import OutletPicker from "./OutletPicker";
 import ShareSheet from "./ShareSheet";
+import Figure from "./Figure";
+import Probe from "./Probe";
+import Strip from "./Strip";
+
+const StoryList = memo(StoryListRaw);
+const reduced = () => typeof matchMedia !== "undefined" && matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/** Scroll the list to a slot's row and flash it. */
+function jumpTo(slotId: string) {
+  const el = document.getElementById(`slot-${slotId}`) ?? document.getElementById(`st-${slotId}`);
+  if (!el) return;
+  el.closest("details")?.setAttribute("open", "");
+  el.scrollIntoView({ behavior: reduced() ? "auto" : "smooth", block: "center" });
+  el.classList.remove("flash");
+  void (el as HTMLElement).offsetWidth;
+  el.classList.add("flash");
+}
 
 type Props = { initial: DayModel; dates: string[] };
 
@@ -22,6 +39,7 @@ export default function DayApp({ initial, dates }: Props) {
   const { read, markRead } = useRead();
   const [picking, setPicking] = useState<Story | null>(null);
   const [sharing, setSharing] = useState<string | null>(null);
+  const sel = state.hovered ?? state.pinned;
 
   // the layout's inline script already applied the saved theme; adopt it
   useEffect(() => {
@@ -39,14 +57,20 @@ export default function DayApp({ initial, dates }: Props) {
   const newer = i > 0 ? state.dates[i - 1] : null;
   const hasTopics = model.sectors.some((s) => s.slots.some((sl) => sl.kind === "topic"));
 
-  const open = (s: Story, from = "row") => {
+  const open = useCallback((s: Story, from = "row") => {
     markRead(s.url);
     track("story_open", { from, sector: s.sector });
-  };
-  const pick = (s: Story) => {
+  }, [markRead]);
+  const openRow = useCallback((s: Story) => open(s), [open]);
+  const pick = useCallback((s: Story) => {
     setPicking(s);
     track("picker_open", { outlets: s.outlets });
-  };
+  }, []);
+  const onTopic = useCallback((label: string, isOpen: boolean) => { if (isOpen) track("topic_open", { label }); }, []);
+  const select = useCallback((id: string | null, via: string) => {
+    dispatch({ type: "select", id, via });
+    if (id) track("landscape_select", { via });
+  }, []);
   const toggleTheme = () => {
     const to: Theme = theme === "night" ? "sunrise" : "night";
     dispatch({ type: "theme", to });
@@ -57,8 +81,24 @@ export default function DayApp({ initial, dates }: Props) {
     track("share_open", { latest: i === 0 });
   };
 
+  // hovering a row lights its column; clicking a row (not a link or button) selects it
+  const slotOf = (t: EventTarget) => (t as Element).closest?.("[data-slot-id]")?.getAttribute("data-slot-id") ?? null;
+  const listEvents = {
+    onMouseOver: (e: React.MouseEvent) => dispatch({ type: "hover", id: slotOf(e.target) }),
+    onMouseLeave: () => dispatch({ type: "hover", id: null }),
+    onClick: (e: React.MouseEvent) => {
+      if ((e.target as Element).closest("a, button, summary, [role=button]")) return;
+      const id = slotOf(e.target);
+      if (id) select(id, "row");
+    },
+  };
+
   return (
     <>
+      {sel ? (
+        <style>{`.row[data-slot-id="${sel}"],.topic[data-slot-id="${sel}"]>.topic-toggle{background:color-mix(in srgb,var(--sec) 12%,transparent)}`}</style>
+      ) : null}
+      <Strip model={model} sel={sel} onSelect={(id) => { select(id, "strip"); jumpTo(id); }} />
       <div className="sky">
         <div className="top">
           <Masthead
@@ -70,19 +110,16 @@ export default function DayApp({ initial, dates }: Props) {
               <button type="button" className="ed" id="shareDay" onClick={share}>Share</button>
             </>}
           />
-          <div className="fig" id="fig" />
+          <Figure state={state} dispatch={dispatch} />
           <Legend topics={hasTopics} />
+          <Probe model={model} slotId={sel} onOpen={(s) => open(s, "probe")} onPick={pick} onJump={jumpTo} />
         </div>
       </div>
       <div className="wrap">
         <Rail model={model} read={read} />
-        <StoryList
-          model={model}
-          read={read}
-          onOpen={(s) => open(s)}
-          onPick={pick}
-          onTopic={(label, isOpen) => isOpen && track("topic_open", { label })}
-        />
+        <div {...listEvents}>
+          <StoryList model={model} read={read} onOpen={openRow} onPick={pick} onTopic={onTopic} />
+        </div>
       </div>
       <Footer model={model} />
       <OutletPicker story={picking} onClose={() => setPicking(null)} onOpen={(s) => open(s, "picker")} />
