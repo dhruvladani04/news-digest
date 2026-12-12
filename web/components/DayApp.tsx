@@ -10,6 +10,7 @@ import { longDay, prettyDay } from "@/lib/format";
 import { STOP_MS, briefStops } from "@/lib/brief";
 import { SECTOR_SHORT } from "@/lib/encoding";
 import BriefControls from "./BriefControls";
+import HowItWorks from "./HowItWorks";
 import Masthead from "./Masthead";
 import Legend from "./Legend";
 import Rail from "./Rail";
@@ -247,6 +248,7 @@ export default function DayApp({ initial, dates }: Props) {
             after={<>
               <ThemeButton theme={theme} onToggle={toggleTheme} />
               <button type="button" className="ed" id="shareDay" onClick={share}>Share</button>
+              <a className="ed howb" href="#how" onClick={() => track("how_open")}>How it works</a>
             </>}
           >
             <button type="button" className="ed play" id="play" onClick={startBrief}>
@@ -278,6 +280,7 @@ export default function DayApp({ initial, dates }: Props) {
           <StoryList key={model.date} model={model} read={read} onOpen={openRow} onPick={pick} onTopic={onTopic} onMore={onMore} />
         </div>
       </div>
+      <HowItWorks model={model} />
       <Footer model={model} />
       <OutletPicker story={picking} onClose={() => setPicking(null)} onOpen={(s) => { open(s, "picker"); setPicking(null); }} />
       <ShareSheet date={sharing} onClose={() => setSharing(null)} />
