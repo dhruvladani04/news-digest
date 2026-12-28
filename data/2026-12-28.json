@@ -1,0 +1,3645 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T12:26:32.477169+05:30",
+ "window_hours": 24,
+ "sectors": [
+  {
+   "id": "ai_tech",
+   "name": "AI & Tech",
+   "blurb": "Models, chips, platforms and the companies building them",
+   "count": 49,
+   "top": [
+    {
+     "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+     "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+     "canonical_url": "https://twitter.com/addyosmani/status/2137276318526148657",
+     "source": "Hacker News",
+     "feed": "Hacker News",
+     "tier": 3,
+     "sector": "ai_tech",
+     "author": "stefan_",
+     "published": "2026-12-28T02:32:15+00:00",
+     "summary": "878 points · 243 comments on Hacker News",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 10.88
+    },
+    {
+     "title": "It’s Official. I’m a Widget Guy Now",
+     "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+     "canonical_url": "https://wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude",
+     "source": "Wired",
+     "feed": "Wired",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "Reece Rogers",
+     "published": "2026-12-27T10:30:00+00:00",
+     "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 10.54
+    },
+    {
+     "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+     "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+     "canonical_url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+     "source": "Hacker News",
+     "feed": "Hacker News",
+     "tier": 3,
+     "sector": "ai_tech",
+     "author": "rot33",
+     "published": "2026-12-27T23:05:55+00:00",
+     "summary": "238 points · 223 comments on Hacker News",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 10.18
+    },
+    {
+     "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+     "canonical_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+     "source": "TechCrunch",
+     "feed": "TechCrunch",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "Anthony Ha",
+     "published": "2026-12-27T19:32:22+00:00",
+     "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 9.09
+    },
+    {
+     "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+     "canonical_url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+     "source": "TechCrunch",
+     "feed": "TechCrunch",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "Anthony Ha",
+     "published": "2026-12-27T22:15:00+00:00",
+     "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 8.03
+    },
+    {
+     "title": "Tired of doomscrolling? Try these apps instead",
+     "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+     "canonical_url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling",
+     "source": "TechCrunch",
+     "feed": "TechCrunch",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "Aisha Malik",
+     "published": "2026-12-27T22:00:00+00:00",
+     "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 6.48
+    },
+    {
+     "title": "Elizabeth Holmes has a new legal team",
+     "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+     "canonical_url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team",
+     "source": "TechCrunch",
+     "feed": "TechCrunch",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "Anthony Ha",
+     "published": "2026-12-27T20:46:37+00:00",
+     "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 6.28
+    },
+    {
+     "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+     "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+     "canonical_url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+     "source": "Hacker News",
+     "feed": "Hacker News",
+     "tier": 3,
+     "sector": "ai_tech",
+     "author": "acossta",
+     "published": "2026-12-27T13:29:24+00:00",
+     "summary": "392 points · 304 comments on Hacker News",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 5.82
+    },
+    {
+     "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+     "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+     "canonical_url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers",
+     "source": "TechCrunch",
+     "feed": "TechCrunch",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "Anthony Ha",
+     "published": "2026-12-27T17:18:49+00:00",
+     "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 5.78
+    },
+    {
+     "title": "Asia-Pacific ends 2026 on high cyber alert",
+     "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+     "canonical_url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+     "source": "TechCrunch",
+     "feed": "TechCrunch",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "Kate Park",
+     "published": "2026-12-27T17:00:00+00:00",
+     "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 5.73
+    }
+   ],
+   "more": [
+    {
+     "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+     "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+     "canonical_url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield",
+     "source": "TechCrunch",
+     "feed": "TechCrunch",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "Julie Bort",
+     "published": "2026-12-27T15:00:00+00:00",
+     "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 5.49
+    },
+    {
+     "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+     "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+     "canonical_url": "https://theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+     "source": "The Verge",
+     "feed": "The Verge",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "Cameron Faulkner",
+     "published": "2026-12-27T14:00:00+00:00",
+     "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it […]",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 5.38
+    },
+    {
+     "title": "The purpose of the four colored dots button on your Samsung remote",
+     "url": "https://www.engadget.com/2353332/samsung-remote-four-colored-dots-button-purpose/",
+     "canonical_url": "https://engadget.com/2353332/samsung-remote-four-colored-dots-button-purpose",
+     "source": "Engadget",
+     "feed": "Engadget",
+     "tier": 3,
+     "sector": "ai_tech",
+     "author": "Erin Carson",
+     "published": "2026-12-28T02:15:00+00:00",
+     "summary": "Samsung TV remotes have a button with four colored dots and no explanation. Here's what each color does and whether the button works on your TV.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 5.31
+    },
+    {
+     "title": "How China’s EVs became an existential threat to the US",
+     "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+     "canonical_url": "https://theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+     "source": "The Verge",
+     "feed": "The Verge",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "Andrew J. Hawkins",
+     "published": "2026-12-27T12:00:00+00:00",
+     "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the languages of China in college, Michael Dunne moved there in […]",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 5.17
+    },
+    {
+     "title": "XGody Gimbal N8 Projector Review: Outclassed by the Competition",
+     "url": "https://www.wired.com/review/xgody-gimbal-n8-projector/",
+     "canonical_url": "https://wired.com/review/xgody-gimbal-n8-projector",
+     "source": "Wired",
+     "feed": "Wired",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "John Brandon",
+     "published": "2026-12-27T12:00:00+00:00",
+     "summary": "This budget projector is frustrating to use and costs the same as much-better alternatives from Element and Soundcore.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 5.17
+    },
+    {
+     "title": "The One UI 9 features missing from the Samsung Galaxy S24 Ultra",
+     "url": "https://www.engadget.com/2354146/one-ui-9-features-missing-samsung-galaxy-s24-ultra/",
+     "canonical_url": "https://engadget.com/2354146/one-ui-9-features-missing-samsung-galaxy-s24-ultra",
+     "source": "Engadget",
+     "feed": "Engadget",
+     "tier": 3,
+     "sector": "ai_tech",
+     "author": "Isaac Egbon",
+     "published": "2026-12-28T01:30:00+00:00",
+     "summary": "Despite having the hardware capabilities, the S24 isn't getting several of the new features.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 5.15
+    },
+    {
+     "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
+     "url": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
+     "canonical_url": "https://wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead",
+     "source": "Wired",
+     "feed": "Wired",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "George Musser",
+     "published": "2026-12-27T11:30:00+00:00",
+     "summary": "Scientific scandal killed the brief promise of cold fusion, but some physicists are reviving the idea as they search for new fundamental laws of nature.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 5.13
+    },
+    {
+     "title": "The Best Air Quality Monitor for Outdoors and Indoors in 2026",
+     "url": "https://www.wired.com/story/best-air-quality-monitors/",
+     "canonical_url": "https://wired.com/story/best-air-quality-monitors",
+     "source": "Wired",
+     "feed": "Wired",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "Molly Higgins",
+     "published": "2026-12-27T11:05:00+00:00",
+     "summary": "These WIRED-tested indoor and outdoor air quality monitors give you insights into your home’s air quality, warn of potentially harmful pollutant levels, and help keep tabs on your environment.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 5.09
+    },
+    {
+     "title": "Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn",
+     "url": "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas/",
+     "canonical_url": "https://wired.com/story/expired-tired-wired-congressional-subpoenas",
+     "source": "Wired",
+     "feed": "Wired",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "Maddy Varner",
+     "published": "2026-12-27T11:00:00+00:00",
+     "summary": "After two years of the executive branch flexing its investigative powers, Congress finally gets a chance to show off its own. It’s time for the Trump administration to lawyer up.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 5.08
+    },
+    {
+     "title": "Vibe Printing Is the Future of Manufacturing",
+     "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+     "canonical_url": "https://wired.com/story/expired-tired-wired-ai-home-manufacturing",
+     "source": "Wired",
+     "feed": "Wired",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "Paresh Dave",
+     "published": "2026-12-27T11:00:00+00:00",
+     "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 5.08
+    },
+    {
+     "title": "The sound system setup mistakes you do not want to make",
+     "url": "https://www.engadget.com/2354144/sound-system-setup-mistakes/",
+     "canonical_url": "https://engadget.com/2354144/sound-system-setup-mistakes",
+     "source": "Engadget",
+     "feed": "Engadget",
+     "tier": 3,
+     "sector": "ai_tech",
+     "author": "Jonny Evans",
+     "published": "2026-12-28T01:00:00+00:00",
+     "summary": "Spending more on gear won't fix a poor setup. Find out which common sound system mistakes could be hurting your music and how to correct them.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 5.05
+    },
+    {
+     "title": "Climate Change Is Coming for Your Cup of Coffee",
+     "url": "https://www.wired.com/story/climate-change-is-coming-for-your-cup-of-coffee/",
+     "canonical_url": "https://wired.com/story/climate-change-is-coming-for-your-cup-of-coffee",
+     "source": "Wired",
+     "feed": "Wired",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "Fernanda González",
+     "published": "2026-12-27T10:30:00+00:00",
+     "summary": "With rising temperatures and increasing water stress, the quality of coffee is already on the decline and is only expected to drop further.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 5.04
+    },
+    {
+     "title": "M4 Max on Linux: up to 2.8× the battery life",
+     "url": "https://axxzywastaken.github.io/aurora-feed/",
+     "canonical_url": "https://axxzywastaken.github.io/aurora-feed",
+     "source": "Hacker News",
+     "feed": "Hacker News",
+     "tier": 3,
+     "sector": "ai_tech",
+     "author": "cwaffles",
+     "published": "2026-12-28T00:56:44+00:00",
+     "summary": "370 points · 200 comments on Hacker News",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 5.04
+    },
+    {
+     "title": "AT&T vs. Verizon: Strengths and Weaknesses of the Best Plans",
+     "url": "https://www.wired.com/story/att-vs-verizon/",
+     "canonical_url": "https://wired.com/story/att-vs-verizon",
+     "source": "Wired",
+     "feed": "Wired",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "William Antonelli",
+     "published": "2026-12-27T10:00:00+00:00",
+     "summary": "AT&T and Verizon are two major 5G cellular carriers, but their plans and features differ. We take a dive into both services.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 4.99
+    },
+    {
+     "title": "5 creative ways to use iOS Shortcuts on your iPhone",
+     "url": "https://www.engadget.com/2354141/creative-ways-to-use-ios-shortcuts-iphone/",
+     "canonical_url": "https://engadget.com/2354141/creative-ways-to-use-ios-shortcuts-iphone",
+     "source": "Engadget",
+     "feed": "Engadget",
+     "tier": 3,
+     "sector": "ai_tech",
+     "author": "Filipe Espósito",
+     "published": "2026-12-28T00:30:00+00:00",
+     "summary": "The Shortcuts app on iPhone is powerful but can be overwhelming. Try these practical workflows to put it to good use.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 4.95
+    },
+    {
+     "title": "The best small ereaders that aren't a Kindle",
+     "url": "https://www.engadget.com/2352447/best-small-ereaders/",
+     "canonical_url": "https://engadget.com/2352447/best-small-ereaders",
+     "source": "Engadget",
+     "feed": "Engadget",
+     "tier": 3,
+     "sector": "ai_tech",
+     "author": "Alec Hively",
+     "published": "2026-12-28T00:15:00+00:00",
+     "summary": "If you're looking to jump ship from the Kindle, here are the best small ereaders out there.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 4.9
+    },
+    {
+     "title": "Your Apple AirPods can warn you when you leave them behind – here's how",
+     "url": "https://www.engadget.com/2354129/apple-airpods-warn-you-before-leaving-them-behind/",
+     "canonical_url": "https://engadget.com/2354129/apple-airpods-warn-you-before-leaving-them-behind",
+     "source": "Engadget",
+     "feed": "Engadget",
+     "tier": 3,
+     "sector": "ai_tech",
+     "author": "Jonny Evans",
+     "published": "2026-12-28T00:00:00+00:00",
+     "summary": "AirPods are tiny, making them easy to leave behind. Thankfully, Apple has a feature that means the days of lost earbuds is coming to a close.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 4.85
+    },
+    {
+     "title": "The pros and cons of using dual SIM instead of two separate phones",
+     "url": "https://www.engadget.com/2354124/pros-cons-using-dual-sim-instead-two-separate-phones/",
+     "canonical_url": "https://engadget.com/2354124/pros-cons-using-dual-sim-instead-two-separate-phones",
+     "source": "Engadget",
+     "feed": "Engadget",
+     "tier": 3,
+     "sector": "ai_tech",
+     "author": "Jules Wang",
+     "published": "2026-12-27T23:30:00+00:00",
+     "summary": "Before you cancel that second phone plan, here's what daily life really looks like when two numbers have to share a pocket, a signal and a little patience.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 4.75
+    },
+    {
+     "title": "What is a SATA drive and how long do they typically last?",
+     "url": "https://www.engadget.com/2353073/sata-hard-drive-what-is-why-outdated/",
+     "canonical_url": "https://engadget.com/2353073/sata-hard-drive-what-is-why-outdated",
+     "source": "Engadget",
+     "feed": "Engadget",
+     "tier": 3,
+     "sector": "ai_tech",
+     "author": "Jack Whitcombe",
+     "published": "2026-12-27T23:00:00+00:00",
+     "summary": "Whether you're connecting a SATA drive directly to your PC or inside a USB-connected enclosure, it's important to keep drive's average lifespan in mind.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 4.66
+    },
+    {
+     "title": "4 cool ways to use your Android phone with your Googlebook laptop",
+     "url": "https://www.engadget.com/2354121/cool-ways-use-android-phone-with-googlebook-laptop/",
+     "canonical_url": "https://engadget.com/2354121/cool-ways-use-android-phone-with-googlebook-laptop",
+     "source": "Engadget",
+     "feed": "Engadget",
+     "tier": 3,
+     "sector": "ai_tech",
+     "author": "Christine Persaud",
+     "published": "2026-12-27T23:00:00+00:00",
+     "summary": "Googlebooks work best with an Android phone. Here's what they can do, together.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 4.66
+    },
+    {
+     "title": "Why some TSA checkpoints make you take your laptop out of your bag",
+     "url": "https://www.engadget.com/2354120/tsa-checkpoint-laptop-out-of-bag-why/",
+     "canonical_url": "https://engadget.com/2354120/tsa-checkpoint-laptop-out-of-bag-why",
+     "source": "Engadget",
+     "feed": "Engadget",
+     "tier": 3,
+     "sector": "ai_tech",
+     "author": "Kari Paul",
+     "published": "2026-12-27T22:30:00+00:00",
+     "summary": "It all has to do with the type of scanners being used.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 4.57
+    },
+    {
+     "title": "The pros and cons of buying an unlocked phone vs. one locked to a carrier",
+     "url": "https://www.engadget.com/2354119/pros-cons-unlocked-phones-vs-locked/",
+     "canonical_url": "https://engadget.com/2354119/pros-cons-unlocked-phones-vs-locked",
+     "source": "Engadget",
+     "feed": "Engadget",
+     "tier": 3,
+     "sector": "ai_tech",
+     "author": "Isaac Egbon",
+     "published": "2026-12-27T22:00:00+00:00",
+     "summary": "Deciding between an unlocked phone and a carrier-locked model? Weigh the pros and cons of upfront costs, carrier deals, travel freedom and resale value.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 4.48
+    },
+    {
+     "title": "How to format a USB drive on your MacBook",
+     "url": "https://www.engadget.com/2354118/how-to-format-usb-drive-macbook/",
+     "canonical_url": "https://engadget.com/2354118/how-to-format-usb-drive-macbook",
+     "source": "Engadget",
+     "feed": "Engadget",
+     "tier": 3,
+     "sector": "ai_tech",
+     "author": "Deven McClure",
+     "published": "2026-12-27T21:30:00+00:00",
+     "summary": "You should also consider which file system is best for your needs.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 4.4
+    },
+    {
+     "title": "Every new iPhone expected in 2027",
+     "url": "https://www.engadget.com/2354325/every-new-iphone-expected-in-2027/",
+     "canonical_url": "https://engadget.com/2354325/every-new-iphone-expected-in-2027",
+     "source": "Engadget",
+     "feed": "Engadget",
+     "tier": 3,
+     "sector": "ai_tech",
+     "author": "Alec Hively",
+     "published": "2026-12-27T21:15:00+00:00",
+     "summary": "The iPhone is celebrating 20 years in 2027, and Apple has a lot planned for the big anniversary.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 4.36
+    },
+    {
+     "title": "What is an equalizer and how is it different from an amplifier for your audio settings?",
+     "url": "https://www.engadget.com/2354117/equalizer-vs-amplifier-for-audio-settings/",
+     "canonical_url": "https://engadget.com/2354117/equalizer-vs-amplifier-for-audio-settings",
+     "source": "Engadget",
+     "feed": "Engadget",
+     "tier": 3,
+     "sector": "ai_tech",
+     "author": "Robin Bea",
+     "published": "2026-12-27T21:00:00+00:00",
+     "summary": "If you're looking to maximize your music listening experience, an equalizer can give you much more fine-tuned control over your audio than an amp.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 4.32
+    }
+   ],
+   "topics": []
+  },
+  {
+   "id": "finance",
+   "name": "Finance & Markets",
+   "blurb": "Macro, equities, central banks, crypto",
+   "count": 162,
+   "top": [
+    {
+     "title": "Stocks hesitant as US bill to curb China's chip access casts shadow",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2026-12-28T01:09:39+00:00",
+     "summary": "Stocks stumble at the start of final week of 2026 on chip worries. No respite for AI trade as US bill raises prospect of retaliation from China * Dollar steady ahead of Fed minutes, on pace for 8%",
+     "also_in": [
+      "Economic Times",
+      "Business Standard",
+      "Investing.com"
+     ],
+     "also_links": [
+      {
+       "source": "Economic Times",
+       "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow/articleshow/137094114.cms",
+       "title": "Global stocks hesitant as US bill to curb China's chip access casts shadow"
+      },
+      {
+       "source": "Business Standard",
+       "url": "https://www.business-standard.com/markets/news/global-stocks-hesitant-as-us-bill-to-curb-china-s-chip-access-casts-shadow-126122800058_1.html",
+       "title": "Global stocks hesitant as US Bill to curb China's chip access casts shadow"
+      },
+      {
+       "source": "Investing.com",
+       "url": "https://www.investing.com/news/stock-market-news/asia-stocks-fall-on-us-bill-targeting-chinas-access-to-ai-chips-5104243",
+       "title": "Asia stocks fall on U.S. bill targeting China’s access to AI chips"
+      }
+     ],
+     "corroboration": 4,
+     "tags": [],
+     "score": 24.58
+    },
+    {
+     "title": "Gold drops 1% as Fed rate-hike bets, firm dollar weigh",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2026-12-28T00:39:47+00:00",
+     "summary": "Gold slid in Asia as inflation fueled Federal Reserve hike expectations. Ahead of Wednesday’s minutes, markets assigned an 85% probability to a January increase. Bullion fell for three weeks and was down over 16% this year, approaching its worst annual loss since 2013.",
+     "also_in": [
+      "Economic Times",
+      "Livemint Markets"
+     ],
+     "also_links": [
+      {
+       "source": "Economic Times",
+       "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-slips-as-fed-rate-hike-bets-dampen-appeal/articleshow/137094790.cms",
+       "title": "Gold slips as Fed rate-hike bets dampen appeal"
+      },
+      {
+       "source": "Livemint Markets",
+       "url": "https://www.livemint.com/market/gold-slips-as-fed-rate-hike-bets-dampen-appeal-11798418388173.html",
+       "title": "Gold slips as Fed rate-hike bets dampen appeal"
+      }
+     ],
+     "corroboration": 3,
+     "tags": [],
+     "score": 22.98
+    },
+    {
+     "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2026-12-28T02:42:10+00:00",
+     "summary": "Indictment marks first criminal action against cloud computing group suspected of aiding smuggling to China",
+     "also_in": [
+      "Financial Times",
+      "CNBC Top News",
+      "Investing.com"
+     ],
+     "also_links": [
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1",
+       "title": "Singapore charges Megaspeed over Nvidia chip transfers"
+      },
+      {
+       "source": "CNBC Top News",
+       "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+       "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds"
+      },
+      {
+       "source": "Investing.com",
+       "url": "https://www.investing.com/news/stock-market-news/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips-5104264",
+       "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips"
+      }
+     ],
+     "corroboration": 4,
+     "tags": [],
+     "score": 21.91
+    },
+    {
+     "title": "Rupee, bonds eye quiet end to tumultuous year; oil in focus",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGFmN01YUDU5SHNFWnk4NW5fUTNpdE8xRm9BY19qaFVENlBkN19mcUVlTDdmNVE3T0NTT3k2NkJTb1V5RlhpVHhUbVh6TVdBeFJVU19oSzRWazU1R1M4QnRyREF5N216S1BQZ1ItMWEzMUNtU1pzbVozRXppcmlVTmtZMUtjWERnay1EMm9BeUZ6QUh2eDV2QVV3Q21xdjZW?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGFmN01YUDU5SHNFWnk4NW5fUTNpdE8xRm9BY19qaFVENlBkN19mcUVlTDdmNVE3T0NTT3k2NkJTb1V5RlhpVHhUbVh6TVdBeFJVU19oSzRWazU1R1M4QnRyREF5N216S1BQZ1ItMWEzMUNtU1pzbVozRXppcmlVTmtZMUtjWERnay1EMm9BeUZ6QUh2eDV2QVV3Q21xdjZW?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2026-12-28T01:42:38+00:00",
+     "summary": "The rupee could trade between 92 and 93 this week as year-end activity slows. Bank dollar sales may limit losses, but oil prices and a stronger US dollar remain risks. Government bonds are expected to stay range-bound, although rising crude could revive inflation worries. Traders will watch India’s fiscal deficit and US jobless-claims data, both due December 31.",
+     "also_in": [
+      "Economic Times"
+     ],
+     "also_links": [
+      {
+       "source": "Economic Times",
+       "url": "https://economictimes.indiatimes.com/markets/forex/rupee-bonds-eye-quiet-end-to-tumultuous-year-oil-in-focus/articleshow/137094760.cms",
+       "title": "Rupee, bonds eye quiet end to tumultuous year; oil in focus"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 16.2
+    },
+    {
+     "title": "Bangladesh’s Sheikh Hasina arrives at Indian border in attempted return",
+     "url": "https://www.ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef?syn-25a6b1a6=1",
+     "canonical_url": "https://ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "feed": "Financial Times",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2026-12-28T06:37:16+00:00",
+     "summary": "Former prime minister has vowed to go back despite having been sentenced to death in absentia",
+     "also_in": [
+      "Reuters"
+     ],
+     "also_links": [
+      {
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0UwLWNzZXVEb3FnVXc5QVdNNnFtVU9uZlduTHh4ZndUZmJ4NG44bnZKQU1SUUZlOWh2TVo3R24xbTFMWjlJSENKRWo4Tzkwd1pJWFdOZ01OWjZ5M1k2RnUtYnR6cVM1Sll4MnJLVGJhV3YxT0I1ZXJwb1lLaTdDWkVXS2hMbzZiOVJRUTVQcFFObTgtZ2RPZy03NVltQVJhbFF2dUVoNFdfMUNDU2FDUzc5bnhydl9ndlVqckxn?oc=5",
+       "title": "Ousted Bangladesh PM Hasina reaches Indian side of border for risky return home"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 14.91
+    },
+    {
+     "title": "Japanese education minister resigns over fundraising scandal, second cabinet exit",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVZ3SlAyT0RmY25jRndDMlhibUxkV1ZFdUp2aUdwa09KcW1uQzJLVHFWbmVSOWFiNVJtOW1EdVNCZnpPUlhicmtwR1Y1NlJ0WmZST2xuNW9FRTQ0RDFiRW1ZSkdUSW1naEVVdkFmNGVJaTJ3Sk5CUnl2VTNVRVRodDJpbllpdEJaUUZ6d2pwMFJMUkRXU1hGZkxn?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVZ3SlAyT0RmY25jRndDMlhibUxkV1ZFdUp2aUdwa09KcW1uQzJLVHFWbmVSOWFiNVJtOW1EdVNCZnpPUlhicmtwR1Y1NlJ0WmZST2xuNW9FRTQ0RDFiRW1ZSkdUSW1naEVVdkFmNGVJaTJ3Sk5CUnl2VTNVRVRodDJpbllpdEJaUUZ6d2pwMFJMUkRXU1hGZkxn?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2026-12-28T05:30:20+00:00",
+     "summary": "",
+     "also_in": [
+      "Investing.com"
+     ],
+     "also_links": [
+      {
+       "source": "Investing.com",
+       "url": "https://www.investing.com/news/stock-market-news/japanese-education-minister-resigns-over-fundraising-scandal-5104229",
+       "title": "Japanese education minister resigns over fundraising scandal, second cabinet exit"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 14.6
+    },
+    {
+     "title": "Trump calls Taiwan part of China in social media post",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmtYd0VrRldMdk5kbUp0cUlrallhUE92N0lQdlppX0lHc1luZnN2YnBJZ3dUVG5lNzg0QWItaU50d1dkb3ZYMFRpNzlxeDJPUGlGQ1NOMVJxanVUX3pxeWJuQS0wMldYSEV6MTVYamN0TVZ0ZkFyeFdXV3FsS1VJT2FNdkdwNUJHZVpXQzYzYkFRbTREX1RWblJ6dw?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmtYd0VrRldMdk5kbUp0cUlrallhUE92N0lQdlppX0lHc1luZnN2YnBJZ3dUVG5lNzg0QWItaU50d1dkb3ZYMFRpNzlxeDJPUGlGQ1NOMVJxanVUX3pxeWJuQS0wMldYSEV6MTVYamN0TVZ0ZkFyeFdXV3FsS1VJT2FNdkdwNUJHZVpXQzYzYkFRbTREX1RWblJ6dw?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2026-12-28T04:54:18+00:00",
+     "summary": "",
+     "also_in": [
+      "Investing.com"
+     ],
+     "also_links": [
+      {
+       "source": "Investing.com",
+       "url": "https://www.investing.com/news/stock-market-news/trump-calls-taiwan-part-of-china-in-social-media-post-5104249",
+       "title": "Trump calls Taiwan part of China in social media post"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 14.44
+    },
+    {
+     "title": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZC10RXJ3TWtUNjg3MG5SSnh4NFBidVM0QWNhSHJGWDFhRm04QmtpQmVoVXZzcTF3MUZMQjc5WU5VcHZkdEJocUc2a2VveGF4eEdMcWNmS1ZWVzBpeW1yY0FOU3pQVUxFVmQwcDNFel9NRmE2bU85a0lSNXYtWk1hLW1ZS3NuX3lJcVczM3pXaHRKU2duc2lvcncwVWxyTTVUcWhkQnEwaDU4NlBPZjItSEFmRWpaVGNOMjVUOEptR3JINVV5NVlF?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZC10RXJ3TWtUNjg3MG5SSnh4NFBidVM0QWNhSHJGWDFhRm04QmtpQmVoVXZzcTF3MUZMQjc5WU5VcHZkdEJocUc2a2VveGF4eEdMcWNmS1ZWVzBpeW1yY0FOU3pQVUxFVmQwcDNFel9NRmE2bU85a0lSNXYtWk1hLW1ZS3NuX3lJcVczM3pXaHRKU2duc2lvcncwVWxyTTVUcWhkQnEwaDU4NlBPZjItSEFmRWpaVGNOMjVUOEptR3JINVV5NVlF?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2026-12-28T02:10:23+00:00",
+     "summary": "",
+     "also_in": [
+      "Investing.com"
+     ],
+     "also_links": [
+      {
+       "source": "Investing.com",
+       "url": "https://www.investing.com/news/stock-market-news/samsung-cloud-systems-breached-through-hacked-vendor-lawmaker-says-5104244",
+       "title": "Samsung cloud systems breached through hacked vendor, lawmaker says"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 13.8
+    },
+    {
+     "title": "Axis Bank says it detected cybersecurity incident but no impact on operations",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN29Tc2ZMN0cxSkU5VC1WYWg1MlUyeHdDOW52UGVCMGg4ZFhTclV5eTc4WVBNNmNQbDhDOWFzeE9oUk9LSjZoMktLdkJjMzF6c2FFZi1JZFdIb2xkSUxybk5QakYyLUFiLWN2aXZTUm1DLTJPcW5JbjNKdFRlQUVXSkVQemZCUktfSkpTWTVHSWRqUzFfenVCUnprOElFdjVRTlRjY2Jqbm4xYndQOFdFczZjb3poVVRiV0E?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN29Tc2ZMN0cxSkU5VC1WYWg1MlUyeHdDOW52UGVCMGg4ZFhTclV5eTc4WVBNNmNQbDhDOWFzeE9oUk9LSjZoMktLdkJjMzF6c2FFZi1JZFdIb2xkSUxybk5QakYyLUFiLWN2aXZTUm1DLTJPcW5JbjNKdFRlQUVXSkVQemZCUktfSkpTWTVHSWRqUzFfenVCUnprOElFdjVRTlRjY2Jqbm4xYndQOFdFczZjb3poVVRiV0E?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2026-12-28T00:56:54+00:00",
+     "summary": "The bank said it had initiated precautionary and remedial measures, adding that its banking services remained unaffected.",
+     "also_in": [
+      "Business Standard"
+     ],
+     "also_links": [
+      {
+       "source": "Business Standard",
+       "url": "https://www.business-standard.com/markets/news/axis-bank-shares-decline-after-lender-reports-cyber-security-incident-126122800232_1.html",
+       "title": "Axis Bank shares decline after lender reports cyber security incident"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 13.54
+    },
+    {
+     "title": "India's Yes Bank rises as Japan's SMFG aims to increase stake",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObEJPNUJWRmxsLTNlSVhJMDhET0lSVUstYlhlNGZJWVMweHpVY0E2RkJOUUZrWUMtRGxScGlsZ2JCcW9CZGliaUdESTZFOG9XZ0t5TVNYUzJEWnZSU21LenRfaktjbXJuekNfN3VsWG9PVGFTM2ppbUhoTGJKNHZfYUx3VG93S3JUeUxkdlYzSGxnOFdEN3VUMzBZRVkzZUl3RWR3?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObEJPNUJWRmxsLTNlSVhJMDhET0lSVUstYlhlNGZJWVMweHpVY0E2RkJOUUZrWUMtRGxScGlsZ2JCcW9CZGliaUdESTZFOG9XZ0t5TVNYUzJEWnZSU21LenRfaktjbXJuekNfN3VsWG9PVGFTM2ppbUhoTGJKNHZfYUx3VG93S3JUeUxkdlYzSGxnOFdEN3VUMzBZRVkzZUl3RWR3?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2026-12-28T00:57:51+00:00",
+     "summary": "Yes Bank share price opened at ₹20.60 apiece on NSE today, as compared to previous close of ₹19.69 on Thursday last week and touched an intraday high of ₹20.78 on December 28.",
+     "also_in": [
+      "Livemint Markets"
+     ],
+     "also_links": [
+      {
+       "source": "Livemint Markets",
+       "url": "https://www.livemint.com/market/stock-market-news/yes-bank-shares-jump-5-today-on-fundraise-plan-japans-smfg-stake-hike-is-it-time-to-book-profits-target-returns-11798430444613.html",
+       "title": "Yes Bank shares jump 5% today on fundraise plan, Japan's SMFG stake hike | Is it time to book profits? Target, returns"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 13.54
+    }
+   ],
+   "more": [
+    {
+     "title": "Year-end lull, oil risks curb India bond moves",
+     "url": "https://economictimes.indiatimes.com/markets/bonds/year-end-lull-oil-risks-curb-india-bond-moves/articleshow/137098667.cms",
+     "canonical_url": "https://economictimes.indiatimes.com/markets/bonds/year-end-lull-oil-risks-curb-india-bond-moves/articleshow/137098667.cms",
+     "source": "Economic Times",
+     "feed": "Economic Times",
+     "tier": 2,
+     "sector": "finance",
+     "author": "",
+     "published": "2026-12-28T05:52:12+00:00",
+     "summary": "Indian government bonds traded on Monday as trading at year end slowed and oil prices stayed above $90. The 2036 bond yield fell to 7.2616%, while traders forecast a 7.22%-7.30% range for the week. Oil prices and a 3.3 trillion rupee liquidity deficit limited appetite, while inflation exceeded the central bank's tolerance limit. November retail inflation reached 6.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 15.2
+    },
+    {
+     "title": "Trump won’t sign China export controls bill but says it will become law",
+     "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
+     "canonical_url": "https://ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "feed": "Financial Times",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2026-12-27T22:58:31+00:00",
+     "summary": "President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US",
+     "also_in": [
+      "CNBC Top News"
+     ],
+     "also_links": [
+      {
+       "source": "CNBC Top News",
+       "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+       "title": "Trump says he will let export-control bill become law without his signature"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 13.16
+    },
+    {
+     "title": "Stock Market LIVE: Sensex off highs, Nifty around 25,250; auto, private bank shares lead",
+     "url": "https://www.business-standard.com/markets/news/stock-market-live-december-28-nse-bse-sensex-today-nifty50-gift-nifty-anjali-labtech-share-price-ipo-today-126122800070_1.html",
+     "canonical_url": "https://business-standard.com/markets/news/stock-market-live-december-28-nse-bse-sensex-today-nifty50-gift-nifty-anjali-labtech-share-price-ipo-today-126122800070_1.html",
+     "source": "Business Standard",
+     "feed": "Business Standard",
+     "tier": 2,
+     "sector": "finance",
+     "author": "",
+     "published": "2026-12-28T01:48:19+00:00",
+     "summary": "Sensex Today | Stock Market LIVE Updates Monday: In the broader markets, the Nifty MidCap 100 rose 0.12 per cent, while the Nifty SmallCap 100 fell 0.51 per cent",
+     "also_in": [
+      "Economic Times"
+     ],
+     "also_links": [
+      {
+       "source": "Economic Times",
+       "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-28-december-2026/liveblog/137094554.cms",
+       "title": "Stock Market Live Updates: Sensex gains 150 pts, Nifty above 25,300; IT, bank stocks rally"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 12.72
+    },
+    {
+     "title": "India's decade-long stock winning streak at risk as AI hedge fades",
+     "url": "https://www.business-standard.com/markets/news/india-s-decade-long-stock-winning-streak-at-risk-as-ai-hedge-fades-126122800092_1.html",
+     "canonical_url": "https://business-standard.com/markets/news/india-s-decade-long-stock-winning-streak-at-risk-as-ai-hedge-fades-126122800092_1.html",
+     "source": "Business Standard",
+     "feed": "Business Standard",
+     "tier": 2,
+     "sector": "finance",
+     "author": "",
+     "published": "2026-12-28T01:50:14+00:00",
+     "summary": "The NSE Nifty 50 Index has dropped more than 3% in December after posting its best month since 2020 in November, a rally that briefly erased its losses for the year and took it close to a record high",
+     "also_in": [
+      "Livemint Markets"
+     ],
+     "also_links": [
+      {
+       "source": "Livemint Markets",
+       "url": "https://www.livemint.com/market/indias-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades-11798422615070.html",
+       "title": "India’s Decade-Long Stock Winning Run at Risk as AI Hedge Fades"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 12.72
+    },
+    {
+     "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaEVOMlNKclRQcGxOSU1fTkhrQmRvc2FiQ2FiQ2c1TTNUUy1JcUR5QndOMHZhSFFjQ2JUNXFJMUhRQjdSVG50WjJySFVQcy1sUzZXRTU1NUJqQ0ZXazhSN0p1NXRTLV9VS2ZiLXBEMTdUbF90cTlXWEFfc0RXaXFBdGJIX2FqZ3BUcFc1emlKd0E1MEtVbnpaVTZpTEJqR1d1clZWaXBIUmZhNGJDS2N3QUJxMFg4SmNlWnBTSnpkOHY?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaEVOMlNKclRQcGxOSU1fTkhrQmRvc2FiQ2FiQ2c1TTNUUy1JcUR5QndOMHZhSFFjQ2JUNXFJMUhRQjdSVG50WjJySFVQcy1sUzZXRTU1NUJqQ0ZXazhSN0p1NXRTLV9VS2ZiLXBEMTdUbF90cTlXWEFfc0RXaXFBdGJIX2FqZ3BUcFc1emlKd0E1MEtVbnpaVTZpTEJqR1d1clZWaXBIUmZhNGJDS2N3QUJxMFg4SmNlWnBTSnpkOHY?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2026-12-28T01:28:50+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 12.65
+    },
+    {
+     "title": "Israel central bank chief to step down nearly two years early",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2026-12-28T01:24:04+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 12.63
+    },
+    {
+     "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2026-12-27T19:33:03+00:00",
+     "summary": "Hezbollah said its military commander Abu Issa, whose full name was Mohammed Ali Sharf, was killed in an Israeli strike on Mount Lebanon.",
+     "also_in": [
+      "CNBC Top News"
+     ],
+     "also_links": [
+      {
+       "source": "CNBC Top News",
+       "url": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html",
+       "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 12.59
+    },
+    {
+     "title": "IPO mobilisation hits ₹1.97 trn in 2026, ₹3.56 trn in pipeline for 2027",
+     "url": "https://www.business-standard.com/markets/ipo/ipo-mobilisation-hits-1-97-trn-in-2026-3-56-trn-in-pipeline-for-2027-126122800245_1.html",
+     "canonical_url": "https://business-standard.com/markets/ipo/ipo-mobilisation-hits-1-97-trn-in-2026-3-56-trn-in-pipeline-for-2027-126122800245_1.html",
+     "source": "Business Standard",
+     "feed": "Business Standard",
+     "tier": 2,
+     "sector": "finance",
+     "author": "",
+     "published": "2026-12-28T05:37:42+00:00",
+     "summary": "India's primary market witnessed a record-breaking year in 2026, with 138 companies raising Rs 1.97 lakh crore through initial public offerings (IPOs), driven by strong domestic investor participation, deep liquidity and a series of mega listings, setting the stage for potentially robust capital mobilisation in 2027.",
+     "also_in": [
+      "Economic Times"
+     ],
+     "also_links": [
+      {
+       "source": "Economic Times",
+       "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-mobilisation-hits-record-rs-1-97-lakh-cr-in-2026-rs-3-56-lakh-cr-in-pipeline-for-2027/articleshow/137098601.cms",
+       "title": "IPO mobilisation hits record Rs 1.97 lakh cr in 2026; Rs 3.56 lakh cr in pipeline for 2027"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 12.13
+    },
+    {
+     "title": "Iran says it will continue nuclear activities 'stronger than before'",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2026-12-27T13:42:06+00:00",
+     "summary": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
+     "also_in": [
+      "CNBC Top News"
+     ],
+     "also_links": [
+      {
+       "source": "CNBC Top News",
+       "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
+       "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 11.85
+    },
+    {
+     "title": "Olectra Greentech shares surge over 8% after bagging ₹800 cr order win - Buy, sell, or hold? Key levels for investors",
+     "url": "https://www.livemint.com/market/stock-market-news/olectra-greentech-share-price-surges-over-8-after-bagging-rs-800-cr-order-win-buy-sell-or-hold-key-levels-for-investors-11798430452612.html",
+     "canonical_url": "https://livemint.com/market/stock-market-news/olectra-greentech-share-price-surges-over-8-after-bagging-rs-800-cr-order-win-buy-sell-or-hold-key-levels-for-investors-11798430452612.html",
+     "source": "Livemint Markets",
+     "feed": "Livemint Markets",
+     "tier": 2,
+     "sector": "finance",
+     "author": "",
+     "published": "2026-12-28T04:14:32+00:00",
+     "summary": "Olectra Greentech shares jumped over 8% after the company bagged a ₹800 crore order for 700 electric buses from BMTC. With the stock down nearly 15% this year, what should investors do now? Check key levels.",
+     "also_in": [
+      "Business Standard"
+     ],
+     "also_links": [
+      {
+       "source": "Business Standard",
+       "url": "https://www.business-standard.com/markets/news/olectra-greentech-shares-jump-over-8-after-subsidiary-wins-700-e-bus-order-126122800154_1.html",
+       "title": "Olectra Greentech shares jump over 8% after subsidiary wins 700 e-bus order"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 11.78
+    },
+    {
+     "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
+     "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+     "canonical_url": "https://cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+     "source": "CNBC Top News",
+     "feed": "CNBC Top News",
+     "tier": 2,
+     "sector": "finance",
+     "author": "",
+     "published": "2026-12-28T03:51:54+00:00",
+     "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+     "also_in": [
+      "CNBC Markets"
+     ],
+     "also_links": [
+      {
+       "source": "CNBC Markets",
+       "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+       "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 11.69
+    },
+    {
+     "title": "US builds up military presence near Cuba as speculation of strike mounts",
+     "url": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
+     "canonical_url": "https://ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "feed": "Financial Times",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2026-12-27T08:43:44+00:00",
+     "summary": "Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises",
+     "also_in": [
+      "Reuters"
+     ],
+     "also_links": [
+      {
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
+       "title": "US warship spotted off Cuba as fears of military strike mount"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 11.39
+    },
+    {
+     "title": "Japan’s megabanks are betting billions on India’s credit boom",
+     "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+     "canonical_url": "https://cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+     "source": "CNBC Top News",
+     "feed": "CNBC Top News",
+     "tier": 2,
+     "sector": "finance",
+     "author": "",
+     "published": "2026-12-28T02:01:54+00:00",
+     "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+     "also_in": [
+      "CNBC Markets"
+     ],
+     "also_links": [
+      {
+       "source": "CNBC Markets",
+       "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+       "title": "Japan’s megabanks are betting billions on India’s credit boom"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 11.27
+    },
+    {
+     "title": "US Stock Market: Fed minutes in focus as Wall Street bets on another rate hike in January; what should investors expect?",
+     "url": "https://www.livemint.com/market/stock-market-news/us-stock-market-fed-minutes-in-focus-as-wall-street-bets-on-another-rate-hike-in-january-what-should-investors-expect-11798383398244.html",
+     "canonical_url": "https://livemint.com/market/stock-market-news/us-stock-market-fed-minutes-in-focus-as-wall-street-bets-on-another-rate-hike-in-january-what-should-investors-expect-11798383398244.html",
+     "source": "Livemint Markets",
+     "feed": "Livemint Markets",
+     "tier": 2,
+     "sector": "finance",
+     "author": "",
+     "published": "2026-12-27T15:26:17+00:00",
+     "summary": "US Stock Market: Fed minutes in focus as Wall Street bets on another rate hike in January 2027; what should investors expect?",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 11.04
+    },
+    {
+     "title": "Stock futures fall ahead of final trading week of 2026: Live updates",
+     "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+     "canonical_url": "https://cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+     "source": "CNBC Top News",
+     "feed": "CNBC Top News",
+     "tier": 2,
+     "sector": "finance",
+     "author": "",
+     "published": "2026-12-28T06:07:27+00:00",
+     "summary": "Inflation worries continue to weigh on the U.S. market, while legislation to tighten tech curbs on China could stoke tensions between the world's top two economies.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 10.77
+    },
+    {
+     "title": "Trump will not sign China AI chip bill but will let it become law",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2026-12-28T05:59:22+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 10.73
+    },
+    {
+     "title": "Israel military denies strikes that caused large fire near Beirut",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZDVBU2FmeGFhTzlGUjBhMmxkU0lzM1JZZ2d1YlNrRkJ2cEdmM0V3dE9oTnBpTmdJUnNueUZzYk9tam1XUTlMd2tsSlJfNDdsd2U3WTFhdGVzOEJ1WmpUdzYyU0FhQldnTWlxYUxuVlFYMGZPOUJEWC1BampQNVVGT3gwVVpyQURFWkI4Q2JzNWh5b1lIQ1VTakM0R2R2NkFBRVMyVmIzd1lhcDBBYzBtWVpZd1dVMUp2UHBpbVV2MjdjVFdjbzA5Sg?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZDVBU2FmeGFhTzlGUjBhMmxkU0lzM1JZZ2d1YlNrRkJ2cEdmM0V3dE9oTnBpTmdJUnNueUZzYk9tam1XUTlMd2tsSlJfNDdsd2U3WTFhdGVzOEJ1WmpUdzYyU0FhQldnTWlxYUxuVlFYMGZPOUJEWC1BampQNVVGT3gwVVpyQURFWkI4Q2JzNWh5b1lIQ1VTakM0R2R2NkFBRVMyVmIzd1lhcDBBYzBtWVpZd1dVMUp2UHBpbVV2MjdjVFdjbzA5Sg?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2026-12-28T05:36:14+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 10.63
+    },
+    {
+     "title": "Risk-sensitive currencies slide on chip worries; yen on intervention watch",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3FoMk1ZNWRtR3lsVUs4eXZ5YzhrTmFfc3poR3NvaEViWlh2R3RGdE9LTjk1cVI3aGhtYzFyd1pWTmZpeTF6QlUwN2d3dW5LU1poZ1VoT0QzMmpRVWR4Mnk0T3F0OTdWMEZWVk5WRlJuQ0hzdUlxWG5tWHhKdUo5SW01Wklzd1pYTlNLcU1VVVhBZkVqd2kwVEduSmRib1JFMTVMVDd2bw?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3FoMk1ZNWRtR3lsVUs4eXZ5YzhrTmFfc3poR3NvaEViWlh2R3RGdE9LTjk1cVI3aGhtYzFyd1pWTmZpeTF6QlUwN2d3dW5LU1poZ1VoT0QzMmpRVWR4Mnk0T3F0OTdWMEZWVk5WRlJuQ0hzdUlxWG5tWHhKdUo5SW01Wklzd1pYTlNLcU1VVVhBZkVqd2kwVEduSmRib1JFMTVMVDd2bw?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2026-12-28T05:34:04+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 10.62
+    },
+    {
+     "title": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2026-12-28T05:32:54+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 10.61
+    },
+    {
+     "title": "Rupee hits one-month low on firm dollar, waning foreign equity inflows",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNemh3akRGSkUwdmFWZVhkQ3BCTGFJUEtpWDk2NFI3MDVETzFTV3dNU3lxdEhzWTBkLVQ2dGtxZEdmYTRwalBqeUJIQ0V3Zl85XzRQZFp3T0h3TmhQT2t2QndNOHU1Z2V1R3dxQmdmc2FVQ25XMS1BdE9KT0R4UXpQLXp1WGYyc3V2clVTb2VIRVNXNGo5bmUtcjNlc2J3cXM?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNemh3akRGSkUwdmFWZVhkQ3BCTGFJUEtpWDk2NFI3MDVETzFTV3dNU3lxdEhzWTBkLVQ2dGtxZEdmYTRwalBqeUJIQ0V3Zl85XzRQZFp3T0h3TmhQT2t2QndNOHU1Z2V1R3dxQmdmc2FVQ25XMS1BdE9KT0R4UXpQLXp1WGYyc3V2clVTb2VIRVNXNGo5bmUtcjNlc2J3cXM?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2026-12-28T05:25:53+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 10.58
+    },
+    {
+     "title": "China puts brakes on infrastructure spending splurge",
+     "url": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1",
+     "canonical_url": "https://ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "feed": "Financial Times",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2026-12-28T05:00:02+00:00",
+     "summary": "Slowdown in public investment leaves the world’s second-largest economy dependent on exports for growth",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 10.47
+    },
+    {
+     "title": "Ericsson boss urges consolidation in face of threat from Musk’s Starlink",
+     "url": "https://www.ft.com/content/75d813af-7af2-445d-8a3c-dae4c7a0477a",
+     "canonical_url": "https://ft.com/content/75d813af-7af2-445d-8a3c-dae4c7a0477a",
+     "source": "Financial Times",
+     "feed": "Financial Times",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2026-12-28T05:00:02+00:00",
+     "summary": "Per Narvinger says European telecoms groups should merge to compete with larger rivals",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 10.47
+    },
+    {
+     "title": "The silent epidemic unleashed by heat",
+     "url": "https://www.ft.com/content/5266486a-b26c-4ea6-8478-fa89359d4866?syn-25a6b1a6=1",
+     "canonical_url": "https://ft.com/content/5266486a-b26c-4ea6-8478-fa89359d4866?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "feed": "Financial Times",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2026-12-28T05:00:12+00:00",
+     "summary": "With 2027 set to be the hottest year on record, scientists are beginning to grasp the toll on the body",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 10.47
+    },
+    {
+     "title": "America the unexceptional",
+     "url": "https://www.ft.com/content/6015468c-ddd6-43ee-bc3d-a8e295a094fa?syn-25a6b1a6=1",
+     "canonical_url": "https://ft.com/content/6015468c-ddd6-43ee-bc3d-a8e295a094fa?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "feed": "Financial Times",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2026-12-28T05:00:12+00:00",
+     "summary": "The things that made the country unique are slowly but surely changing",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 10.47
+    },
+    {
+     "title": "Indian shares edge lower as banks slip on cybersecurity incidents",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdW90N1pPeWVHdHZWaTE2dWVmdE51UjdKamI0T1pHcUEzaUdQdnF3bm92Mm1KeTZiUmZSRWs5MFJjWEY3NjRrQlBtU3JVOWUxZ2hPSEJhQUVUb1VlQ2dYTlpBU3U1QUp3VnNwbHhFZ0JTVU9NR05FRHZNM3l5N2hoTVRlbk02eUVhd2tueURJLWx1UzBON0E?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdW90N1pPeWVHdHZWaTE2dWVmdE51UjdKamI0T1pHcUEzaUdQdnF3bm92Mm1KeTZiUmZSRWs5MFJjWEY3NjRrQlBtU3JVOWUxZ2hPSEJhQUVUb1VlQ2dYTlpBU3U1QUp3VnNwbHhFZ0JTVU9NR05FRHZNM3l5N2hoTVRlbk02eUVhd2tueURJLWx1UzBON0E?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2026-12-28T04:35:35+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 10.37
+    }
+   ],
+   "topics": []
+  },
+  {
+   "id": "geopolitics",
+   "name": "Geopolitics & Defense",
+   "blurb": "Statecraft, conflict, trade and security",
+   "count": 183,
+   "top": [
+    {
+     "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2026-12-27T10:53:00+00:00",
+     "summary": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months.",
+     "also_in": [
+      "NPR World",
+      "The Guardian World",
+      "France 24",
+      "DW News",
+      "The Hindu Intl"
+     ],
+     "also_links": [
+      {
+       "source": "NPR World",
+       "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+       "title": "Israel kills Hezbollah military chief in major attack in Lebanon"
+      },
+      {
+       "source": "The Guardian World",
+       "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+       "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah"
+      },
+      {
+       "source": "France 24",
+       "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
+       "title": "Hezbollah commander killed near Beirut"
+      },
+      {
+       "source": "DW News",
+       "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf",
+       "title": "Israel hits east Lebanon after strike kills Hezbollah leader"
+      },
+      {
+       "source": "The Hindu Intl",
+       "url": "https://www.thehindu.com/news/international/israel-launches-wave-of-strikes-on-eastern-lebanon-in-escalating-attacks-on-hezbollah/article71862594.ece",
+       "title": "Israel launches wave of strikes on eastern Lebanon in escalating attacks on Hezbollah"
+      }
+     ],
+     "corroboration": 6,
+     "tags": [],
+     "score": 27.57
+    },
+    {
+     "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+     "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+     "canonical_url": "https://bbc.co.uk/news/articles/cr4ggw79p2qvo",
+     "source": "BBC World",
+     "feed": "BBC World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2026-12-27T22:38:00+00:00",
+     "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+     "also_in": [
+      "Reuters",
+      "AP News",
+      "France 24",
+      "The Hindu Intl"
+     ],
+     "also_links": [
+      {
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+       "title": "Trump will not sign China AI chip bill but will let it become law"
+      },
+      {
+       "source": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa3RMaS1tNHR6NmJWeVp1WGo2SXlDZ2hLcGZCalhITFhoWDNKdlBRVjhkUzBxOGppLVEyQnJNc3VQYU4tM3FHZUdFc2ZEc3FzTUxzeGF2aWxzN2pMTzR0ZjhNWTJFVFpZQmtMTG5ZZXBqR1RGU0JXLVlBRHlRWnZyaG15QVJwaXZXazhYS0dNZzJaQWFSMUh3QQ?oc=5",
+       "title": "Trump says he won’t sign chips export control bill but it will become law without him"
+      },
+      {
+       "source": "France 24",
+       "url": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions",
+       "title": "Trump says he will not sign bill tightening AI chip export restrictions"
+      },
+      {
+       "source": "The Hindu Intl",
+       "url": "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece",
+       "title": "Donald Trump won’t sign China AI chip Bill but will let it become law"
+      }
+     ],
+     "corroboration": 5,
+     "tags": [],
+     "score": 26.59
+    },
+    {
+     "title": "Serbia’s student movement says its candidate Radomir Saicic won the presidential election",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR?oc=5",
+     "source": "AP News",
+     "feed": "AP News",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2026-12-27T19:06:15+00:00",
+     "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+     "also_in": [
+      "BBC World",
+      "France 24",
+      "The Hindu Intl",
+      "DW News",
+      "Reuters",
+      "The Guardian World",
+      "Al Jazeera"
+     ],
+     "also_links": [
+      {
+       "source": "BBC World",
+       "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+       "title": "Serbia's student-led movement declares victory in presidential election"
+      },
+      {
+       "source": "France 24",
+       "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
+       "title": "Serbia's student movement declares victory of candidate Radomir Saicic in presidential election"
+      },
+      {
+       "source": "The Hindu Intl",
+       "url": "https://www.thehindu.com/news/international/serbia-election-result-radomir-saicic-president-december-28-2026/article71863137.ece",
+       "title": "Serbia’s student movement says its candidate Radomir Saicic won the presidential election"
+      },
+      {
+       "source": "DW News",
+       "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf",
+       "title": "Serbia's student movement declares victory in presidential election"
+      },
+      {
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTGdlV1p6SEpYNzQ1ZzkyaVpNczVnNGJBamNMR2dpRHhiYTcxNnlLcDdNUFBEc1JMdThjTF9lYjVvVUZ4bXJRXzRSWUR2ZXNjbElmVjgyVFJ4N19HQVh3UFAybk92Y2RBN1hyTGJNQ3NTa1ZJS3VyZE1tZDk2NXFVRGlxUUowVE1YeEpNRjBhb0hDUno4Y3c?oc=5",
+       "title": "Serbia's Saicic set to win presidential vote-pollster"
+      },
+      {
+       "source": "The Guardian World",
+       "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+       "title": "Political newcomer Saičić declares victory in Serbia’s presidential election"
+      },
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+       "title": "Serbia’s student-backed Saicic declares victory in presidential election"
+      }
+     ],
+     "corroboration": 8,
+     "tags": [],
+     "score": 26.52
+    },
+    {
+     "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+     "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+     "canonical_url": "https://npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+     "source": "NPR World",
+     "feed": "NPR World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "The Associated Press",
+     "published": "2026-12-28T03:36:30+00:00",
+     "summary": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers containing Nvidia chips.",
+     "also_in": [
+      "BBC World",
+      "Reuters",
+      "Al Jazeera",
+      "The Hindu Intl"
+     ],
+     "also_links": [
+      {
+       "source": "BBC World",
+       "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+       "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal"
+      },
+      {
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5",
+       "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips"
+      },
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
+       "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips"
+      },
+      {
+       "source": "The Hindu Intl",
+       "url": "https://www.thehindu.com/sci-tech/technology/megaspeed-charged-by-singapore-prosecutors-in-case-linked-to-nvidia/article71864125.ece",
+       "title": "Megaspeed charged by Singapore prosecutors in case linked to Nvidia"
+      }
+     ],
+     "corroboration": 5,
+     "tags": [],
+     "score": 26.12
+    },
+    {
+     "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5",
+     "source": "AP News",
+     "feed": "AP News",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2026-12-27T16:13:00+00:00",
+     "summary": "Russian attacks across Ukraine killed at least 12 people, officials said Sunday, while neighbouring Moldova and Poland reported drones crashing on their territory. Both Moscow and Kyiv have increasingly relied on long-range aerial strikes as movement along the front line has stagnated.",
+     "also_in": [
+      "Reuters",
+      "France 24",
+      "The Hindu Intl"
+     ],
+     "also_links": [
+      {
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQkJibGZyX0RCeWpXVHpmM2RhRmgzdnFTM0x1YmdrZWtFWGQ0aUhrM2xNbGdTNkNqZms0TkRqd18wdlVRaldwYlpMRDVReHVxQ05rb2lXaUEtTl9QdVU2RHhSRjFoY1JjZElFRFVLb3hqdWNrMXZXdmRWSlU1ZG4xbXpWWE5XREpGb3RGT1NpY0Vlb285M3RtUEVBMWNBR3FfQTZ2cW9PbEx3VzRBWVZrYTkxdlFtWEk0?oc=5",
+       "title": "Russian drone strikes on Ukraine kill one in Kyiv and six elsewhere"
+      },
+      {
+       "source": "France 24",
+       "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
+       "title": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions"
+      },
+      {
+       "source": "The Hindu Intl",
+       "url": "https://www.thehindu.com/news/international/ukrainian-drone-strikes-injure-nine-in-southern-russia-officials-say/article71864048.ece",
+       "title": "Ukrainian drone strikes injure nine in southern Russia, officials say"
+      }
+     ],
+     "corroboration": 4,
+     "tags": [],
+     "score": 24.14
+    },
+    {
+     "title": "At least 21 dead in crowd crush at rapper's concert in Cameroon",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVnFBMDNteUs3MVhfSkxjTlVsY1RHeXhzRUhFcHdCSm1lMGtQbDJmeUNmR0pQRHJzRGdkVElJeGg1NzljQTNjMHFVeGtsMjdveVJFRXYweVMyUFY5N2dvOFgzT2UySzdjbE83c0RKaERkcUpwRnhBYTc2QTAzb0Y4cjZINEYwWWlRcDVpWUNEanpyeW1UY0pRV2dHMWNlTDFWajJld21LV3hoU1pNLWx1b2gzY1lZdkVS?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVnFBMDNteUs3MVhfSkxjTlVsY1RHeXhzRUhFcHdCSm1lMGtQbDJmeUNmR0pQRHJzRGdkVElJeGg1NzljQTNjMHFVeGtsMjdveVJFRXYweVMyUFY5N2dvOFgzT2UySzdjbE83c0RKaERkcUpwRnhBYTc2QTAzb0Y4cjZINEYwWWlRcDVpWUNEanpyeW1UY0pRV2dHMWNlTDFWajJld21LV3hoU1pNLWx1b2gzY1lZdkVS?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2026-12-27T15:41:04+00:00",
+     "summary": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola.",
+     "also_in": [
+      "AP News",
+      "The Guardian World",
+      "The Hindu Intl",
+      "France 24"
+     ],
+     "also_links": [
+      {
+       "source": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVW5FaU16ZGNmVmFxbm9DOUFtbk5wYnBmWEQ0TTluWVIzNGgzamdXcFlyTEpBSkdaSElhOHF3NHFGMHlrbzVIekowandJNDNGd3dJZjhmbFl1ckhiSFh1UjUtUG41V1lVbm1YZGVrTm9zS2Y2b09UMkJKUmcyX2dsX2ZuQnhFRGRHQ0lNOGJVbFBZY3VxY2hsQnR6c1NyanU3eDB4NXc2S1lraEtXdXVVSnlqOVQ?oc=5",
+       "title": "A stampede ahead of French rapper Tiakola’s concert in Cameroon kills at least 21 people"
+      },
+      {
+       "source": "The Guardian World",
+       "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+       "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola"
+      },
+      {
+       "source": "The Hindu Intl",
+       "url": "https://www.thehindu.com/news/international/several-dead-in-crowd-crush-at-rapper-concert-in-cameroon/article71863133.ece",
+       "title": "At least 21 dead in crowd crush at rapper's concert in Cameroon"
+      },
+      {
+       "source": "France 24",
+       "url": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
+       "title": "🔴 Cameroon: At least 21 killed in stadium crush before French rapper's concert"
+      }
+     ],
+     "corroboration": 5,
+     "tags": [],
+     "score": 24.07
+    },
+    {
+     "title": "Ousted Bangladesh PM Hasina reaches Indian side of border for risky return home",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0UwLWNzZXVEb3FnVXc5QVdNNnFtVU9uZlduTHh4ZndUZmJ4NG44bnZKQU1SUUZlOWh2TVo3R24xbTFMWjlJSENKRWo4Tzkwd1pJWFdOZ01OWjZ5M1k2RnUtYnR6cVM1Sll4MnJLVGJhV3YxT0I1ZXJwb1lLaTdDWkVXS2hMbzZiOVJRUTVQcFFObTgtZ2RPZy03NVltQVJhbFF2dUVoNFdfMUNDU2FDUzc5bnhydl9ndlVqckxn?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0UwLWNzZXVEb3FnVXc5QVdNNnFtVU9uZlduTHh4ZndUZmJ4NG44bnZKQU1SUUZlOWh2TVo3R24xbTFMWjlJSENKRWo4Tzkwd1pJWFdOZ01OWjZ5M1k2RnUtYnR6cVM1Sll4MnJLVGJhV3YxT0I1ZXJwb1lLaTdDWkVXS2hMbzZiOVJRUTVQcFFObTgtZ2RPZy03NVltQVJhbFF2dUVoNFdfMUNDU2FDUzc5bnhydl9ndlVqckxn?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2026-12-27T13:17:31+00:00",
+     "summary": "Hasina fled to India in 2024 after a deadly student-led uprising toppled her government and plans to return despite facing a death sentence Bangladesh’s ousted prime minister Sheikh Hasina made her first public appearance since 2024 at the Indian border ⁠on Monday, ahead of a planned return home ⁠from self-imposed exile, as violence flared in ​her nation, leaving at least one dead and 20 injured.",
+     "also_in": [
+      "The Guardian World",
+      "France 24",
+      "Al Jazeera"
+     ],
+     "also_links": [
+      {
+       "source": "The Guardian World",
+       "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
+       "title": "Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh"
+      },
+      {
+       "source": "France 24",
+       "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh",
+       "title": "Ex PM Hasina to return to Bangladesh"
+      },
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
+       "title": "LIVE: Sheikh Hasina arrives at India border as she plans Bangladesh return"
+      }
+     ],
+     "corroboration": 4,
+     "tags": [],
+     "score": 21.3
+    },
+    {
+     "title": "Trump seeks to ban remittances from US to Somalia",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORy04X1FzeGQ2cGNlNllDM195ejBrbHZPV09rd0FyckFFOHI3WG44Nl9wVldaeGt5UWpIaGVlY25DNkM1VnBPcHJmNGZOLVlEaXZTS0U5RjlZT3Z6VHpNRXViSi01bGhPSVZsOUpRempjcTJOaXVlMlo0NGhuYWhQdWxCejQ3TUt3dy1CWENtS2pmZXI2QzR1MThsd084ejh6YTkw?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORy04X1FzeGQ2cGNlNllDM195ejBrbHZPV09rd0FyckFFOHI3WG44Nl9wVldaeGt5UWpIaGVlY25DNkM1VnBPcHJmNGZOLVlEaXZTS0U5RjlZT3Z6VHpNRXViSi01bGhPSVZsOUpRempjcTJOaXVlMlo0NGhuYWhQdWxCejQ3TUt3dy1CWENtS2pmZXI2QzR1MThsd084ejh6YTkw?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2026-12-27T19:09:32+00:00",
+     "summary": "The president claims Somali immigrants send stolen welfare funds to armed groups back home, without providing evidence.",
+     "also_in": [
+      "AP News",
+      "Al Jazeera",
+      "The Hindu Intl"
+     ],
+     "also_links": [
+      {
+       "source": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVW1QdlB5dmFLNFc1SmM4a0xlM3RYbkhFN0pxQXkteHNtUnJXNXRoNGdZRy1ieFpWOVN6WDV3M01TRWVDOVBGODJoVTlheElTaFhYSUpURlVEQ2ZOeFI3U1I1VlpNdENVZWlZZFJueUU0WEFGZWlWejBRWVNwNVRCRzMyejZKYkZ5RzFLTlVTeUd1OGZwVzZzQzEzQQ?oc=5",
+       "title": "Trump targets Somali remittances in new national security move"
+      },
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
+       "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’"
+      },
+      {
+       "source": "The Hindu Intl",
+       "url": "https://www.thehindu.com/news/international/trump-seeks-to-ban-remittances-from-us-to-somalia/article71862882.ece",
+       "title": "Trump seeks to ban remittances from U.S. to Somalia"
+      }
+     ],
+     "corroboration": 4,
+     "tags": [],
+     "score": 20.53
+    },
+    {
+     "title": "Japan executes 2 death row inmates including 2016 care home killer",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZmQwUEUxblhtMUxPXzcwTmRFYl9WUzE5SW4tb01Genc3Tk82N0JyM2xqeFAyY1VrT0hFUGdDaDRTNGljWEx0dk5lN3FtNGlvcFlOWU5JUUJwT1RUejhCZXozaVdnSWU1TkZzX1NqRGotSWZOS3BkNFJJc0hidEFIMElNVGxicmRJYkdj?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZmQwUEUxblhtMUxPXzcwTmRFYl9WUzE5SW4tb01Genc3Tk82N0JyM2xqeFAyY1VrT0hFUGdDaDRTNGljWEx0dk5lN3FtNGlvcFlOWU5JUUJwT1RUejhCZXozaVdnSWU1TkZzX1NqRGotSWZOS3BkNFJJc0hidEFIMElNVGxicmRJYkdj?oc=5",
+     "source": "AP News",
+     "feed": "AP News",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2026-12-28T02:06:00+00:00",
+     "summary": "One of them was Satoshi Uematsu, who was convicted of killing 19 people and injuring 26 at the Yamayuri-en residential centre near Tokyo",
+     "also_in": [
+      "The Hindu Intl",
+      "Al Jazeera"
+     ],
+     "also_links": [
+      {
+       "source": "The Hindu Intl",
+       "url": "https://www.thehindu.com/news/international/japan-executes-two-death-row-inmates-including-2016-care-home-killer/article71863844.ece",
+       "title": "Japan executes two death row inmates including 2016 care home killer"
+      },
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss",
+       "title": "Japan executes two death-row inmates"
+      }
+     ],
+     "corroboration": 3,
+     "tags": [],
+     "score": 17.78
+    },
+    {
+     "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+     "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+     "canonical_url": "https://npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+     "source": "NPR World",
+     "feed": "NPR World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "The Associated Press",
+     "published": "2026-12-27T21:12:10+00:00",
+     "summary": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports.",
+     "also_in": [
+      "The Guardian World",
+      "France 24"
+     ],
+     "also_links": [
+      {
+       "source": "The Guardian World",
+       "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+       "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers"
+      },
+      {
+       "source": "France 24",
+       "url": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action",
+       "title": "US lawmakers warn against military action in Cuba as fears of attack grow"
+      }
+     ],
+     "corroboration": 3,
+     "tags": [],
+     "score": 16.85
+    }
+   ],
+   "more": [
+    {
+     "title": "Bangladesh’s ousted Prime Minister Sheikh Hasina vows return despite death sentence",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWtzWm9tUGk0Y0xicExrclh6Q1dXNEZZLWliRm1iZlN1TVFGZVl4S0psYV9IemxxRlpKb3hid09nU2lFdjBHV3QtWXNlWF9jcTlDV2d1eFlUemREUFJidmNtV2NqekgtOHpxejJ6bnY4dTZheXB1ZzhXLVlMSEMySGFoNHgwVjBzcWxwaGJ3NnA4cm1wOElrc1lhVjNNUQ?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWtzWm9tUGk0Y0xicExrclh6Q1dXNEZZLWliRm1iZlN1TVFGZVl4S0psYV9IemxxRlpKb3hid09nU2lFdjBHV3QtWXNlWF9jcTlDV2d1eFlUemREUFJidmNtV2NqekgtOHpxejJ6bnY4dTZheXB1ZzhXLVlMSEMySGFoNHgwVjBzcWxwaGJ3NnA4cm1wOElrc1lhVjNNUQ?oc=5",
+     "source": "AP News",
+     "feed": "AP News",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2026-12-27T23:43:00+00:00",
+     "summary": "Bangladesh’s ousted prime minister Sheikh Hasina pressed ahead with plans to return from exile in India on Monday, despite facing a death sentence and threats of immediate arrest. Authorities tightened security at the Benapole border crossing as her Awami League party urged supporters to gather, raising fears of renewed unrest.",
+     "also_in": [
+      "France 24",
+      "The Hindu Intl"
+     ],
+     "also_links": [
+      {
+       "source": "France 24",
+       "url": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence",
+       "title": "Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence"
+      },
+      {
+       "source": "The Hindu Intl",
+       "url": "https://www.thehindu.com/news/international/sheikh-hasina-exile-timeline-from-resignation-and-exile-to-december-28-return-to-bangladesh/article71858442.ece",
+       "title": "Sheikh Hasina exile timeline: From 2024 ouster to December 28 return to Bangladesh"
+      }
+     ],
+     "corroboration": 3,
+     "tags": [],
+     "score": 18.79
+    },
+    {
+     "title": "At least 6 killed as boat capsizes off Ecuador's coast as heavy rains linked to El Niño lash region",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdWc2M1JoMHVxc28yNnUzcVJTMHVqaGZicUNiWEFXZndKWllzNEc3R3RjRWtBMGs1ZXFkSjNHRTl5Q2NGQUNIMDdWcVd5WXhnRVZQTi1BallnRW1NZjFwLVFKQkpkNVpoQVEtN2MxbngzWExvdjN0aWN3T3dxTS1kbW1UVlFtQVpjSmE3elFPSy12MUpDWGRna3Bn?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdWc2M1JoMHVxc28yNnUzcVJTMHVqaGZicUNiWEFXZndKWllzNEc3R3RjRWtBMGs1ZXFkSjNHRTl5Q2NGQUNIMDdWcVd5WXhnRVZQTi1BallnRW1NZjFwLVFKQkpkNVpoQVEtN2MxbngzWExvdjN0aWN3T3dxTS1kbW1UVlFtQVpjSmE3elFPSy12MUpDWGRna3Bn?oc=5",
+     "source": "AP News",
+     "feed": "AP News",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2026-12-27T19:22:47+00:00",
+     "summary": "At least six people have been killed and three reported as missing after a boat capsized off the coast of Ecuador, in an area of the country that has been recently affected by heavy rains and floods linked to the El Niño weather pattern",
+     "also_in": [
+      "The Hindu Intl",
+      "Al Jazeera"
+     ],
+     "also_links": [
+      {
+       "source": "The Hindu Intl",
+       "url": "https://www.thehindu.com/news/international/at-least-six-killed-as-boat-capsizes-off-ecuadors-coast-as-heavy-rains-linked-to-el-nino-lash-region/article71862960.ece",
+       "title": "At least six killed as boat capsizes off Ecuador’s coast as heavy rains linked to El Niño lash region"
+      },
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
+       "title": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms"
+      }
+     ],
+     "corroboration": 3,
+     "tags": [],
+     "score": 16.56
+    },
+    {
+     "title": "US Democrats, some Republicans warn against Trump attack on Cuba",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2026-12-28T01:52:25+00:00",
+     "summary": "House Minority Leader Hakeem Jeffries, a New York Democrat who will become House speaker when ​his party takes control of Congress on January 3, ‌called any military strike against Cuba a war of aggression",
+     "also_in": [
+      "The Hindu Intl"
+     ],
+     "also_links": [
+      {
+       "source": "The Hindu Intl",
+       "url": "https://www.thehindu.com/news/international/us-democrats-some-republicans-warn-against-trump-attack-on-cuba/article71863798.ece",
+       "title": "U.S. Democrats, some Republicans warn against Trump attack on Cuba"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 16.23
+    },
+    {
+     "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+     "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+     "canonical_url": "https://bbc.co.uk/news/articles/cx2447z85m8do",
+     "source": "BBC World",
+     "feed": "BBC World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2026-12-27T15:05:16+00:00",
+     "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+     "also_in": [
+      "Reuters"
+     ],
+     "also_links": [
+      {
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVVYX0FNTTlGM3JBTGxqYk04c0xVVHFISG13N3NOa0MyVXNCOXBQV2FmMXpRNU8tOTBZRExVRTRFM21wUW9sRGFsVzBHd2ZibEgyXzVXSGJfRVNVUmViZDV1QlozMWZXNEpHNGlCYmVuNHpBZ3lXRDNsMVdwcEJoSU1GTC1iVzhsTkk0dGpLVFFvMUFtNUEzOGtRYWZMZzAwcnJFTEh1cmRmRUNDZTUybDk5N2tHc05ZVmVzSjRBSEd1UzhFR3dZZlk1b2hnbmFEQVFtZXV5VQ?oc=5",
+       "title": "Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 16.0
+    },
+    {
+     "title": "Japanese education minister resigns over fundraising scandal, second cabinet exit",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVZ3SlAyT0RmY25jRndDMlhibUxkV1ZFdUp2aUdwa09KcW1uQzJLVHFWbmVSOWFiNVJtOW1EdVNCZnpPUlhicmtwR1Y1NlJ0WmZST2xuNW9FRTQ0RDFiRW1ZSkdUSW1naEVVdkFmNGVJaTJ3Sk5CUnl2VTNVRVRodDJpbllpdEJaUUZ6d2pwMFJMUkRXU1hGZkxn?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVZ3SlAyT0RmY25jRndDMlhibUxkV1ZFdUp2aUdwa09KcW1uQzJLVHFWbmVSOWFiNVJtOW1EdVNCZnpPUlhicmtwR1Y1NlJ0WmZST2xuNW9FRTQ0RDFiRW1ZSkdUSW1naEVVdkFmNGVJaTJ3Sk5CUnl2VTNVRVRodDJpbllpdEJaUUZ6d2pwMFJMUkRXU1hGZkxn?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2026-12-28T02:25:51+00:00",
+     "summary": "Grilled in parliament by opposition lawmakers since the issue surfaced in October, Seki had apologised over the incidents",
+     "also_in": [
+      "The Hindu Intl"
+     ],
+     "also_links": [
+      {
+       "source": "The Hindu Intl",
+       "url": "https://www.thehindu.com/news/international/japanese-education-minister-resigns-over-fundraising-scandal/article71863827.ece",
+       "title": "Japanese Education Minister resigns over fundraising scandal"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 15.85
+    },
+    {
+     "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+     "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+     "canonical_url": "https://npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+     "source": "NPR World",
+     "feed": "NPR World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "The Associated Press",
+     "published": "2026-12-27T08:37:15+00:00",
+     "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+     "also_in": [
+      "Reuters",
+      "AP News"
+     ],
+     "also_links": [
+      {
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWV9MNnpJZFNhM2p1em1PYkhpYWl1ZV85b1h2Zy1pUlNveUFXd0V3WFphNkxEUkNwTndDRWFJejZ0NGJraDlOWmZjS2lmMGt1M19IZEg3N0wySjNrVWNEUkVudDVwQkJCcUpBeUxHSjZOVUpOQlNyYnhvOG9FU2daQnZXWW9ha1pIQ0RQWGdPc2FGZjJleHVQOTVkalp0MWR5VjAtXzVZUlVHb3ZnQ2V0Q1gtUF9GRUtuM1UwYQ?oc=5",
+       "title": "Congo Ebola cases top 14,000, government data show"
+      },
+      {
+       "source": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQnNqNFgwRFZkYVJNd0c0QnNPQmtQeTdHcUF0Q19GMUd4Y3pUeUlraWo3d3RJVWMyQlZVTW9FVFdBVDRmSThab3B3VWZLNG81THg3MktISm5xS253b2RCcmhFbzZhNTZHdGM4V0FQOUNjRFBlZEVSQWc1V1RyeHZrdGh3dktTUG8?oc=5",
+       "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says"
+      }
+     ],
+     "corroboration": 3,
+     "tags": [],
+     "score": 15.38
+    },
+    {
+     "title": "Russia won't agree to a permanent ceasefire, Lavrov tells TASS",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdWVJTFVQaWE3MWZDTVVjTmdhRk83MUE4ZDNYcFJWTm1LYXMtNkxPa1VjTUdoN0ZHQnR6Y3M5WGhMUVNLYnZaWUJDX2FzdktrYXNpbkJCTWN2MXNUQWo3NHI1X2JJRV85WlRkR3NxeXBFQlA2XzJxNEpIT1dXT0RDSGV5aE1nX2tiTGExYml5TkwxUUE4R2RZMW5LU2xsSzNwUF9pakZ2TQ?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdWVJTFVQaWE3MWZDTVVjTmdhRk83MUE4ZDNYcFJWTm1LYXMtNkxPa1VjTUdoN0ZHQnR6Y3M5WGhMUVNLYnZaWUJDX2FzdktrYXNpbkJCTWN2MXNUQWo3NHI1X2JJRV85WlRkR3NxeXBFQlA2XzJxNEpIT1dXT0RDSGV5aE1nX2tiTGExYml5TkwxUUE4R2RZMW5LU2xsSzNwUF9pakZ2TQ?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2026-12-28T04:07:52+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 14.75
+    },
+    {
+     "title": "A group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlpFXzd3aGZRam91TVpNbmpwVGhJXzhneHZPbVc3OXlFMFpsWE0zWHFMbWh1QXdLbVVvWHM5OC1ONGs0MmlReFBQci1ZS3hfOXFJUHJYSTFUck91UWl6QnpycDM0eGtoX3JNVGZPY0ZwR3Q0ZTJoM2FHMnFoTmJxSFRPZEFrZDF0X2dNc2RIelVZalI1VENqM0hHV3lEbUF5WFZiU05WVjNTTW1NY2p1S3VLNVBMZw?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlpFXzd3aGZRam91TVpNbmpwVGhJXzhneHZPbVc3OXlFMFpsWE0zWHFMbWh1QXdLbVVvWHM5OC1ONGs0MmlReFBQci1ZS3hfOXFJUHJYSTFUck91UWl6QnpycDM0eGtoX3JNVGZPY0ZwR3Q0ZTJoM2FHMnFoTmJxSFRPZEFrZDF0X2dNc2RIelVZalI1VENqM0hHV3lEbUF5WFZiU05WVjNTTW1NY2p1S3VLNVBMZw?oc=5",
+     "source": "AP News",
+     "feed": "AP News",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2026-12-27T16:29:10+00:00",
+     "summary": "The U.S. Military is conducting maritime and amphibious training exercises in the Caribbean Sea and has announced plans to send additional personnel and resources to the U.S. naval base at Guantanamo Bay",
+     "also_in": [
+      "The Hindu Intl"
+     ],
+     "also_links": [
+      {
+       "source": "The Hindu Intl",
+       "url": "https://www.thehindu.com/news/international/what-to-know-about-rising-tensions-between-the-us-and-cuba/article71863785.ece",
+       "title": "What to know about rising tensions between the U.S. and Cuba"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 14.67
+    },
+    {
+     "title": "Israel military denies strikes that caused large fire near Beirut",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZDVBU2FmeGFhTzlGUjBhMmxkU0lzM1JZZ2d1YlNrRkJ2cEdmM0V3dE9oTnBpTmdJUnNueUZzYk9tam1XUTlMd2tsSlJfNDdsd2U3WTFhdGVzOEJ1WmpUdzYyU0FhQldnTWlxYUxuVlFYMGZPOUJEWC1BampQNVVGT3gwVVpyQURFWkI4Q2JzNWh5b1lIQ1VTakM0R2R2NkFBRVMyVmIzd1lhcDBBYzBtWVpZd1dVMUp2UHBpbVV2MjdjVFdjbzA5Sg?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZDVBU2FmeGFhTzlGUjBhMmxkU0lzM1JZZ2d1YlNrRkJ2cEdmM0V3dE9oTnBpTmdJUnNueUZzYk9tam1XUTlMd2tsSlJfNDdsd2U3WTFhdGVzOEJ1WmpUdzYyU0FhQldnTWlxYUxuVlFYMGZPOUJEWC1BampQNVVGT3gwVVpyQURFWkI4Q2JzNWh5b1lIQ1VTakM0R2R2NkFBRVMyVmIzd1lhcDBBYzBtWVpZd1dVMUp2UHBpbVV2MjdjVFdjbzA5Sg?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2026-12-28T05:36:14+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 14.63
+    },
+    {
+     "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+     "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+     "canonical_url": "https://theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+     "source": "The Guardian World",
+     "feed": "The Guardian World",
+     "tier": 2,
+     "sector": "geopolitics",
+     "author": "Guardian staff and agencies",
+     "published": "2026-12-27T07:03:22+00:00",
+     "summary": "Hasina will attempt to enter Bangladesh on Monday, her Awami League party says, after living in exile in India since fleeing mass uprising in 2024 Ousted Bangladesh prime minister Sheikh Hasina faces immediate arrest if she returns from exile in India, the country’s chief prosecutor warned on Sunday, a day before her avowed homecoming.",
+     "also_in": [
+      "France 24",
+      "The Hindu Intl"
+     ],
+     "also_links": [
+      {
+       "source": "France 24",
+       "url": "https://www.france24.com/en/hasina-faces-arrest-threat-from-bangladeshi-government",
+       "title": "Hasina faces arrest threat from Bangladeshi government"
+      },
+      {
+       "source": "The Hindu Intl",
+       "url": "https://www.thehindu.com/news/international/bangladesh-tightens-border-security-amid-tensions-over-hasinas-planned-return/article71861318.ece",
+       "title": "Sheikh Hasina to be ‘arrested immediately’ if she returns: Bangladesh chief prosecutor"
+      }
+     ],
+     "corroboration": 3,
+     "tags": [],
+     "score": 14.26
+    },
+    {
+     "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+     "canonical_url": "https://bbc.co.uk/news/articles/cw5yy4l24873o",
+     "source": "BBC World",
+     "feed": "BBC World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2026-12-27T07:07:59+00:00",
+     "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+     "also_in": [
+      "The Hindu Intl"
+     ],
+     "also_links": [
+      {
+       "source": "The Hindu Intl",
+       "url": "https://www.thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece",
+       "title": "Hezbollah senior commander killed in Israeli strike, armed group confirms"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 13.76
+    },
+    {
+     "title": "China completes US trade barrier probes, holds back findings",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2026-12-27T16:54:48+00:00",
+     "summary": "The announcement ‌comes at a delicate moment for the world's two largest ‌economies; Their six-month extension of ‌the ⁠truce to July 10 has ⁠not removed the risk of fresh conflict over technology and tariffs",
+     "also_in": [
+      "The Hindu Intl"
+     ],
+     "also_links": [
+      {
+       "source": "The Hindu Intl",
+       "url": "https://www.thehindu.com/news/international/china-completes-us-trade-barrier-probes-holds-back-findings/article71862736.ece",
+       "title": "China completes U.S. trade barrier probes, holds back findings"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 13.72
+    },
+    {
+     "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZmI5a3N5N0tnNWFRUFBBNDc2YTJ0M0pwQ2R5emZZZ196ZkZhVHM1QUwzME5qWUthWjJvMzA5c3Q0ekpERzdUY3psRzAzTzdIck9fdllOcnpEQk9fRFJ4VzhHY0hXRGhxRGRKaC12UXlnekxyNUFKSUswY19CRUxETzlqTEd4UURDSG8yOWpJN3hDOXJhRVpGdUdRckdSejF5akxMa3h4MWw0RGE1cGwxdW9XYnpOSkZPU0JpTUJpVmtrdUhBa3M2bTN3?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZmI5a3N5N0tnNWFRUFBBNDc2YTJ0M0pwQ2R5emZZZ196ZkZhVHM1QUwzME5qWUthWjJvMzA5c3Q0ekpERzdUY3psRzAzTzdIck9fdllOcnpEQk9fRFJ4VzhHY0hXRGhxRGRKaC12UXlnekxyNUFKSUswY19CRUxETzlqTEd4UURDSG8yOWpJN3hDOXJhRVpGdUdRckdSejF5akxMa3h4MWw0RGE1cGwxdW9XYnpOSkZPU0JpTUJpVmtrdUhBa3M2bTN3?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2026-12-27T15:41:07+00:00",
+     "summary": "The appointments come a day after Iraq raised its ‌security and military readiness to the highest level following threats by the group against Zaidi's business partners and a warning to residents near ‌the U.S. embassy in Baghdad to move away",
+     "also_in": [
+      "The Hindu Intl"
+     ],
+     "also_links": [
+      {
+       "source": "The Hindu Intl",
+       "url": "https://www.thehindu.com/news/international/iraq-appoints-new-military-commanders-amid-rising-tensions-with-iran-backed-militia/article71862664.ece",
+       "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 13.57
+    },
+    {
+     "title": "Iran says it will continue nuclear activities 'stronger than before'",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2026-12-27T14:09:41+00:00",
+     "summary": "Tehran has ‌not ⁠disclosed what happened to its stock ⁠of highly enriched uranium, which included material close to weapons grade that remains unaccounted for",
+     "also_in": [
+      "The Hindu Intl"
+     ],
+     "also_links": [
+      {
+       "source": "The Hindu Intl",
+       "url": "https://www.thehindu.com/news/international/iran-says-it-will-continue-nuclear-activities-stronger-than-before/article71862352.ece",
+       "title": "Iran says it will continue nuclear activities 'stronger than before'"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 13.4
+    },
+    {
+     "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+     "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+     "canonical_url": "https://npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+     "source": "NPR World",
+     "feed": "NPR World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "The Associated Press",
+     "published": "2026-12-27T07:31:29+00:00",
+     "summary": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule.",
+     "also_in": [
+      "The Hindu Intl"
+     ],
+     "also_links": [
+      {
+       "source": "The Hindu Intl",
+       "url": "https://www.thehindu.com/news/international/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts/article71861466.ece",
+       "title": "Serbia votes in presidential election in the wake of deadly factory blasts"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 13.29
+    },
+    {
+     "title": "Donald Trump calls Fed the ‘biggest’ U.S. enemy over China or Russia",
+     "url": "https://www.thehindu.com/news/international/donald-trump-calls-fed-the-biggest-us-enemy-over-china-or-russia/article71863778.ece",
+     "canonical_url": "https://thehindu.com/news/international/donald-trump-calls-fed-the-biggest-us-enemy-over-china-or-russia/article71863778.ece",
+     "source": "The Hindu Intl",
+     "feed": "The Hindu Intl",
+     "tier": 2,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2026-12-28T03:55:21+00:00",
+     "summary": "The Fed hiked rates twice in 2026, with the most recent increase occurring earlier this month to 4.25%, citing persistent inflation",
+     "also_in": [
+      "Al Jazeera"
+     ],
+     "also_links": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
+       "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 13.2
+    },
+    {
+     "title": "New York family killed in crash while driving son home from jail after his charges were dropped",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa05qM0Y5UnU4VHpORlZFVDkzNVZFQWxZbmxGTkFTZUwwY0l1d1JYbkMtVk5hWkZGWk15SjR5TkxCcjNycXpiTUlaeXJUcUd3dnhVWXpHMEc1VUM4cmhlR3hhMUVocnFLUnp1T1FGZHlUR3ZEOXV1SjZsdmRZRDE3aDIzbWk1cUFZc3E1c0hwdDFDcWp6WWlN?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa05qM0Y5UnU4VHpORlZFVDkzNVZFQWxZbmxGTkFTZUwwY0l1d1JYbkMtVk5hWkZGWk15SjR5TkxCcjNycXpiTUlaeXJUcUd3dnhVWXpHMEc1VUM4cmhlR3hhMUVocnFLUnp1T1FGZHlUR3ZEOXV1SjZsdmRZRDE3aDIzbWk1cUFZc3E1c0hwdDFDcWp6WWlN?oc=5",
+     "source": "AP News",
+     "feed": "AP News",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2026-12-27T22:18:00+00:00",
+     "summary": "Two parents and two brothers in Lopez family died in New York on Wednesday after a box truck struck their car A community in Brooklyn, New York , is mourning the loss of four family members who were killed in car crash after picking up a son who had been wrongfully accused of rape and arrested, before being cleared and released from an upstate New York detention center.",
+     "also_in": [
+      "The Guardian World"
+     ],
+     "also_links": [
+      {
+       "source": "The Guardian World",
+       "url": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
+       "title": "US family killed in crash while driving wrongfully accused son home from jail"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 13.04
+    },
+    {
+     "title": "Israeli shelling damages water pumping station in southern Syria",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYzFYVU8ydXNlbDFCb190YnVzaHFtcXJqMG90OEZFaXJ0RzNwRmhaNzNPWVRDRExUdFFnMUM5ZTlWcmJsaGlNZExQVlQ1QWtxR3JKYXFaeHp3VEdLdmxFWkZhVkcwdEVpUkc2bVBWWDVyVW5Tcjl5d2g3emRyTE5SWGF5MVZ3RjB2djY2c28xcmtsaFdQY0IyNXg3SjJBcGE1VFluMnFXRE9pQjdiRGxMVEdkTDZIdw?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYzFYVU8ydXNlbDFCb190YnVzaHFtcXJqMG90OEZFaXJ0RzNwRmhaNzNPWVRDRExUdFFnMUM5ZTlWcmJsaGlNZExQVlQ1QWtxR3JKYXFaeHp3VEdLdmxFWkZhVkcwdEVpUkc2bVBWWDVyVW5Tcjl5d2g3emRyTE5SWGF5MVZ3RjB2djY2c28xcmtsaFdQY0IyNXg3SjJBcGE1VFluMnFXRE9pQjdiRGxMVEdkTDZIdw?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2026-12-27T09:42:19+00:00",
+     "summary": "It was not immediately clear whether there was any link between that incident and ‌the shelling that damaged the pumping station, which ​is located near Israel's area of operations",
+     "also_in": [
+      "The Hindu Intl"
+     ],
+     "also_links": [
+      {
+       "source": "The Hindu Intl",
+       "url": "https://www.thehindu.com/news/international/israeli-shelling-damages-water-pumping-station-in-southern-syria/article71862734.ece",
+       "title": "Israeli shelling damages water pumping station in southern Syria"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 12.97
+    },
+    {
+     "title": "Man arrested in 1970 killing of teen in Colorado",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONGhwUHZTV0xLZTRvdEl0dnBpV1Q5VTl5WVI5SC1URDI0M0l5WkktTUgxX19RRjFLbEdjSHhSVGprdmhFX2I5UXUycHVMMXlCN1E5LUwxT041NF80aVNPSDVELUFUYlMxbWlCdkJWenNtd0E0T0lKZ0dfakRiaDFiU1VkMDlXNm1fNm5RMGNFV1pGZ2cxOEE?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONGhwUHZTV0xLZTRvdEl0dnBpV1Q5VTl5WVI5SC1URDI0M0l5WkktTUgxX19RRjFLbEdjSHhSVGprdmhFX2I5UXUycHVMMXlCN1E5LUwxT041NF80aVNPSDVELUFUYlMxbWlCdkJWenNtd0E0T0lKZ0dfakRiaDFiU1VkMDlXNm1fNm5RMGNFV1pGZ2cxOEE?oc=5",
+     "source": "AP News",
+     "feed": "AP News",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2026-12-27T18:46:12+00:00",
+     "summary": "William Lewis charged with murder of Marilee Burt, 15, after his DNA swab matched evidence recovered from her body Colorado authorities investigating the 1970 killing and sexual assault of a teen cheerleader jailed a 75-year-old man as the suspect in the case two days before Christmas, according to authorities.",
+     "also_in": [
+      "The Guardian World"
+     ],
+     "also_links": [
+      {
+       "source": "The Guardian World",
+       "url": "https://www.theguardian.com/us-news/2026/dec/27/colorado-arrest-murder-cold-case",
+       "title": "Colorado authorities arrest 75-year-old man over 1970 murder of teen girl"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 12.48
+    },
+    {
+     "title": "Vodafone says it was hit by cyberattack before Christmas",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNGJUTlAxVUtGaUJ2aEw3b0VrdU1hTGpHd0E2NmRaMkRNc1JndkVWSHljdFAteExZNmIxcTJzc3ZXa2tuZGFFUlhMMFlZOGN4dmhabGtHTlliY1gzNjNOY1VBZVQtRVU3NE54THRweFpiZXkwa0NJcXMwYU5wVHRjQkk3VDdLcm5teVdweGotSlNRWEVza3dUQ1BEU1FBcG0yaUxpMDFFa1U3ZVRrenloVlFmejJXS2NO?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNGJUTlAxVUtGaUJ2aEw3b0VrdU1hTGpHd0E2NmRaMkRNc1JndkVWSHljdFAteExZNmIxcTJzc3ZXa2tuZGFFUlhMMFlZOGN4dmhabGtHTlliY1gzNjNOY1VBZVQtRVU3NE54THRweFpiZXkwa0NJcXMwYU5wVHRjQkk3VDdLcm5teVdweGotSlNRWEVza3dUQ1BEU1FBcG0yaUxpMDFFa1U3ZVRrenloVlFmejJXS2NO?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2026-12-27T16:45:00+00:00",
+     "summary": "",
+     "also_in": [
+      "AP News"
+     ],
+     "also_links": [
+      {
+       "source": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWjR4RTlSQ2N5SDlwcjc3dHMtQkd6QTBudG1pQ2FRWWVDcV8zaVJDNUwwdndQRDVyQ2Z3bXVZaXBFTm1NeHk4TXNOaWlMS0VPeG5aQ3lkNW1sU0M1Vl9ZNlBjVENMcUxVajI5QnpDTXVmUXU1Z0h0d0lCSUN1bW5wcjNuU3QzM3FkcTBLYWMtUlpHdw?oc=5",
+       "title": "UK telecommunications company Vodafone says digital business hit by a cyberattack"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 12.2
+    },
+    {
+     "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+     "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+     "canonical_url": "https://bbc.co.uk/news/videos/cmjrr8nyyrjyo",
+     "source": "BBC World",
+     "feed": "BBC World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2026-12-27T16:40:24+00:00",
+     "summary": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 12.19
+    },
+    {
+     "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
+     "source": "AP News",
+     "feed": "AP News",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2026-12-27T16:29:10+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 12.17
+    },
+    {
+     "title": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2026-12-28T05:32:54+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 12.11
+    },
+    {
+     "title": "Trump calls Taiwan part of China in social media post",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmtYd0VrRldMdk5kbUp0cUlrallhUE92N0lQdlppX0lHc1luZnN2YnBJZ3dUVG5lNzg0QWItaU50d1dkb3ZYMFRpNzlxeDJPUGlGQ1NOMVJxanVUX3pxeWJuQS0wMldYSEV6MTVYamN0TVZ0ZkFyeFdXV3FsS1VJT2FNdkdwNUJHZVpXQzYzYkFRbTREX1RWblJ6dw?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmtYd0VrRldMdk5kbUp0cUlrallhUE92N0lQdlppX0lHc1luZnN2YnBJZ3dUVG5lNzg0QWItaU50d1dkb3ZYMFRpNzlxeDJPUGlGQ1NOMVJxanVUX3pxeWJuQS0wMldYSEV6MTVYamN0TVZ0ZkFyeFdXV3FsS1VJT2FNdkdwNUJHZVpXQzYzYkFRbTREX1RWblJ6dw?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2026-12-28T04:54:59+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 11.95
+    },
+    {
+     "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+     "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+     "canonical_url": "https://bbc.co.uk/news/articles/cmrllk3glgp1o",
+     "source": "BBC World",
+     "feed": "BBC World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2026-12-27T12:01:12+00:00",
+     "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 11.68
+    }
+   ],
+   "topics": []
+  },
+  {
+   "id": "frontier",
+   "name": "Startups, Science & Energy",
+   "blurb": "Funding, research breakthroughs, the energy transition",
+   "count": 17,
+   "top": [
+    {
+     "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+     "canonical_url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba",
+     "source": "NASA",
+     "feed": "NASA",
+     "tier": 1,
+     "sector": "frontier",
+     "author": "",
+     "published": "2026-12-28T05:05:00+00:00",
+     "summary": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Moon Corona, Halo, […]",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 10.49
+    },
+    {
+     "title": "Counting Down to 2027: Four",
+     "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+     "canonical_url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four",
+     "source": "NASA",
+     "feed": "NASA",
+     "tier": 1,
+     "sector": "frontier",
+     "author": "",
+     "published": "2026-12-28T05:01:00+00:00",
+     "summary": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 10.47
+    },
+    {
+     "title": "Kea parrots and dolphins may use play calls to express joy beyond play",
+     "url": "https://phys.org/news/2026-12-kea-parrots-dolphins-play-joy.html",
+     "canonical_url": "https://phys.org/news/2026-12-kea-parrots-dolphins-play-joy.html",
+     "source": "Phys.org",
+     "feed": "Phys.org",
+     "tier": 2,
+     "sector": "frontier",
+     "author": "",
+     "published": "2026-12-27T22:00:01+00:00",
+     "summary": "Research from the \"Joyful by Nature\" project compares expressions of joy in three distantly related, socially complex species. The study, published in the Proceedings of the National Academy of Sciences, is led by researchers from the University of California, Santa Barbara; the University of South Alabama; the University of Canterbury; Indiana University Bloomington; the University of St Andrews; and Universitat…",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 8.48
+    },
+    {
+     "title": "Sex change could protect anemonefish populations against extinction risk, study finds",
+     "url": "https://phys.org/news/2026-12-sex-anemonefish-populations-extinction.html",
+     "canonical_url": "https://phys.org/news/2026-12-sex-anemonefish-populations-extinction.html",
+     "source": "Phys.org",
+     "feed": "Phys.org",
+     "tier": 2,
+     "sector": "frontier",
+     "author": "",
+     "published": "2026-12-27T20:20:01+00:00",
+     "summary": "Anemonefish, also known as clownfish, are small, brightly colored fish that inhabit coral reefs in the Indo-Pacific. These fish live in organized social hierarchies, where only the two highest-ranking individuals breed.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 8.21
+    },
+    {
+     "title": "Archaeologists uncover a 3,800-year-old burial mystery on Spain’s coast",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm",
+     "canonical_url": "https://sciencedaily.com/releases/2026/12/261215010446.htm",
+     "source": "Science Daily",
+     "feed": "Science Daily",
+     "tier": 2,
+     "sector": "frontier",
+     "author": "",
+     "published": "2026-12-27T15:36:54+00:00",
+     "summary": "Ancient tombs discovered in southern Spain reveal that massive communal burial monuments remained in use far longer than previously understood. Researchers suspect these structures may have even been built during the Bronze Age, potentially rewriting part of Iberia’s prehistoric history.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 7.56
+    },
+    {
+     "title": "AI Firms Are Service Providers, Not Intermediaries: Ashwini Vaishnaw",
+     "url": "https://inc42.com/buzz/ai-firms-are-service-providers-not-intermediaries-ashwini-vaishnaw/",
+     "canonical_url": "https://inc42.com/buzz/ai-firms-are-service-providers-not-intermediaries-ashwini-vaishnaw",
+     "source": "Inc42",
+     "feed": "Inc42",
+     "tier": 3,
+     "sector": "frontier",
+     "author": "Md Zakariya Khan",
+     "published": "2026-12-28T06:02:48+00:00",
+     "summary": "The Centre views companies developing generative AI applications as service providers rather than intermediaries, Union Electronics and IT Minister Ashwini…",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 6.25
+    },
+    {
+     "title": "Axis Bank Joins Growing List Of Indian Banks Hit By Cyberattacks",
+     "url": "https://inc42.com/buzz/axis-bank-joins-growing-list-of-indian-banks-hit-by-cyberattacks/",
+     "canonical_url": "https://inc42.com/buzz/axis-bank-joins-growing-list-of-indian-banks-hit-by-cyberattacks",
+     "source": "Inc42",
+     "feed": "Inc42",
+     "tier": 3,
+     "sector": "frontier",
+     "author": "Anjali Jain",
+     "published": "2026-12-28T05:40:35+00:00",
+     "summary": "Axis Bank disclosed a cybersecurity incident yesterday, joining several Indian financial institutions that have reported security incidents in recent weeks.…",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 6.15
+    },
+    {
+     "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+     "canonical_url": "https://sciencedaily.com/releases/2026/12/261221080327.htm",
+     "source": "Science Daily",
+     "feed": "Science Daily",
+     "tier": 2,
+     "sector": "frontier",
+     "author": "",
+     "published": "2026-12-27T16:03:59+00:00",
+     "summary": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 5.62
+    },
+    {
+     "title": "The mummy’s curse may be real, but it’s not supernatural",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215075915.htm",
+     "canonical_url": "https://sciencedaily.com/releases/2026/12/261215075915.htm",
+     "source": "Science Daily",
+     "feed": "Science Daily",
+     "tier": 2,
+     "sector": "frontier",
+     "author": "",
+     "published": "2026-12-27T15:58:36+00:00",
+     "summary": "The mummy’s curse may be more than an ancient legend, as scientists warn that mummified remains sold online could harbor dangerous fungal spores and toxic embalming chemicals. Inadequate safety precautions and largely unregulated international shipping practices could expose unsuspecting members of the public to these hidden hazards.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 5.61
+    },
+    {
+     "title": "The Moon may be hiding 100 million years of exploding stars",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm",
+     "canonical_url": "https://sciencedaily.com/releases/2026/12/261213035446.htm",
+     "source": "Science Daily",
+     "feed": "Science Daily",
+     "tier": 2,
+     "sector": "frontier",
+     "author": "",
+     "published": "2026-12-27T15:12:28+00:00",
+     "summary": "The Moon’s battered surface may hold a remarkable record of exploding stars stretching back 100 million years or more. Researchers at the University of Hawai‘i have developed a mathematical model that decodes how billions of meteorite impacts have mixed and buried radioactive stardust deposited by distant supernovas.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 5.51
+    }
+   ],
+   "more": [
+    {
+     "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+     "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+     "canonical_url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield",
+     "source": "TechCrunch Startups",
+     "feed": "TechCrunch Startups",
+     "tier": 2,
+     "sector": "frontier",
+     "author": "Julie Bort",
+     "published": "2026-12-27T15:00:00+00:00",
+     "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 5.49
+    },
+    {
+     "title": "Vanishing beavers may have helped spread the ancestral language of Finnish and Hungarian",
+     "url": "https://phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html",
+     "canonical_url": "https://phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html",
+     "source": "Phys.org",
+     "feed": "Phys.org",
+     "tier": 2,
+     "sector": "frontier",
+     "author": "",
+     "published": "2026-12-27T15:00:01+00:00",
+     "summary": "Around 4,200 years ago, a climate event known as the 4.2 ka event reshaped landscapes and cultures across Eurasia. It may also help explain the early spread of the ancestral Uralic languages that would give rise to Finnish, Hungarian and dozens of other languages.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 5.49
+    },
+    {
+     "title": "The Profit Report Card, India’s AI Epicentre & More…",
+     "url": "https://inc42.com/buzz/the-profit-report-card-indias-ai-epicentre-more/",
+     "canonical_url": "https://inc42.com/buzz/the-profit-report-card-indias-ai-epicentre-more",
+     "source": "Inc42",
+     "feed": "Inc42",
+     "tier": 3,
+     "sector": "frontier",
+     "author": "Team Inc42",
+     "published": "2026-12-28T02:30:33+00:00",
+     "summary": "Indian Startups’ Profitability Check For years, Paytm and Meesho symbolised India’s cash-burning startup era. In 2026, both flipped the script…",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 5.37
+    },
+    {
+     "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
+     "canonical_url": "https://sciencedaily.com/releases/2026/12/261220235618.htm",
+     "source": "Science Daily",
+     "feed": "Science Daily",
+     "tier": 2,
+     "sector": "frontier",
+     "author": "",
+     "published": "2026-12-27T11:04:16+00:00",
+     "summary": "Inspired by human skin, researchers have engineered a waterproof, flame-retardant coating that dramatically reduces heat release and slows the growth of fires. The durable spray-on material could transform fire protection for everything from fabrics and cardboard to flexible devices.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 5.09
+    },
+    {
+     "title": "Indian Startup IPO Tracker 2026",
+     "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
+     "canonical_url": "https://inc42.com/features/indian-startup-ipo-tracker-2026",
+     "source": "Inc42",
+     "feed": "Inc42",
+     "tier": 3,
+     "sector": "frontier",
+     "author": "Team Inc42",
+     "published": "2026-12-27T15:41:54+00:00",
+     "summary": "Dalal Street emerged as a founder’s paradise in 2025, with 18 Indian startups listing on the bourses and collectively mopping…",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 3.57
+    },
+    {
+     "title": "Startup IPOs In 2027: A Bigger Pipeline, But A Higher Bar",
+     "url": "https://inc42.com/features/startup-ipos-in-2027-a-bigger-pipeline-but-a-higher-bar/",
+     "canonical_url": "https://inc42.com/features/startup-ipos-in-2027-a-bigger-pipeline-but-a-higher-bar",
+     "source": "Inc42",
+     "feed": "Inc42",
+     "tier": 3,
+     "sector": "frontier",
+     "author": "Gargi Sarkar",
+     "published": "2026-12-27T12:30:35+00:00",
+     "summary": "Hey, As 2026 comes to a close, India’s startup IPO story is turning into a more interesting chapter. After 18…",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 3.22
+    },
+    {
+     "title": "How AI Startups Are Turning Video Into Searchable, Actionable Data",
+     "url": "https://inc42.com/features/how-ai-startups-are-turning-video-into-searchable-actionable-data/",
+     "canonical_url": "https://inc42.com/features/how-ai-startups-are-turning-video-into-searchable-actionable-data",
+     "source": "Inc42",
+     "feed": "Inc42",
+     "tier": 3,
+     "sector": "frontier",
+     "author": "Shraddha Goled",
+     "published": "2026-12-27T09:30:30+00:00",
+     "summary": "The problem with CCTV is not recording what happens. It’s finding what you are looking for. CCTV cameras in offices…",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 2.95
+    }
+   ],
+   "topics": []
+  },
+  {
+   "id": "entertainment",
+   "name": "Entertainment",
+   "blurb": "Film, television and the comic-book universes",
+   "count": 213,
+   "top": [
+    {
+     "title": "Billie Lourd Reflects on Complicated Relationship With Grief on 10-Year Anniversary of Mom Carrie Fisher’s Death",
+     "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/billie-lourd-carrie-fisher-10-year-anniversary-death-1236786125/",
+     "canonical_url": "https://hollywoodreporter.com/lifestyle/lifestyle-news/billie-lourd-carrie-fisher-10-year-anniversary-death-1236786125",
+     "source": "Hollywood Reporter",
+     "feed": "Hollywood Reporter",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "Hilary Lewis",
+     "published": "2026-12-27T17:40:27+00:00",
+     "summary": "\"You would think that after 10 years I would be an expert in this thing called grief. But you can’t really become an expert in something that is forever changing,\" Lourd wrote.",
+     "also_in": [
+      "Deadline",
+      "Rolling Stone",
+      "CBR",
+      "The Wrap"
+     ],
+     "also_links": [
+      {
+       "source": "Deadline",
+       "url": "https://deadline.com/2026/12/billie-lourd-remembers-carrie-fisher-10-years-after-death-1237259025/",
+       "title": "Billie Lourd Remembers Mom Carrie Fisher 10 Years After Her Death: “My Momby’s Love Was Perfect”"
+      },
+      {
+       "source": "Rolling Stone",
+       "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/billie-lourd-carrie-fishers-10-year-death-anniversary-grief-1235683920/",
+       "title": "Billie Lourd Marks Carrie Fisher’s 10-Year Death Anniversary With Emotional Note on Grief: ‘There Is No Time Limit’"
+      },
+      {
+       "source": "CBR",
+       "url": "https://www.cbr.com/star-wars-carrie-fisher-billie-lourd-10-years-later/",
+       "title": "Billie Lourd Shares Emotional Tribute to Mother Carrie Fisher 10 Years After Her Death"
+      },
+      {
+       "source": "The Wrap",
+       "url": "https://www.thewrap.com/culture-lifestyle/culture/billie-lourd-carrie-fisher-10th-anniversary-death-tribute/",
+       "title": "Billie Lourd Shares Emotional Message on 10th Anniversary of Carrie Fisher’s Death: ‘There Is No Time Limit on Grief’"
+      }
+     ],
+     "corroboration": 5,
+     "tags": [],
+     "score": 21.82
+    },
+    {
+     "title": "JK Rowling Defends Paapa Essiedu’s Casting As Snape In New Harry Potter Series",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcjBCc1l3enB4UHVldzh2aTJSNkZyQ0VTVkVzN0otUWFMWjJNNExRZWZPX1lUTWV0eVRzRm1DWmhnTWlMeUlyUVFCZmNPem84dXZySzR1S2xKOGpORWc4WE5GbFE1b20zSUVsX1hLTTRSZUxKaWtzVVdOMklvUTJEQ2p5UDVDTGVackg3X1cxYksyTGNmZi1yaGRybC1pa29FcGpiMXI4aHMzQWdjZ090SmFMbzJxc2lKdElQcmV5ZlBJYVE?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcjBCc1l3enB4UHVldzh2aTJSNkZyQ0VTVkVzN0otUWFMWjJNNExRZWZPX1lUTWV0eVRzRm1DWmhnTWlMeUlyUVFCZmNPem84dXZySzR1S2xKOGpORWc4WE5GbFE1b20zSUVsX1hLTTRSZUxKaWtzVVdOMklvUTJEQ2p5UDVDTGVackg3X1cxYksyTGNmZi1yaGRybC1pa29FcGpiMXI4aHMzQWdjZ090SmFMbzJxc2lKdElQcmV5ZlBJYVE?oc=5",
+     "source": "Zoom TV",
+     "feed": "Film & TV wire",
+     "tier": 3,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2026-12-27T07:10:01+00:00",
+     "summary": "",
+     "also_in": [
+      "MovieWeb",
+      "Tyla",
+      "Hindustan Times",
+      "Outlook India",
+      "MissMalini"
+     ],
+     "also_links": [
+      {
+       "source": "MovieWeb",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxNEY4QUZHblZDbm1yODlGdnAyUHo4dVB5a1hXdnRaeHFwVlIwTTdDOVZMZXFrVlM4OUxyMFMySVUwVC1WTXZXNTAzWVo4OWhoRmZCRGhzRmN5ZEZiTnJhWU5SNFNDdw?oc=5",
+       "title": "J.K. Rowling Officially Takes On the New Snape Casting Backlash After HBO's 'Harry Potter' Premiere"
+      },
+      {
+       "source": "Tyla",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSUdCeWw1Q2hrUnU4WUhWQldfOUNCSTBLekdXWVE2aHVzNjJvZFUtbzNMVnNmV1hJeXVoMlI4X2lzRVp3cVh6WUFmUUQ4R1VSb1FpNTJaQzkyR050VlpTSWZmTklObVZpZVhxY0xqbmxtV3ByLXpjZnRlYUo3SHd2MS04N19TWF9VLXBZZHpKX1hEZlU2UFpyaXUxTjBkdWQ3elFLUg?oc=5",
+       "title": "JK Rowling weighs in on new Harry Potter series as she responds to casting backlash"
+      },
+      {
+       "source": "Hindustan Times",
+       "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOR0g1LU04R3ZKem54NUpBMVJ2VjZweVBMMHRDY3ROcV96SGVlR2FtTnhibnBwOVdFdGJxRllsUk5aMHptTGZMY2lQd29kMFpnaEFhNUlrQlZrbnREcXdLUUhKbFdyRXpLaV93ZWIxY1R6aVZ4T3VQeENtcDlLZ1EwMlNGa1ZFOFJoV09uQ1ZLeGxwNlpkRWxOXzhzUTdFM0pkZ01oWmJPaVRhdVp4QVlsekVXd1haa1hXY19mRnMyODJaLXFsRHRyZEJmZjZZYjlmYm9yc2dVaVAyZ0ZCb1UxeElsNVhCb3FkbGdPZVdSSC1YMXRZckNNRHZNSzE4V2JXODZEOEIwendLdXNwdnFnaEtVZEVzWksyeVdaaWlrNE12RGJhNC11VnBnVnU2Z3VKVnfSAbcCQVVfeXFMT1ZyUjY5Vm4yMkVDNDE5Y3dsdDFYZDg3dEhfTUk5Szl3QW9DTEVqT0lHTEV4Sk5FOXlVODJTUkIwbTBBZzVUWWdqT0FESUxiOWp6TFp6QnR0STVhczJUeUdGRFNDblpTcDZDMlRKVno4WlRpM2lCMVVveHRjQ19ZQXRIOTNWOFpyQnRrc3RRc3lmZDZfeDZoVWRuNVI4cVQ5Mmk0WHRocEx6bFkxRXFuTXRQVEQ4ZW5Cd1RLN1NZVDdodDAzdlZMQ09tc2FWaUFpSlF1WXVVLWpCVHoxcS1IRURKV2FnZl9aZXVlLTNyVk9xQWtJYm1fQk9aalIxekpMUGx3WjNZbFJySXU0Tzk1Vnk2UFVXamtqeVNkSkxIZDFpVGFuY1JkMFk2UGhaM0JsMTJYYTJUdWc?oc=5",
+       "title": "JK Rowling strongly defends Paapa Essiedu’s casting as Snape in Harry Potter show, says 'amount of melanin in Snape's skin is irrelevant' | Web Series"
+      },
+      {
+       "source": "Outlook India",
+       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYXBwMk50YVVyZ0dabW5OVUZzMmxERWdaUmY5clBpcXR2dXk4TTRRRDhXbjlGYWlYbzlzVzdQUlZpVFFVU2NlMnd3bHZhaUJITkt2aHgzNEJSaFh6YUtRMVJ6bWpQUi02R1JsUnAwY2JKRmdfWXVSVDkxT2g4WTdpcVpVd2UwaGJLZDhOM2NQc3JKakFVazJtVTJHSzFkVi1LNnVVN3B3VGpQVUoxMFlXYkF2bk1NZFdTUGVKZlFTSTRKMmMwUUJlV05SdGxrTVNTaldrX3RUMC1sR25vSTZsV0pn0gHvAUFVX3lxTE1wSnFzdUZzVmRkZlhXT1BLb0hlU1NpRU1MbFBuLThmbThreHdPcWVqYm1wcTM4T19KZGtScEZCMDg3Y25zemVwYVpqblk0VUV2RFpUYWVEVldjaDY3a1lIZzByOGhucVRlbTkwMDhoVVVjb2RWeEVQUjdLbG5jaXNiMEhUZldZdFB6cWhhT29oUGM3dWdnMEN1T3V4aXhXd29Ldi1zdHJfUndBLW9UVWg1X3RKcUpBVmZsWUc5VFBUSkhQUEpFcUFMUnJ1ZnVlang1ZTllRG00Q3pDdFBKS25HRXRpYkRoX0x1a1QtUVpr?oc=5",
+       "title": "J.K. Rowling Backs Paapa Essiedu As Snape In HBO’s Harry Potter Series: ‘Alan Was Iconic. Paapa Will Be, Too'"
+      },
+      {
+       "source": "MissMalini",
+       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbnFOaE9TTi1HNi1pY0VON0xDSlhXaFBpZFJTNUV3U0o3Szl4S293T3JOTDRJR2hxb0xiZDFDWDNuQlRES1FvRUhLYTdlZWVBRlY5Nm5nREp0empWT3d6WTRPajFXN3dkMzVDU1NqRFJwWG1QX3lIV1pOMHpzQkVselBoak10UUF6VFVmcmg2T3NyTlZzWExvX3VxYXBvMGMzZjhJNGNybkpwSVIxMEJ2c2I2Qzc3bDhJTFU1ZlItMHZvVDVWX0tMVnprWHjSAeABQVVfeXFMTkFDR3dLc2ctaDY4NEtCNHdObklMTG80OGJxMlZJLTdaSm96bThUT2VaU0U5YXB3cnRXV0QtLXFIS2F1dG5RNlo0cTljOWc5N3E0WE52YlFVd0wzbkxRZkplZWwtaG9zcWFtS3k1X3NHWklpUW5rNXpoY0lET0pJSTJBa3U4SHFuV0NOcW5zMHREdEQ4UEhKSHAxU01kSm8tTTRqMlBrMFk4N2FqclpRb2x0ZTRmOVd6UzktQ0RKZV83bXpVRHZZT08zTWwyeHdLUmtydVdWU3Jxb0MwV0pDWXQ?oc=5",
+       "title": "“Paapa’s Phenomenal”: J.K. Rowling On Paapa Essiedu’s Casting As Snape In Harry Potter Series Amid Racist Abuse"
+      }
+     ],
+     "corroboration": 6,
+     "tags": [],
+     "score": 21.27
+    },
+    {
+     "title": "Bing Crosby Earns First No. 1 Album Since 1958 With ‘Ultimate Christmas’",
+     "url": "https://www.hollywoodreporter.com/music/music-news/bing-crosby-first-no-1-album-since-1958-ultimate-christmas-1236786156/",
+     "canonical_url": "https://hollywoodreporter.com/music/music-news/bing-crosby-first-no-1-album-since-1958-ultimate-christmas-1236786156",
+     "source": "Hollywood Reporter",
+     "feed": "Hollywood Reporter",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "Carly Thomas",
+     "published": "2026-12-27T21:20:36+00:00",
+     "summary": "The last time the late Oscar winner topped the Billboard 200 chart was in January 1958 with his 'Merry Christmas' album.",
+     "also_in": [
+      "Variety",
+      "Rolling Stone"
+     ],
+     "also_links": [
+      {
+       "source": "Variety",
+       "url": "https://variety.com/2026/music/news/bing-crosby-tops-billboard-album-chart-ultimate-christmas-1236984863/",
+       "title": "Bing Crosby Hits No. 1 on Billboard Album Chart for First Time in 69 Years With ‘Ultimate Christmas’"
+      },
+      {
+       "source": "Rolling Stone",
+       "url": "https://www.rollingstone.com/music/music-news/bing-crosby-first-number-one-album-1958-ultimate-christmas-1235683861/",
+       "title": "Bing Crosby Scores First Number One Album Since 1958 With ‘Ultimate Christmas’"
+      }
+     ],
+     "corroboration": 3,
+     "tags": [],
+     "score": 16.37
+    },
+    {
+     "title": "Joe Russo Explains ‘Doomsday’ End Credits Scene: “Things Are Going To Get Crazy”",
+     "url": "https://deadline.com/2026/12/avengers-doomsday-end-credits-scene-joe-russo-explanation-1237259109/",
+     "canonical_url": "https://deadline.com/2026/12/avengers-doomsday-end-credits-scene-joe-russo-explanation-1237259109",
+     "source": "Deadline",
+     "feed": "Deadline",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "Dessi Gomez",
+     "published": "2026-12-28T00:24:16+00:00",
+     "summary": "Joe Russo is shedding some light on the much talked about end-credits sequence from Avengers: Doomsday and how it related to the forthcoming Avengers: Secret Wars. The gist: “Things are going to get crazy.” Following the credits, the clip opens on a reptilian eyeball, and as the camera zooms out, a very Hulk-like red figure […]",
+     "also_in": [
+      "ComicBook.com"
+     ],
+     "also_links": [
+      {
+       "source": "ComicBook.com",
+       "url": "https://comicbook.com/movies/news/the-russos-explain-that-avengers-doomsday-post-credits-scene-where-it-is-on-battleworld/",
+       "title": "The Russos Explain That Avengers: Doomsday Post-Credits Scene & Where It Is on Battleworld"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 15.93
+    },
+    {
+     "title": "Marvel Studios Officially Addresses Bringing Back James Gunn to the MCU After DC Firing",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZZG5yY2ZnN05OWFRvWlJNRnZFSnczRW12azNSOXpOQTU3YU5zT0pXTElLWThUeTlYSXNEelZQR01jTWhyOWJ1Vy1CZ3RNcTl2TWZ3MXRvTUFzaU1pYndRUi1JNUY5UTg?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZZG5yY2ZnN05OWFRvWlJNRnZFSnczRW12azNSOXpOQTU3YU5zT0pXTElLWThUeTlYSXNEelZQR01jTWhyOWJ1Vy1CZ3RNcTl2TWZ3MXRvTUFzaU1pYndRUi1JNUY5UTg?oc=5",
+     "source": "IMDb",
+     "feed": "Marvel/DC wire",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2026-12-27T17:31:59+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "Marvel",
+      "DC"
+     ],
+     "score": 15.8
+    },
+    {
+     "title": "Avengers: Doomsday: New Poster Inspired By Medieval Gothic Altarpieces",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcXd4WUMtLWtXcEtTWkstcExkUllkWDJaQlVDczFoRl9KYWNIV1RjWWRWQkhsSFJIUktVbno0cjVURXVZcjlXSGpVV3RGQVd1OE1tZmp6UlNtNDVLYzc0Y09SY2pZYjQ5WTVDVEk5TXkxUGVVdTkwaTIwdURSdEZ5SURMc2toREtnRFIzXzR3WmpUdFR1UUowSGFhekZJSmFSME9B?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcXd4WUMtLWtXcEtTWkstcExkUllkWDJaQlVDczFoRl9KYWNIV1RjWWRWQkhsSFJIUktVbno0cjVURXVZcjlXSGpVV3RGQVd1OE1tZmp6UlNtNDVLYzc0Y09SY2pZYjQ5WTVDVEk5TXkxUGVVdTkwaTIwdURSdEZ5SURMc2toREtnRFIzXzR3WmpUdFR1UUowSGFhekZJSmFSME9B?oc=5",
+     "source": "Bleeding Cool News",
+     "feed": "Marvel/DC wire",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2026-12-27T22:01:09+00:00",
+     "summary": "Marvel Studios has shared a new Avengers: Doomsday poster, which appears to be inspired by medieval Gothic altarpieces.",
+     "also_in": [
+      "Bleeding Cool"
+     ],
+     "also_links": [
+      {
+       "source": "Bleeding Cool",
+       "url": "https://bleedingcool.com/movies/avengers-doomsday-new-poster-inspired-by-medieval-gothic-altarpieces/",
+       "title": "Avengers: Doomsday: New Poster Inspired By Medieval Gothic Altarpieces"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 15.49
+    },
+    {
+     "title": "Top 5 of 2026 – #5 – Marvel Studios Returns to Form with Avengers: Doomsday",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ3ZCb05MRFlxNlhUVmhxTFY1OTBXSTdSVEE5T0F2WThHZUZMcHJvd2tHekpzaThHenFzR2RGVUg5d3hlMzVJN2RRSF8zRUxIQTBoMU4zTUlXVHQ0UU1sbUdfaUxMVFpYS3QxSWtQSEdqeE91TGs5WHpjN2J3SjVMYUhkZ3loNEZkMGpBckR1emJHLTJYZ0dobDJZN2hsaDgtbWc?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ3ZCb05MRFlxNlhUVmhxTFY1OTBXSTdSVEE5T0F2WThHZUZMcHJvd2tHekpzaThHenFzR2RGVUg5d3hlMzVJN2RRSF8zRUxIQTBoMU4zTUlXVHQ0UU1sbUdfaUxMVFpYS3QxSWtQSEdqeE91TGs5WHpjN2J3SjVMYUhkZ3loNEZkMGpBckR1emJHLTJYZ0dobDJZN2hsaDgtbWc?oc=5",
+     "source": "Daps Magic",
+     "feed": "Marvel/DC wire",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2026-12-27T18:25:45+00:00",
+     "summary": "",
+     "also_in": [
+      "Itamaraju Notícias"
+     ],
+     "also_links": [
+      {
+       "source": "Itamaraju Notícias",
+       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQkZFN1pxdHlPVFNqZ3RjVm9leFJJeHBBUWJhT0o5dFlvTDRNQjk5bTRrNEVPWFp6YTY0MEtSclNBQUNNOXNoTjNZZ3E0MGthWmJXWm5YbWNVSkt4bkE4VHlZMVNGSGRnZmhTbDJEdUM4M1F6NXU2VnY2SDd4X2Z1aVgyX2phSnZCcFVsM05ES2JkYjlUNWE1Y2tNYkFkVFNsZ1A4dHNNUFpORnc4cHF6ajhXdlVQMXZZZG1nMXljRWdsaDhXbEFpZ2JlUHNURVhnTGNwSQ?oc=5",
+       "title": "Every Marvel Movie And TV Series Coming After Avengers: Doomsday And Secret Wars"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 14.93
+    },
+    {
+     "title": "DC Studios Reportedly Developing New TV Series From Cruel Intentions Creator Phoebe Fisher",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORTBYZ1V1QnE0c3BXTkFROHNjUEtZVTg0YmxzSGRUNWVIU2lfcGJ1MjNVb1llOXlNYVBnbkhTTmdON2FET0JaSkJmR3B5MzJTREphNXd3Y0p6S1pfTmxzdVRTdzkzN0NDT21YV2tuOWJtMUFVZ1lwblVwWkxMMkJtUGZqTGthYnd0V056eDhpRnRoam1kREtpbWltQXo5ZUMtRVlaZ3BUbi1HQmJpbTVMTGNueEVDTkhYZGhkd3JXRlZUWjctdG01anRibkFrazI5Tmc?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORTBYZ1V1QnE0c3BXTkFROHNjUEtZVTg0YmxzSGRUNWVIU2lfcGJ1MjNVb1llOXlNYVBnbkhTTmdON2FET0JaSkJmR3B5MzJTREphNXd3Y0p6S1pfTmxzdVRTdzkzN0NDT21YV2tuOWJtMUFVZ1lwblVwWkxMMkJtUGZqTGthYnd0V056eDhpRnRoam1kREtpbWltQXo5ZUMtRVlaZ3BUbi1HQmJpbTVMTGNueEVDTkhYZGhkd3JXRlZUWjctdG01anRibkFrazI5Tmc?oc=5",
+     "source": "ComicBookMovie.com",
+     "feed": "Marvel/DC wire",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2026-12-27T16:35:00+00:00",
+     "summary": "",
+     "also_in": [
+      "IMDb"
+     ],
+     "also_links": [
+      {
+       "source": "IMDb",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhMVZ3RE8xc2tVTDVmajBjMUNPME5IWHMyV0VVUlExZU5UWFVEU01FSU9jemJldzdGeWRKRmxQNWJHdVdRejJjdlA0TTZFd3pPeFBoVDV2aVRYTzdvUUF1YU93?oc=5",
+       "title": "DC Studios Reportedly Developing New TV Series From Cruel Intentions Creator Phoebe Fisher"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [
+      "DC"
+     ],
+     "score": 14.68
+    },
+    {
+     "title": "5 DC and Marvel Villains Who Were Ripped Straight from Classic Mythology, Including an MCU Favorite",
+     "url": "https://comicbook.com/comics/list/5-dc-and-marvel-villains-who-were-ripped-straight-from-classic-mythology-including-an-mcu-favorite/",
+     "canonical_url": "https://comicbook.com/comics/list/5-dc-and-marvel-villains-who-were-ripped-straight-from-classic-mythology-including-an-mcu-favorite",
+     "source": "ComicBook.com",
+     "feed": "ComicBook.com",
+     "tier": 3,
+     "sector": "entertainment",
+     "author": "Jack Pecau",
+     "published": "2026-12-27T21:51:00+00:00",
+     "summary": "Image Courtesy of DC Comics Since the dawn of man, humanity has been spinning fantastical stories of heroes and gods. These tales inspire and unify communities and shape their cultures. However, as long as there have been stories, there have also been villains. Monsters and malevolent gods have struck fear into the hearts of people from around the world. So […]",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "Marvel",
+      "DC"
+     ],
+     "score": 14.46
+    },
+    {
+     "title": "No More Giant MCU Roadmaps? Kevin Feige Talks “Two or Three Movies a Year” After Avengers: Secret Wars",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzZG9uc2hsMWJUbnJNRXVHOW9kS0dWSEx6Yk5rN2dyV01zN0x4WDBtNVRkemxKdkNNcmJzcVZib3RUcWtNbU9Na2RjTWlyb01TREJzM3Utakt4VzBxMUZtYlZyZWU4TlloU1ozOXBuSdIBdEFVX3lxTE83ZmZxbmZfeGExQmE4eURGTnhkRGNBb084aUtSeWpXQUkwRzM5VC1JNDZtR2NxZjd1LTZVOWJXSTZWX2dyUnhjMTlZbDdFQWZrMkJvczJHYjJFVi03dG9FUXJXcXFCZkg4MlBoQjNha1E0ZGdp?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzZG9uc2hsMWJUbnJNRXVHOW9kS0dWSEx6Yk5rN2dyV01zN0x4WDBtNVRkemxKdkNNcmJzcVZib3RUcWtNbU9Na2RjTWlyb01TREJzM3Utakt4VzBxMUZtYlZyZWU4TlloU1ozOXBuSdIBdEFVX3lxTE83ZmZxbmZfeGExQmE4eURGTnhkRGNBb084aUtSeWpXQUkwRzM5VC1JNDZtR2NxZjd1LTZVOWJXSTZWX2dyUnhjMTlZbDdFQWZrMkJvczJHYjJFVi03dG9FUXJXcXFCZkg4MlBoQjNha1E0ZGdp?oc=5",
+     "source": "JoBlo",
+     "feed": "Marvel/DC wire",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2026-12-27T14:11:20+00:00",
+     "summary": "",
+     "also_in": [
+      "Digg"
+     ],
+     "also_links": [
+      {
+       "source": "Digg",
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jSzE4Z2FkUm9BNXJ1R2s3RWxuR3hRYWxjQ2hTeS1VeW16Z0pOZ1NRLTRQcmJ0THBGQjA4cUhyN3E4NHpfZVdJNjVELTRoUFVm?oc=5",
+       "title": "Kevin Feige’s Marvel plan has room for a whole one-movie year"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 14.4
+    }
+   ],
+   "more": [
+    {
+     "title": "Marvel’s Official Avengers: Doomsday Post Reignites Namor Controversy",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBbzgtdUpsZzNjUDFpZ21KRGpqQ19lNkE4SThEakR2YnVPY1laWDduX2dOUlktM3VlMTNteVYxVGUwUWZ1SUwtbHMxanVqZWM3WVZTV28yR05Vb0hqRWJIaFl3?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBbzgtdUpsZzNjUDFpZ21KRGpqQ19lNkE4SThEakR2YnVPY1laWDduX2dOUlktM3VlMTNteVYxVGUwUWZ1SUwtbHMxanVqZWM3WVZTV28yR05Vb0hqRWJIaFl3?oc=5",
+     "source": "IMDb",
+     "feed": "Marvel/DC wire",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2026-12-27T18:00:00+00:00",
+     "summary": "Namor is a highly controversial player in the Incursion comic book saga that inspired Avengers: Doomsday (not that you would know it from the film).",
+     "also_in": [
+      "/Film"
+     ],
+     "also_links": [
+      {
+       "source": "/Film",
+       "url": "https://www.slashfilm.com/2356584/avengers-doomsday-cut-namor-most-controversial-marvel-moment/",
+       "title": "Avengers: Doomsday Cuts Out Namor's Most Controversial Marvel Moment Ever"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 14.87
+    },
+    {
+     "title": "Avengers: Doomsday box office struggles confirms shock truth about Secret Wars",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcGI4ZXNybG1HZ19pbFpXaHVjbm1scjBCOERQcmtNTnZaai1wQTVWWGNWVXpTNWgxQ215cF85LXgwcmVoRkpfY3pxY2FXeDBRczM1bk1GM1kzbUk2aUNqVk5mTkRFZnV4NlVScmxKWFJyb0lNU0ltdy0xTUtLblVsRHp3dVR4dVA0czdTcmQ1Rk9panJ6YnZV?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcGI4ZXNybG1HZ19pbFpXaHVjbm1scjBCOERQcmtNTnZaai1wQTVWWGNWVXpTNWgxQ215cF85LXgwcmVoRkpfY3pxY2FXeDBRczM1bk1GM1kzbUk2aUNqVk5mTkRFZnV4NlVScmxKWFJyb0lNU0ltdy0xTUtLblVsRHp3dVR4dVA0czdTcmQ1Rk9panJ6YnZV?oc=5",
+     "source": "Bam Smack Pow",
+     "feed": "Marvel/DC wire",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2026-12-28T04:17:00+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 14.79
+    },
+    {
+     "title": "Avengers: Doomsday Keeps Top Spot in Theaters at $1.5 Billion Total but Falls Behind Spider-Man in Weekend 2 at the Box Office",
+     "url": "https://www.ign.com/articles/avengers-doomsday-keeps-top-spot-in-theaters-at-15-billion-total-but-falls-behind-spider-man-in-weekend-2-at-the-box-office",
+     "canonical_url": "https://ign.com/articles/avengers-doomsday-keeps-top-spot-in-theaters-at-15-billion-total-but-falls-behind-spider-man-in-weekend-2-at-the-box-office",
+     "source": "IGN",
+     "feed": "IGN",
+     "tier": 3,
+     "sector": "entertainment",
+     "author": "Michael Cripe",
+     "published": "2026-12-27T16:34:28+00:00",
+     "summary": "Avengers: Doomsday kept its top spot in theaters after reaching an estimated $1.5 billion worldwide in its second weekend but has fallen behind the pace set by Spider-Man: Brand New Day earlier this year.",
+     "also_in": [
+      "The Wrap"
+     ],
+     "also_links": [
+      {
+       "source": "The Wrap",
+       "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-crosses-1-5-billion/",
+       "title": "‘Avengers: Doomsday’ Crosses $1.5 Billion Worldwide as Xmas Box Office Jumps 59% Over 2025"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 14.68
+    },
+    {
+     "title": "Marvel Studios Pulls the Plug on Disney+'s Best MCU Reboot",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ac0s1Sm81UzB4X3hEc2NPUVJwVFhjZF9oUm1vZWQ5bW1sNWs5RUdEbGplLXJLcFhoTHBUYjc2dUtfRWpVUjZ1Wm5OTTRGVFJhRS1vb1ZHZnN5ZDN2cjM1VDl6bTc4SG9sb3lvWmtnXzNrQ1BpVEFramVFRU0?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ac0s1Sm81UzB4X3hEc2NPUVJwVFhjZF9oUm1vZWQ5bW1sNWs5RUdEbGplLXJLcFhoTHBUYjc2dUtfRWpVUjZ1Wm5OTTRGVFJhRS1vb1ZHZnN5ZDN2cjM1VDl6bTc4SG9sb3lvWmtnXzNrQ1BpVEFramVFRU0?oc=5",
+     "source": "The Direct",
+     "feed": "Marvel/DC wire",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2026-12-27T09:40:04+00:00",
+     "summary": "",
+     "also_in": [
+      "IMDb"
+     ],
+     "also_links": [
+      {
+       "source": "IMDb",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaXNfdlhSNnM1M0h3QkZWLUtfSWhyX2hNcExaZTNWMWhLQ3NVTFdxX04yTC05bTN5R1dhampyQnp5d0hmcExEZEdLQUZNV2NaZ0J6V3lHSENTcm5ZcXNyeGdiT1lIclY4Rk1tTFFJNnlSUGFUUmthTFZVd1JXaDJiWkI4cUI?oc=5",
+       "title": "Marvel Studios: New Additions"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 13.96
+    },
+    {
+     "title": "Marvel’s New X-Men Movie Will Embrace the Comics’ Political Roots, Beef Creator Says",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbWlDc1ZmUnlobU1UUjdsa3h4YmRfTWt5Q0hQUnZ0UHJ2UmNkdmtyTnN6S3RmWE9JY09SV1hkVXhhYWZQSXByckJBYjJOaXdKZU5xeUpNT2pialNjZVlRS0RacDdlQUZ1VFJZYkFGbzF3S3NwQTQ1U0pycUh2dmlCMm9GLUktNkN3Y0xNclZoeFhESjlrTmlPcy1SdWpCaVJESEJjdUdxekNYTHRSN0dGMnhYZnc3TGM?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbWlDc1ZmUnlobU1UUjdsa3h4YmRfTWt5Q0hQUnZ0UHJ2UmNkdmtyTnN6S3RmWE9JY09SV1hkVXhhYWZQSXByckJBYjJOaXdKZU5xeUpNT2pialNjZVlRS0RacDdlQUZ1VFJZYkFGbzF3S3NwQTQ1U0pycUh2dmlCMm9GLUktNkN3Y0xNclZoeFhESjlrTmlPcy1SdWpCaVJESEJjdUdxekNYTHRSN0dGMnhYZnc3TGM?oc=5",
+     "source": "ComicBook.com",
+     "feed": "Marvel/DC wire",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2026-12-27T23:23:02+00:00",
+     "summary": "X-Men United #6 cover excerpt by Taurin Clarke. (Marvel Comics) Marvel Studios‘ new X-Men movie isn’t looking to leave the mutants’ political DNA behind. Lee Sung Jin, the Emmy-winning creator of Netflix’s Beef, says Marvel Studios’ management specifically called for his and co-writer Joanna Calo’s script to explore the cornerstone themes that have made Marvel’s mutant comics so enduring, including their metaphor…",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 13.73
+    },
+    {
+     "title": "The new \"Avengers\" led the Christmas box office despite receiving the lowest critics' scores in Marvel Studios history",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObVBSMFhfdHVxd0FWWkxYUTdwX29kSWxfZUxCSDcydkhQWUQwSjBLUG5KempFZTJNS0FueTdKWk9iOC1BdUpQYi16eEkwejBFZXR5SGd3c3NqNlhUelRpaVRad0szVmN1VTB6WkJCVG56Ym1qUWtIOVdrRkh5NXl1ekZfckQ4QzRHY1dxQzlieWI3dkpUT2ZvQ3FkY3FmWm9FTUg3QTEwTmh6bzBtak41V0NWb3BaVnRad0gxZ3B6ai03eDB0Yng4b3R3eWtvN3BDREVsSNIB0wFBVV95cUxNLTdlZ0RmV0JnY2NOcVF2SGVNRU5ZUkhHRmZ6U2hQcE9nd254S1NmVjVMUjVlNVVSMWRDZTA2c1B0ellxTGZjX1dWSm5JZzF3YlREV2Q0b25xdDhQRFhTQWZ6SnBXYUxodjFqYzRzYm96aUxNS3ZKZ2FPdmxqQ1JMR29vUGNUZ25nS3kwUXZxWE8zNmNEcEl3bWF6U0tCcXZFQjRTRXkwUURuUFR2M0hwTDBKRVdHcG9GTFZwM1dHa0RaUDAzdV9tZkEzMzUyUkFxRGJZ?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObVBSMFhfdHVxd0FWWkxYUTdwX29kSWxfZUxCSDcydkhQWUQwSjBLUG5KempFZTJNS0FueTdKWk9iOC1BdUpQYi16eEkwejBFZXR5SGd3c3NqNlhUelRpaVRad0szVmN1VTB6WkJCVG56Ym1qUWtIOVdrRkh5NXl1ekZfckQ4QzRHY1dxQzlieWI3dkpUT2ZvQ3FkY3FmWm9FTUg3QTEwTmh6bzBtak41V0NWb3BaVnRad0gxZ3B6ai03eDB0Yng4b3R3eWtvN3BDREVsSNIB0wFBVV95cUxNLTdlZ0RmV0JnY2NOcVF2SGVNRU5ZUkhHRmZ6U2hQcE9nd254S1NmVjVMUjVlNVVSMWRDZTA2c1B0ellxTGZjX1dWSm5JZzF3YlREV2Q0b25xdDhQRFhTQWZ6SnBXYUxodjFqYzRzYm96aUxNS3ZKZ2FPdmxqQ1JMR29vUGNUZ25nS3kwUXZxWE8zNmNEcEl3bWF6U0tCcXZFQjRTRXkwUURuUFR2M0hwTDBKRVdHcG9GTFZwM1dHa0RaUDAzdV9tZkEzMzUyUkFxRGJZ?oc=5",
+     "source": "Українські Національні Новини (УНН)",
+     "feed": "Marvel/DC wire",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2026-12-27T22:05:15+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 13.5
+    },
+    {
+     "title": "Marvel Studios Celebrates Doomsday Hype Machine as Film Continues Breaking Box Office Records - WATCH",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONFdjNUJvRnJkaXg1ZzEwVDBmZ2FBaUMybjM3NjVjbHkxWFNtQTJwajhuQ1BJd2ZYbVgzcTh1c1hudTlOWmd0alVTcDN6Rk5lS25iY0ZGWEVCVlhmckpuQklOWDAwZ1VVUGIwM3FRU0M2Y3pSazdxNXNCNlBxRFU5ZURpU2V1S0JSc1pnSlNMa1JjTWFTWnJfUnBkLTQ2YTltYjJFeHRWOS1wZzRpOUM5d0N2T1Z6ZVltdlNaclhTeUx4Q2ZZOG1RNk1STGpqdzA?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONFdjNUJvRnJkaXg1ZzEwVDBmZ2FBaUMybjM3NjVjbHkxWFNtQTJwajhuQ1BJd2ZYbVgzcTh1c1hudTlOWmd0alVTcDN6Rk5lS25iY0ZGWEVCVlhmckpuQklOWDAwZ1VVUGIwM3FRU0M2Y3pSazdxNXNCNlBxRFU5ZURpU2V1S0JSc1pnSlNMa1JjTWFTWnJfUnBkLTQ2YTltYjJFeHRWOS1wZzRpOUM5d0N2T1Z6ZVltdlNaclhTeUx4Q2ZZOG1RNk1STGpqdzA?oc=5",
+     "source": "ComicBook.com",
+     "feed": "Marvel/DC wire",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2026-12-27T21:41:47+00:00",
+     "summary": "Image Courtesy of Marvel Avengers: Doomsday continues to rise at the box office, and it has just hit an impressive milestone, moving past both The Avengers and Avengers: Age of Ultron worldwide. Even better, it did this in its first two weekends in theaters, beating out the entire theatrical runs of the first two movies in the franchise. It […]",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 13.43
+    },
+    {
+     "title": "Disney Becomes First Studio to Cross $6B at 2026 Global Box Office",
+     "url": "https://www.hollywoodreporter.com/movies/movie-news/disney-grosses-6-billion-2026-global-box-office-doomsday-1236786123/",
+     "canonical_url": "https://hollywoodreporter.com/movies/movie-news/disney-grosses-6-billion-2026-global-box-office-doomsday-1236786123",
+     "source": "Hollywood Reporter",
+     "feed": "Hollywood Reporter",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "Ryan Gajewski",
+     "published": "2026-12-27T20:27:50+00:00",
+     "summary": "'Avengers: Doomsday,' 'Toy Story 5' and 'The Devil Wears Prada 2' were among the studio's successes this year.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 13.23
+    },
+    {
+     "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+     "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+     "canonical_url": "https://bbc.co.uk/news/articles/cv5yye85lrrro",
+     "source": "BBC Entertainment",
+     "feed": "BBC Entertainment",
+     "tier": 1,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2026-12-27T21:55:31+00:00",
+     "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+     "also_in": [
+      "Rolling Stone"
+     ],
+     "also_links": [
+      {
+       "source": "Rolling Stone",
+       "url": "https://www.rollingstone.com/music/music-news/rapper-tiakola-cameroon-21-killed-stampede-1235683939/",
+       "title": "At Least 21 Killed in Deadly Stampede Ahead of Rapper Tiakola’s Concert in Cameroon"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 12.97
+    },
+    {
+     "title": "‘Doomsday’ Rises To $1.5B; ‘Dune 3’ Worms Way To Near $400M; ‘Jumanji: Open World’ $114M Bow – Global Box Office",
+     "url": "https://deadline.com/2026/12/box-office-global-doomsday-dune-3-jumanji-1237259034/",
+     "canonical_url": "https://deadline.com/2026/12/box-office-global-doomsday-dune-3-jumanji-1237259034",
+     "source": "Deadline",
+     "feed": "Deadline",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "Anthony D'Alessandro",
+     "published": "2026-12-27T18:36:41+00:00",
+     "summary": "The onscreen mash-up between the X-Men, Fantastic Four, Avengers and Thunderbolts –we’re talkin’ Avengers: Doomsday— continues to pay dividends to Disney as the Russo brothers directed MCU title has soared to $1.54B in its first 12 days; making it the No. 3 release currently of 2026, and the No. 15 release of all-time. The global […]",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 12.95
+    },
+    {
+     "title": "Avengers: Doomsday Summary, Trailer, Cast, Where to Watch and More",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HZ3hpT3pnOUp2VE5KUFlUcWZHUjBGcE5WZm9OYUVtMTA2bWJhdEk3N0NpQU45RVZHVjFGb3phWmxTNzBNdU15NDhKR2VwX3pJb2U3c0R3?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HZ3hpT3pnOUp2VE5KUFlUcWZHUjBGcE5WZm9OYUVtMTA2bWJhdEk3N0NpQU45RVZHVjFGb3phWmxTNzBNdU15NDhKR2VwX3pJb2U3c0R3?oc=5",
+     "source": "ScreenRant",
+     "feed": "Film & TV wire",
+     "tier": 3,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2026-12-28T02:12:03+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 12.8
+    },
+    {
+     "title": "David Krumholtz Says He Didn’t Plan to ‘Just Run Away’ and ‘Stop Acting’ After Announcing He’d Put His Career on Hold: ‘I Want Something New For My Life’",
+     "url": "https://variety.com/2026/film/news/david-krumholtz-stop-acting-clarifiy-career-on-hold-1236984831/",
+     "canonical_url": "https://variety.com/2026/film/news/david-krumholtz-stop-acting-clarifiy-career-on-hold-1236984831",
+     "source": "Variety",
+     "feed": "Variety",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "Payton Turkeltaub",
+     "published": "2026-12-27T22:46:42+00:00",
+     "summary": "Months after “Supergirl” and “10 Things I Hate About You” star David Krumholtz announced he was putting his acting career on pause, he is now clarifying that he didn’t mean he would “stop acting” and “just run away,” but rather wanted to take some time to be “in service” to others. Krumholtz made the admission […]",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "DC"
+     ],
+     "score": 11.62
+    },
+    {
+     "title": "Topps Chrome’s Hilarious One-of-a-Kind Ryan Reynolds & Hugh Jackman Dual Autograph Card Was Found On Christmas Day",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVkJmend0ZDhuYjFJRHRRWHFaRmdWTTlTSk1aYUJteGFKcUZMakkxQTFQRkdtOWtGMjVDSHhPd3BIai1XTkNQUHlxOFN4Y1lndlUxTXlncEhkNEExdGRTUEZMMjA2V0k2N1ptYUlVajhQNUxicm1tbDE1SUhhU2Y1NXBINkRFUWJZR3hBb284WWJkSUJVQXk3REdkUzNMMEdYUmFjX2MwRWxuRTJ0U0g2Q3RTQ295V0dkQnEwQ0ZYWE5fTFh4N1o5Xzd1NFEzQUctZENteUtxQ1BjM3c4Rl9uX0xhWjhfSmM?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVkJmend0ZDhuYjFJRHRRWHFaRmdWTTlTSk1aYUJteGFKcUZMakkxQTFQRkdtOWtGMjVDSHhPd3BIai1XTkNQUHlxOFN4Y1lndlUxTXlncEhkNEExdGRTUEZMMjA2V0k2N1ptYUlVajhQNUxicm1tbDE1SUhhU2Y1NXBINkRFUWJZR3hBb284WWJkSUJVQXk3REdkUzNMMEdYUmFjX2MwRWxuRTJ0U0g2Q3RTQ295V0dkQnEwQ0ZYWE5fTFh4N1o5Xzd1NFEzQUctZENteUtxQ1BjM3c4Rl9uX0xhWjhfSmM?oc=5",
+     "source": "ComicBook.com",
+     "feed": "Marvel/DC wire",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2026-12-27T22:29:11+00:00",
+     "summary": "Courtesy of The Walt Disney Company Christmas is a time for surprises, but while many people have to settle for the same old gifts every year, this year saw one Marvel fan getting a lot more than they expected when they opened a hobby box of the newly released 2026 Topps Chrome Marvel Studios. In something like a Christmas miracle, the […]",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 11.57
+    },
+    {
+     "title": "David Krumholtz Doesn’t Plan To “Stop Acting,” Considering Getting Therapist License To Be “More In Service”",
+     "url": "https://deadline.com/2026/12/david-krumholtz-doesnt-plan-stop-acting-considering-therapist-license-1237259065/",
+     "canonical_url": "https://deadline.com/2026/12/david-krumholtz-doesnt-plan-stop-acting-considering-therapist-license-1237259065",
+     "source": "Deadline",
+     "feed": "Deadline",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "Glenn Garner",
+     "published": "2026-12-27T21:28:57+00:00",
+     "summary": "With more than three decades of onscreen roles under his belt, David Krumholtz isn’t planning to abandon his acting career. Following his announcement that he’s taking an “indefinite break” from acting, the Supergirl actor recently explained that his decision came from a desire to be “more hands-on in service to people” than acting allows. “I […]",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "DC"
+     ],
+     "score": 11.4
+    },
+    {
+     "title": "HBO Officially Confirms Release Date for ‘Harry Potter’ Episode 3",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE43eG1XdEpITlNPeFJVQjhzZlItRVE0WGhNSm00TDFBbTlvbHhBVFhyeDQyb1pmSHRfR1g0TXZvbE1MYnp2Z3JuQnFlNDRNUzB5eU5oeTkzSEJDYkJTRmxwOE9KcklMel91a01qQ1RBSkRERDZKX1dVakE0MVk?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE43eG1XdEpITlNPeFJVQjhzZlItRVE0WGhNSm00TDFBbTlvbHhBVFhyeDQyb1pmSHRfR1g0TXZvbE1MYnp2Z3JuQnFlNDRNUzB5eU5oeTkzSEJDYkJTRmxwOE9KcklMel91a01qQ1RBSkRERDZKX1dVakE0MVk?oc=5",
+     "source": "Collider",
+     "feed": "Film & TV wire",
+     "tier": 3,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2026-12-28T00:14:55+00:00",
+     "summary": "",
+     "also_in": [
+      "BBN Times"
+     ],
+     "also_links": [
+      {
+       "source": "BBN Times",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSDNMRmlkejRIbFhzUUk1d2gwNkdDdW1kTF9ESExqRzNLQ1J1TzFndDZKS0dybl9TMUFLbHpVTGIzUFlIR1QyaUJaSFJmREVHYzVBRDJ5REZ6MjVkeF9uZWw4Wms3NG55cDBfeHcyNEJQdlcxRWJEUmZPZzdQUkdyd1JR?oc=5",
+       "title": "Harry Potter Episode 3 UK Release Date and Time: Full HBO Schedule, Reviews and Where to Watch"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 11.4
+    },
+    {
+     "title": "Avengers: Doomsday Reveals Which Version Shows the Most of the Movie, And It’s On Fewer Than 400 Screens",
+     "url": "https://comicbook.com/movies/news/avengers-doomsday-reveals-which-version-shows-the-most-of-the-movie-and-its-on-fewer-than-400-screens/",
+     "canonical_url": "https://comicbook.com/movies/news/avengers-doomsday-reveals-which-version-shows-the-most-of-the-movie-and-its-on-fewer-than-400-screens",
+     "source": "ComicBook.com",
+     "feed": "ComicBook.com",
+     "tier": 3,
+     "sector": "entertainment",
+     "author": "Shawn Lealos",
+     "published": "2026-12-27T20:44:35+00:00",
+     "summary": "Image Courtesy of Marvel The Avengers: Doomsday version for SCREENX screens shows more of the movie horizontally than any other, but it is only in a small number of theaters. Avengers: Doomsday is on pace to be one of Marvel’s most successful movies at the box office, and this is despite several limitations for the film. On top of […]",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 11.27
+    },
+    {
+     "title": "Doomsday Posts Strong Week 2 Box Office, But Will It Beat Brand New Day & Encore?",
+     "url": "https://comicbook.com/movies/news/doomsday-posts-strong-week-2-box-office-but-will-it-beat-brand-new-day-encore/",
+     "canonical_url": "https://comicbook.com/movies/news/doomsday-posts-strong-week-2-box-office-but-will-it-beat-brand-new-day-encore",
+     "source": "ComicBook.com",
+     "feed": "ComicBook.com",
+     "tier": 3,
+     "sector": "entertainment",
+     "author": "Alex Rós",
+     "published": "2026-12-27T20:31:40+00:00",
+     "summary": "Avengers: Doomsday ticket sales have been a tour de force that’s rarely been seen before. Its presales alone put it ahead of some of the year’s biggest box office successes, and it didn’t take long to start breaking records left and right. According to Box Office Mojo, it’s already broken into the top 15 highest-grossing […]",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 11.24
+    },
+    {
+     "title": "Cast of Marvel Studios' 'Avengers: Studios' Answers Holiday Questions While Wrapping Presents",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMGFfNWxybXhMQk5MSjcxVTlwdzhXMXRkZ2txdnN3NTZCLUpUYkdVUmh0eUZjRTduWU9rRW5kQ05QVlhCLUJBWlRxYW1iTTJKV3l5RzhzWmZLMjBPdUdRREJMMk1zdkdTMmtZbmQ0WnI1X2NzSzVpWFM3TVdaZTJwZWRKSmVZZ1Z1THJ2WEtyNFpPdVRNckxkYUxOQUMyc1FYRkFfSGoyWGgxakpQQy1IVWZGUlZkSHFPeVZVMg?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMGFfNWxybXhMQk5MSjcxVTlwdzhXMXRkZ2txdnN3NTZCLUpUYkdVUmh0eUZjRTduWU9rRW5kQ05QVlhCLUJBWlRxYW1iTTJKV3l5RzhzWmZLMjBPdUdRREJMMk1zdkdTMmtZbmQ0WnI1X2NzSzVpWFM3TVdaZTJwZWRKSmVZZ1Z1THJ2WEtyNFpPdVRNckxkYUxOQUMyc1FYRkFfSGoyWGgxakpQQy1IVWZGUlZkSHFPeVZVMg?oc=5",
+     "source": "Daps Magic",
+     "feed": "Marvel/DC wire",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2026-12-27T19:30:09+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 11.08
+    },
+    {
+     "title": "Marvel Makes Tobey Maguire’s Unused Spider-Man Suit MCU Canon After 24 Years",
+     "url": "https://screenrant.com/tobey-maguire-new-spider-man-suit-avengers-doomsday/",
+     "canonical_url": "https://screenrant.com/tobey-maguire-new-spider-man-suit-avengers-doomsday",
+     "source": "ScreenRant",
+     "feed": "ScreenRant",
+     "tier": 3,
+     "sector": "entertainment",
+     "author": "Kevin Erdmann",
+     "published": "2026-12-28T04:57:17+00:00",
+     "summary": "24 years later, the Multiverse Saga just made an unused design for Tobey Maguire's Spider-Man costume MCU canon in the coolest way possible.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 10.96
+    },
+    {
+     "title": "Taapsee Pannu Plays Boss to Mother-in-Law Sakshi Tanwar in Trailer for Prime Video Murder Mystery ‘Baawri’ (EXCLUSIVE)",
+     "url": "https://variety.com/2026/tv/news/taapsee-pannu-boss-mother-in-law-sakshi-tanwar-baawri-1236984743/",
+     "canonical_url": "https://variety.com/2026/tv/news/taapsee-pannu-boss-mother-in-law-sakshi-tanwar-baawri-1236984743",
+     "source": "Variety",
+     "feed": "Variety",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "Naman Ramachandran",
+     "published": "2026-12-28T06:24:00+00:00",
+     "summary": "Variety has the exclusive first look at the trailer for “Baawri,” a Hindi-language murder mystery in which Taapsee Pannu plays a police sub-inspector whose junior constable, played by Sakshi Tanwar, is also her mother-in-law. The film debuts Jan. 8 on Prime Video. Pannu plays Durga, a sub-inspector who doesn’t scare easily. Tanwar is Binda, an […]",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 10.85
+    },
+    {
+     "title": "‘Jumanji’ Devours Second-Best Franchise Opening With $56M as ‘Doomsday’ Hits $1.5B Globally",
+     "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/",
+     "canonical_url": "https://hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018",
+     "source": "Hollywood Reporter",
+     "feed": "Hollywood Reporter",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "Ryan Gajewski",
+     "published": "2026-12-27T17:47:17+00:00",
+     "summary": "'Jumanji: Open World' took second place behind 'Avengers: Doomsday,' which scored $118 million domestically for the Christmas frame and helped Disney become this year's first studio to reach $6 billion.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 10.84
+    },
+    {
+     "title": "10 Reasons Why Kyle Rayner Is The Best Green Lantern",
+     "url": "https://www.cbr.com/kyle-rayner-best-green-lantern/",
+     "canonical_url": "https://cbr.com/kyle-rayner-best-green-lantern",
+     "source": "CBR",
+     "feed": "CBR",
+     "tier": 3,
+     "sector": "entertainment",
+     "author": "Kevin Tanza",
+     "published": "2026-12-28T04:30:11+00:00",
+     "summary": "Kyle Rayner wasn't just the 1990s' Green Lantern, but perhaps the best Green Lantern in DC Comics canon.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "DC"
+     ],
+     "score": 10.84
+    },
+    {
+     "title": "HBO Max pulls three Justice League movies after Gunn and Safran exit",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdEVXS3hjM2xNZ3JaN25veHlBd0JLLTZHdnkwU3dYU3FZYzZIbzNXX0NlYXRvYzJJbmV0WEhGSlVZVkhVMWZ3RkxDOFN6ZzZQYkNVTGdYZkJwSnJOWGNzTUZ4bHA1MWU2ZGJoVW5FNllrTGpudjQwbGM0QWxDQXFkTHp6NUdQM2F5MVdGZ3llaDNEM1RiWVh4cENNVjhjM2x3b3FIa0JtQ3p2S3lqWUtMekxn?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdEVXS3hjM2xNZ3JaN25veHlBd0JLLTZHdnkwU3dYU3FZYzZIbzNXX0NlYXRvYzJJbmV0WEhGSlVZVkhVMWZ3RkxDOFN6ZzZQYkNVTGdYZkJwSnJOWGNzTUZ4bHA1MWU2ZGJoVW5FNllrTGpudjQwbGM0QWxDQXFkTHp6NUdQM2F5MVdGZ3llaDNEM1RiWVh4cENNVjhjM2x3b3FIa0JtQ3p2S3lqWUtMekxn?oc=5",
+     "source": "Foro3D",
+     "feed": "Marvel/DC wire",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2026-12-27T17:31:02+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "DC"
+     ],
+     "score": 10.8
+    },
+    {
+     "title": "Is Ant-Man Really Dead in Avengers: Doomsday? Paul Rudd’s Marvel Future Has a Theory",
+     "url": "https://comicbook.com/movies/feature/is-ant-man-really-dead-in-avengers-doomsday-paul-rudds-marvel-future-has-a-theory/",
+     "canonical_url": "https://comicbook.com/movies/feature/is-ant-man-really-dead-in-avengers-doomsday-paul-rudds-marvel-future-has-a-theory",
+     "source": "ComicBook.com",
+     "feed": "ComicBook.com",
+     "tier": 3,
+     "sector": "entertainment",
+     "author": "Shawn Lealos",
+     "published": "2026-12-28T04:15:06+00:00",
+     "summary": "Image Courtesy of Marvel There is a fan theory that Ant-Man might still be alive despite seeming to die in Avengers: Doomsday. Ant-Man’s appearance in the movie had a few moments that line up with this theory. When Ant-Man was called in by Sam Wilson’s Avengers, he grabbed four vials of Pym Particles from the refrigerator to use. He […]",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 10.78
+    },
+    {
+     "title": "The X-Men Have a Phoenix Who Deserves More Respect, and It’s Not Jean Grey",
+     "url": "https://comicbook.com/comics/feature/the-x-men-have-a-phoenix-who-deserves-more-respect-and-its-not-jean-grey/",
+     "canonical_url": "https://comicbook.com/comics/feature/the-x-men-have-a-phoenix-who-deserves-more-respect-and-its-not-jean-grey",
+     "source": "ComicBook.com",
+     "feed": "ComicBook.com",
+     "tier": 3,
+     "sector": "entertainment",
+     "author": "David Harth",
+     "published": "2026-12-28T04:15:54+00:00",
+     "summary": "Image Courtesy of Marvel Comics Jean Grey had a massive summer in 2026. She was part of a little movie; you may have heard of it – Spider-Man: Brand New Day. Of course, this wasn’t Jean’s first foray into stardom. Ms. Grey has long been an important member of the team, especially since she became the Phoenix in X-Men #101. […]",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 10.78
+    }
+   ],
+   "topics": []
+  }
+ ],
+ "meta": {
+  "feeds_total": 71,
+  "feeds_ok": 66,
+  "failed_feeds": [
+   {
+    "feed": "CoinDesk",
+    "error": "RetryError: HTTPSConnectionPool(host='www.coindesk.com', port=443): Max retries exceeded wit"
+   },
+   {
+    "feed": "Empire",
+    "error": "HTTP 404"
+   },
+   {
+    "feed": "Entertainment Weekly",
+    "error": "HTTP 403"
+   },
+   {
+    "feed": "Nature News",
+    "error": "RetryError: HTTPSConnectionPool(host='www.nature.com', port=443): Max retries exceeded with "
+   },
+   {
+    "feed": "Yahoo Finance",
+    "error": "HTTP 404"
+   }
+  ],
+  "items_fetched": 768,
+  "items_published": 157,
+  "commerce_filtered": 2,
+  "dedupe": "embeddings+words",
+  "per_feed": {
+   "/Film": 12,
+   "AP News": 47,
+   "AV Club": 4,
+   "Al Jazeera": 25,
+   "Ars Science": 0,
+   "Ars Technica": 0,
+   "BBC Entertainment": 4,
+   "BBC World": 16,
+   "Bleeding Cool": 15,
+   "Business Standard": 22,
+   "CBR": 10,
+   "CNBC Markets": 2,
+   "CNBC Top News": 13,
+   "Canary Media": 0,
+   "Carbon Brief": 0,
+   "Collider": 10,
+   "ComicBook.com": 50,
+   "Crunchbase News": 0,
+   "DW News": 3,
+   "Deadline": 12,
+   "Defense News": 0,
+   "Den of Geek": 0,
+   "Economic Times": 19,
+   "Engadget": 20,
+   "Federal Reserve": 0,
+   "Film & TV wire": 39,
+   "Financial Times": 9,
+   "Foreign Policy": 0,
+   "France 24": 24,
+   "Gizmodo io9": 7,
+   "Google Research": 0,
+   "Hacker News": 10,
+   "Hollywood Reporter": 7,
+   "Hugging Face": 0,
+   "IEEE Spectrum": 0,
+   "IGN": 7,
+   "Inc42": 6,
+   "Investing.com": 10,
+   "Livemint Markets": 35,
+   "MIT Tech Review": 0,
+   "MarketWatch": 10,
+   "Marvel/DC wire": 23,
+   "Moneycontrol": 0,
+   "NASA": 2,
+   "NPR World": 7,
+   "OpenAI": 0,
+   "Phys.org": 3,
+   "Polygon": 10,
+   "Quanta Magazine": 0,
+   "Reuters Business": 70,
+   "Reuters World": 64,
+   "Rolling Stone": 9,
+   "Science Daily": 5,
+   "ScreenRant": 10,
+   "TechCrunch": 8,
+   "TechCrunch Startups": 2,
+   "The Diplomat": 1,
+   "The Guardian World": 29,
+   "The Hindu Intl": 45,
+   "The Register": 2,
+   "The Verge": 2,
+   "The Wrap": 10,
+   "Variety": 10,
+   "VentureBeat AI": 0,
+   "War on the Rocks": 0,
+   "Wired": 8
+  },
+  "fallback_strategies": {
+   "IGN": "feedreader",
+   "The Guardian World": "feedreader"
+  }
+ }
+}
