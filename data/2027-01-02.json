@@ -1,0 +1,3638 @@
+{
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T05:50:46.027094+05:30",
+ "window_hours": 24,
+ "sectors": [
+  {
+   "id": "ai_tech",
+   "name": "AI & Tech",
+   "blurb": "Models, chips, platforms and the companies building them",
+   "count": 33,
+   "top": [
+    {
+     "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+     "canonical_url": "https://theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+     "source": "The Verge",
+     "feed": "The Verge",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "Emma Roth",
+     "published": "2027-01-01T16:56:47+00:00",
+     "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 12.26
+    },
+    {
+     "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+     "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+     "canonical_url": "https://theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+     "source": "The Verge",
+     "feed": "The Verge",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "Sean Hollister",
+     "published": "2027-01-01T16:50:29+00:00",
+     "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+     "also_in": [
+      "Engadget"
+     ],
+     "also_links": [
+      {
+       "source": "Engadget",
+       "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+       "title": "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 10.74
+    },
+    {
+     "title": "SPACs are back, and robot makers are lining up to use them",
+     "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+     "canonical_url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them",
+     "source": "TechCrunch",
+     "feed": "TechCrunch",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "Kirsten Korosec",
+     "published": "2027-01-01T17:00:00+00:00",
+     "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 8.27
+    },
+    {
+     "title": "Until breathing feels good",
+     "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+     "canonical_url": "https://technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good",
+     "source": "MIT Tech Review",
+     "feed": "MIT Tech Review",
+     "tier": 1,
+     "sector": "ai_tech",
+     "author": "Rich Larson",
+     "published": "2027-01-01T10:00:00+00:00",
+     "summary": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter her up or because he has his daughter this week and his hands are in the habit. Cu’s lost track…",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 8.18
+    },
+    {
+     "title": "Newer Claude seems more willing to implement user tracking",
+     "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+     "canonical_url": "https://lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+     "source": "Hacker News",
+     "feed": "Hacker News",
+     "tier": 3,
+     "sector": "ai_tech",
+     "author": "ModelForge",
+     "published": "2027-01-01T16:38:30+00:00",
+     "summary": "243 points · 85 comments on Hacker News",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 7.7
+    },
+    {
+     "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+     "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+     "canonical_url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles",
+     "source": "Ars Technica",
+     "feed": "Ars Technica",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "Jacek Krywko",
+     "published": "2027-01-01T19:01:50+00:00",
+     "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 7.18
+    },
+    {
+     "title": "Google raises Pixel 11 prices by up to $350",
+     "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+     "canonical_url": "https://theverge.com/tech/1063999/google-pixel-11-price-hike",
+     "source": "The Verge",
+     "feed": "The Verge",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "Emma Roth",
+     "published": "2027-01-01T18:03:32+00:00",
+     "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 […]",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 6.98
+    },
+    {
+     "title": "How to regain control of your feed if you’re sticking with social media",
+     "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+     "canonical_url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms",
+     "source": "TechCrunch",
+     "feed": "TechCrunch",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "Aisha Malik",
+     "published": "2027-01-01T18:00:00+00:00",
+     "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 6.97
+    },
+    {
+     "title": "Bacterial debris can reset cells' internal clocks",
+     "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+     "canonical_url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks",
+     "source": "Ars Technica",
+     "feed": "Ars Technica",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "Jacek Krywko",
+     "published": "2027-01-01T17:01:02+00:00",
+     "summary": "Different cells respond differently, and we don't know what mediates the effect.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 6.77
+    },
+    {
+     "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+     "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+     "canonical_url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code",
+     "source": "Ars Technica",
+     "feed": "Ars Technica",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "Jennifer Ouellette",
+     "published": "2027-01-01T16:21:15+00:00",
+     "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 6.65
+    }
+   ],
+   "more": [
+    {
+     "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+     "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+     "canonical_url": "https://engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+     "source": "Engadget",
+     "feed": "Engadget",
+     "tier": 3,
+     "sector": "ai_tech",
+     "author": "Billy Steele",
+     "published": "2027-01-01T22:36:00+00:00",
+     "summary": "Anthropic said the data includes chat titles, page addresses and device locations from various Claude apps.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 11.52
+    },
+    {
+     "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+     "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+     "canonical_url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2",
+     "source": "Ars Technica",
+     "feed": "Ars Technica",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "Jennifer Ouellette",
+     "published": "2027-01-01T14:11:07+00:00",
+     "summary": "\"I had a vision. I saw gods, wars, and the dark side.\"",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 6.28
+    },
+    {
+     "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+     "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+     "canonical_url": "https://theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+     "source": "The Verge",
+     "feed": "The Verge",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "Emma Roth",
+     "published": "2027-01-01T14:00:00+00:00",
+     "summary": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings from 1926, are free to reuse and repurpose in the US. 2027 is […]",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 6.25
+    },
+    {
+     "title": "Meet the new tech laws of 2027",
+     "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+     "canonical_url": "https://theverge.com/policy/1062472/state-tech-ai-laws-2027",
+     "source": "The Verge",
+     "feed": "The Verge",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "Hayden Field",
+     "published": "2027-01-01T13:00:00+00:00",
+     "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 6.1
+    },
+    {
+     "title": "What to expect at CES 2027",
+     "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+     "canonical_url": "https://theverge.com/tech/1063871/ces-2027-what-to-expect",
+     "source": "The Verge",
+     "feed": "The Verge",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "Dominic Preston",
+     "published": "2027-01-01T13:00:00+00:00",
+     "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to preview the technology these companies (mostly) hope […]",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 6.1
+    },
+    {
+     "title": "Strange prehistoric squid was the chunkiest of its kind",
+     "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+     "canonical_url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind",
+     "source": "Ars Technica",
+     "feed": "Ars Technica",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "Elizabeth Rayne",
+     "published": "2027-01-01T13:00:00+00:00",
+     "summary": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 6.1
+    },
+    {
+     "title": "FCC grants second approval for an orbital AI data center",
+     "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+     "canonical_url": "https://engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center",
+     "source": "Engadget",
+     "feed": "Engadget",
+     "tier": 3,
+     "sector": "ai_tech",
+     "author": "Mariella Moon",
+     "published": "2027-01-01T03:39:33+00:00",
+     "summary": "The company, which received the FCC's second approval for an AI data center, got permission to launch 88,000 satellites.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 6.01
+    },
+    {
+     "title": "Hyte Y50 Review: A PC Case With Endless Aura",
+     "url": "https://www.wired.com/review/hyte-y50/",
+     "canonical_url": "https://wired.com/review/hyte-y50",
+     "source": "Wired",
+     "feed": "Wired",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "Jon Martindale",
+     "published": "2027-01-01T12:00:00+00:00",
+     "summary": "Hyte brings its iconic fishbowl design under $100 with many of the top features in tow.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 5.95
+    },
+    {
+     "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+     "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+     "canonical_url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
+     "source": "Ars Technica",
+     "feed": "Ars Technica",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "Jeremy Hsu",
+     "published": "2027-01-01T12:00:59+00:00",
+     "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 5.95
+    },
+    {
+     "title": "Best Humidifier for Home, Travel & More (2026)",
+     "url": "https://www.wired.com/story/best-humidifiers/",
+     "canonical_url": "https://wired.com/story/best-humidifiers",
+     "source": "Wired",
+     "feed": "Wired",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "Molly Higgins",
+     "published": "2027-01-01T11:34:00+00:00",
+     "summary": "From a quiet-looking bedroom pick to a warm-mist model for cold nights, these are the humidifiers I’d use again.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 5.89
+    },
+    {
+     "title": "Best Portable Blenders of 2027: Ninja, Nutribullet",
+     "url": "https://www.wired.com/story/best-portable-blenders-2027/",
+     "canonical_url": "https://wired.com/story/best-portable-blenders-2027",
+     "source": "Wired",
+     "feed": "Wired",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "Matthew Korfhage",
+     "published": "2027-01-01T11:09:00+00:00",
+     "summary": "We tested eight cordless blenders on protein shakes, frozen fruit, and picnic margaritas. Only one turned ice cubes into fluffy snow without a running start.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 5.83
+    },
+    {
+     "title": "The 17 Best EVs Coming in 2027",
+     "url": "https://www.wired.com/story/best-evs-coming-in-2027/",
+     "canonical_url": "https://wired.com/story/best-evs-coming-in-2027",
+     "source": "Wired",
+     "feed": "Wired",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "Jeremy White",
+     "published": "2027-01-01T10:30:00+00:00",
+     "summary": "With a slew of new electrics from Ford, Mercedes, BMW, Slate, BYD, and Xiaomi—among others—arriving this year, EV fans are spoiled for choice. Here are the incoming rides we’re most excited about.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 5.75
+    },
+    {
+     "title": "How to Start (and Keep) a Healthy Habit (2027)",
+     "url": "https://www.wired.com/story/how-to-start-and-keep-a-healthy-habit/",
+     "canonical_url": "https://wired.com/story/how-to-start-and-keep-a-healthy-habit",
+     "source": "Wired",
+     "feed": "Wired",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "Scott Gilbertson",
+     "published": "2027-01-01T10:00:00+00:00",
+     "summary": "Whether you want to run a marathon or learn to play the guitar, here’s how to set yourself up for success.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 5.68
+    },
+    {
+     "title": "Tell HN: Travis CI shutting down by July 2027",
+     "url": "https://news.ycombinator.com/item?id=51150413",
+     "canonical_url": "https://news.ycombinator.com/item?id=51150413",
+     "source": "Hacker News",
+     "feed": "Hacker News",
+     "tier": 3,
+     "sector": "ai_tech",
+     "author": "smsm42",
+     "published": "2027-01-01T18:48:35+00:00",
+     "summary": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 5.13
+    },
+    {
+     "title": "The rise of the alt AI accelerators",
+     "url": "https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280",
+     "canonical_url": "https://theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280",
+     "source": "The Register",
+     "feed": "The Register",
+     "tier": 3,
+     "sector": "ai_tech",
+     "author": "Dan Olds",
+     "published": "2027-01-01T09:14:00+00:00",
+     "summary": "Nothing like a GPU shortage to focus minds and open pockets",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 5.09
+    },
+    {
+     "title": "TRELLIS.3",
+     "url": "https://microsoft.github.io/TRELLIS.3/",
+     "canonical_url": "https://microsoft.github.io/TRELLIS.3",
+     "source": "Hacker News",
+     "feed": "Hacker News",
+     "tier": 3,
+     "sector": "ai_tech",
+     "author": "lasajar",
+     "published": "2027-01-01T17:06:58+00:00",
+     "summary": "631 points · 216 comments on Hacker News",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 4.79
+    },
+    {
+     "title": "The government squeezes in one more startup stake before 2027",
+     "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+     "canonical_url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027",
+     "source": "TechCrunch",
+     "feed": "TechCrunch",
+     "tier": 2,
+     "sector": "ai_tech",
+     "author": "Connie Loizos",
+     "published": "2027-01-01T00:27:13+00:00",
+     "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 4.76
+    },
+    {
+     "title": "Meet Blood, an agent-first programming language coders actually enjoy",
+     "url": "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776",
+     "canonical_url": "https://theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776",
+     "source": "The Register",
+     "feed": "The Register",
+     "tier": 3,
+     "sector": "ai_tech",
+     "author": "Joab Jackson",
+     "published": "2027-01-01T16:30:00+00:00",
+     "summary": "Anomaly's agent-first Blood draws 31k GitHub stars despite pre-alpha growing pains.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 4.68
+    },
+    {
+     "title": "Linux Mint and Deepin both turn 27 amid distro release flurry",
+     "url": "https://www.theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731",
+     "canonical_url": "https://theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731",
+     "source": "The Register",
+     "feed": "The Register",
+     "tier": 3,
+     "sector": "ai_tech",
+     "author": "Liam Proven",
+     "published": "2027-01-01T03:55:00+00:00",
+     "summary": "Plus other end-of-year releases from EndeavourOS, Kali Linux, Salix, Zorin OS, and more",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 4.54
+    },
+    {
+     "title": "The frustrations of Show HN in the AI age",
+     "url": "https://timjansen.id/p/feed/post/21",
+     "canonical_url": "https://timjansen.id/p/feed/post/21",
+     "source": "Hacker News",
+     "feed": "Hacker News",
+     "tier": 3,
+     "sector": "ai_tech",
+     "author": "tjansen",
+     "published": "2027-01-01T15:42:20+00:00",
+     "summary": "268 points · 168 comments on Hacker News",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 4.54
+    },
+    {
+     "title": "What if the bottleneck is software demand, not supply?",
+     "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+     "canonical_url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply",
+     "source": "Hacker News",
+     "feed": "Hacker News",
+     "tier": 3,
+     "sector": "ai_tech",
+     "author": "lokicik",
+     "published": "2027-01-01T15:43:02+00:00",
+     "summary": "437 points · 424 comments on Hacker News",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 4.54
+    },
+    {
+     "title": "Ask HN: What career will you switch to when AI replaces developers?",
+     "url": "https://news.ycombinator.com/item?id=51146328",
+     "canonical_url": "https://news.ycombinator.com/item?id=51146328",
+     "source": "Hacker News",
+     "feed": "Hacker News",
+     "tier": 3,
+     "sector": "ai_tech",
+     "author": "DGAP",
+     "published": "2027-01-01T13:04:49+00:00",
+     "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 377 # Comments: 799",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 4.11
+    },
+    {
+     "title": "localhost has automatic subdomains",
+     "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+     "canonical_url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost",
+     "source": "Hacker News",
+     "feed": "Hacker News",
+     "tier": 3,
+     "sector": "ai_tech",
+     "author": "michalc",
+     "published": "2027-01-01T12:46:10+00:00",
+     "summary": "845 points · 194 comments on Hacker News",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 4.06
+    }
+   ],
+   "topics": []
+  },
+  {
+   "id": "finance",
+   "name": "Finance & Markets",
+   "blurb": "Macro, equities, central banks, crypto",
+   "count": 139,
+   "top": [
+    {
+     "title": "BYD posts weakest sales growth in six years as competition intensifies",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSGVfSzZVNzl6RV9iT0FGVnJpUDkxaWszUmNEY1gwbkEyMGl6MlhsZ1liVmg5VW5NQlFfUTYzY0VlcGU2Ym1SOG9kT21SUlNsNmQ1M2tELThadDdWcGxER1JudXphY0sxRnEtdU5DTm5YcGZjTXk1VV9pSnJ5eVR2OXB4dXRQcDhBamlSRHdxdXprelN5SmZQNml3NW9iRWJZaHYxZm9PSU1yT2NESFdneDRibWlpUEZFNUE?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSGVfSzZVNzl6RV9iT0FGVnJpUDkxaWszUmNEY1gwbkEyMGl6MlhsZ1liVmg5VW5NQlFfUTYzY0VlcGU2Ym1SOG9kT21SUlNsNmQ1M2tELThadDdWcGxER1JudXphY0sxRnEtdU5DTm5YcGZjTXk1VV9pSnJ5eVR2OXB4dXRQcDhBamlSRHdxdXprelN5SmZQNml3NW9iRWJZaHYxZm9PSU1yT2NESFdneDRibWlpUEZFNUE?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2027-01-01T10:53:21+00:00",
+     "summary": "A broader push abroad by Chinese automakers is intensifying competition in international markets, while rising trade barriers threaten a key source of growth.",
+     "also_in": [
+      "CNBC Top News",
+      "Investing.com"
+     ],
+     "also_links": [
+      {
+       "source": "CNBC Top News",
+       "url": "https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html",
+       "title": "China's BYD posts weakest sales growth in six years as competition intensifies"
+      },
+      {
+       "source": "Investing.com",
+       "url": "https://www.investing.com/news/stock-market-news/byd-sells-46-million-vehicles-in-2026-as-growth-stays-flat-5109669",
+       "title": "BYD posts weakest sales growth in six years as competition intensifies"
+      }
+     ],
+     "corroboration": 3,
+     "tags": [],
+     "score": 16.3
+    },
+    {
+     "title": "Trump says US struck Iran in missile, aerial and drone attack",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2027-01-01T23:31:43+00:00",
+     "summary": "",
+     "also_in": [
+      "CNBC Top News"
+     ],
+     "also_links": [
+      {
+       "source": "CNBC Top News",
+       "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+       "title": "Trump says the U.S. has launched airstrikes against Iran"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 14.77
+    },
+    {
+     "title": "Rupee starts 2027 on the defensive, slips on oil and dollar worries",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVFlLbzBYa2V1a25GSjNMR21EeXdaVHRkMkFnQnRfYTdWd1Z4YmZlWGlFWUtLemF4QXNrTFg2dmh5U08wNHljejd4eUw4aGhHRjBlQTRTZW94SlFqRGR4WUFqT0FKRmI1Z3FRRm0tcENQVUg2VF9HQ3c1a1JGX1ZCMlNGa1ltQlI2aDh3QTFiZ3kwV3BuZUdrSUg3dlJiLTFnZHFjNVlzdVZ2VUdzaE13akQ3ek8?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVFlLbzBYa2V1a25GSjNMR21EeXdaVHRkMkFnQnRfYTdWd1Z4YmZlWGlFWUtLemF4QXNrTFg2dmh5U08wNHljejd4eUw4aGhHRjBlQTRTZW94SlFqRGR4WUFqT0FKRmI1Z3FRRm0tcENQVUg2VF9HQ3c1a1JGX1ZCMlNGa1ltQlI2aDh3QTFiZ3kwV3BuZUdrSUg3dlJiLTFnZHFjNVlzdVZ2VUdzaE13akQ3ek8?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2027-01-01T04:40:38+00:00",
+     "summary": "The rupee ended Friday at 93.55 per dollar, pressured by rising oil prices and a stronger US dollar. Trading was thin in the first session of 2027 as investors weighed Iran-related risks and Federal Reserve rate expectations. Oil jumped 7% after US officials met on Iran, while the dollar index hit a 22-month high. Traders said further gains could push the rupee toward 94, potentially inviting Reserve Bank action.",
+     "also_in": [
+      "Economic Times"
+     ],
+     "also_links": [
+      {
+       "source": "Economic Times",
+       "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-starts-2027-on-the-defensive-slips-on-oil-and-dollar-worries/articleshow/137222567.cms",
+       "title": "Rupee starts 2027 on the defensive, slips on oil and dollar worries"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 14.61
+    },
+    {
+     "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2027-01-01T17:29:19+00:00",
+     "summary": "Democrats have questioned the threat posed by Cuba after Trump ordered strikes this week against what he called Havana's \"offensive drone and missile program.\"",
+     "also_in": [
+      "CNBC Top News"
+     ],
+     "also_links": [
+      {
+       "source": "CNBC Top News",
+       "url": "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html",
+       "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 13.36
+    },
+    {
+     "title": "BYD ends 2026 as Brazil's fourth-largest automaker, nearly doubling market share",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRDlvZnFxR09FbWplMjFmTnRlQ3daV1Z4Wml5c0xZTkRHNXJZWnJmZEh5NnZhSWxHRnJQTmFXc0JNTTBjSWZBS3ZTR2NvRXpXblpZSjdFRWNBVTk0TmxSYzRHT011YnM0cW1aLS1Cb2U0YlBESnltZHAxcnVjMzJTS2p2Q1NSc2YxUEljUzhMT2UtallJbk9tZW9xTTFiS1BaTTc2b0Z4X2RaNkZvdFpUT2lDdGxqVWZwOExZZTJxV1h1djdLOG5hRzhOeXFULURDbHRBSWJ6Sk8?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRDlvZnFxR09FbWplMjFmTnRlQ3daV1Z4Wml5c0xZTkRHNXJZWnJmZEh5NnZhSWxHRnJQTmFXc0JNTTBjSWZBS3ZTR2NvRXpXblpZSjdFRWNBVTk0TmxSYzRHT011YnM0cW1aLS1Cb2U0YlBESnltZHAxcnVjMzJTS2p2Q1NSc2YxUEljUzhMT2UtallJbk9tZW9xTTFiS1BaTTc2b0Z4X2RaNkZvdFpUT2lDdGxqVWZwOExZZTJxV1h1djdLOG5hRzhOeXFULURDbHRBSWJ6Sk8?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2027-01-01T16:38:55+00:00",
+     "summary": "",
+     "also_in": [
+      "Investing.com"
+     ],
+     "also_links": [
+      {
+       "source": "Investing.com",
+       "url": "https://www.investing.com/news/stock-market-news/byd-ends-2026-as-brazils-fourthlargest-automaker-nearly-doubling-market-share-5109707",
+       "title": "BYD ends 2026 as Brazil’s fourth-largest automaker, nearly doubling market share"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 13.21
+    },
+    {
+     "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2027-01-01T14:07:09+00:00",
+     "summary": "",
+     "also_in": [
+      "Investing.com"
+     ],
+     "also_links": [
+      {
+       "source": "Investing.com",
+       "url": "https://www.investing.com/news/stock-market-news/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-5109633",
+       "title": "Anthropic to audit data practices, vendor ties after privacy incidents"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 12.77
+    },
+    {
+     "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTU5UOW9acFZRLXJWbGl4NGtGWU1haThZUWsyZUJvTnZiUmZQcXA3cjZqcFhycjVqWFpVaE1RbzdLMkpVbXQ3bEt5WXZ6M1dTaXVLS0tXM3MxY3U1Qi01NlkyMzNjTzVHcEk1bEk5YmNsX3F0d0VxUG90ZGRyeEFwTG9ESkxMQkp6N0JsLUZVN0h2aFZsTldfS05hME1icVMyQloxcDJsWVktT3l0RkdLaGFEbGJKZWtyUlhtTkdEZ29mMW40?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTU5UOW9acFZRLXJWbGl4NGtGWU1haThZUWsyZUJvTnZiUmZQcXA3cjZqcFhycjVqWFpVaE1RbzdLMkpVbXQ3bEt5WXZ6M1dTaXVLS0tXM3MxY3U1Qi01NlkyMzNjTzVHcEk1bEk5YmNsX3F0d0VxUG90ZGRyeEFwTG9ESkxMQkp6N0JsLUZVN0h2aFZsTldfS05hME1icVMyQloxcDJsWVktT3l0RkdLaGFEbGJKZWtyUlhtTkdEZ29mMW40?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2027-01-01T11:30:21+00:00",
+     "summary": "",
+     "also_in": [
+      "Investing.com"
+     ],
+     "also_links": [
+      {
+       "source": "Investing.com",
+       "url": "https://www.investing.com/news/stock-market-news/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours-5109675",
+       "title": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 12.38
+    },
+    {
+     "title": "JetBlue flight lands in Florida with nose gear up",
+     "url": "https://www.cnbc.com/2027/01/01/jetblue-flight-lands-in-florida-with-nose-gear-up-us-faa-says.html",
+     "canonical_url": "https://cnbc.com/2027/01/01/jetblue-flight-lands-in-florida-with-nose-gear-up-us-faa-says.html",
+     "source": "CNBC Top News",
+     "feed": "CNBC Top News",
+     "tier": 2,
+     "sector": "finance",
+     "author": "",
+     "published": "2027-01-01T23:54:05+00:00",
+     "summary": "",
+     "also_in": [
+      "Investing.com"
+     ],
+     "also_links": [
+      {
+       "source": "Investing.com",
+       "url": "https://www.investing.com/news/stock-market-news/jetblue-flight-lands-in-florida-with-nose-gear-up-5109725",
+       "title": "JetBlue flight lands in Florida with nose gear up"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 12.37
+    },
+    {
+     "title": "India RBI receives $166.88 billion under concessional forex swap schemes",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa0VBbGJUREVNbjM1NXlYbGtGSnV3VFpLTzhWc2ZtZHY3QUdLMjQ5LVpQUkRJb1JkMk9ZanNObWlOZ3FORDRHQ3ZNZnNGZ3EtX3lxWFdyN2N4MTBrYTdfUDVHREZNUlFqUlFmXzQzTTVpS3lPRkx0WWV0eFlzU082aWtNcDNhQzgwS21sTTVWWWUtM2QwUmozNmtnMW9pdEExSldCSndPQXA3SHZ3bFpWWDN4Y01mdW1EUGc?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa0VBbGJUREVNbjM1NXlYbGtGSnV3VFpLTzhWc2ZtZHY3QUdLMjQ5LVpQUkRJb1JkMk9ZanNObWlOZ3FORDRHQ3ZNZnNGZ3EtX3lxWFdyN2N4MTBrYTdfUDVHREZNUlFqUlFmXzQzTTVpS3lPRkx0WWV0eFlzU082aWtNcDNhQzgwS21sTTVWWWUtM2QwUmozNmtnMW9pdEExSldCSndPQXA3SHZ3bFpWWDN4Y01mdW1EUGc?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2027-01-01T11:29:11+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 11.38
+    },
+    {
+     "title": "Indian shares end the week little changed; oil, Fed dent risk appetite",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2027-01-01T10:28:34+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 11.24
+    }
+   ],
+   "more": [
+    {
+     "title": "2027 US Markets Outlook: 10 factors Indian investors cannot afford to ignore",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/2027-us-markets-outlook-10-factors-indian-investors-cannot-afford-to-ignore/articleshow/137216468.cms",
+     "canonical_url": "https://economictimes.indiatimes.com/markets/stocks/news/2027-us-markets-outlook-10-factors-indian-investors-cannot-afford-to-ignore/articleshow/137216468.cms",
+     "source": "Economic Times",
+     "feed": "Economic Times",
+     "tier": 2,
+     "sector": "finance",
+     "author": "",
+     "published": "2027-01-01T05:35:39+00:00",
+     "summary": "US earnings rose an estimated 34% in 2026, yet the S&P 500 gained only 8.4%, or about 12.6% for Indian investors after the rupee's 4% fall. For 2027, analysts expect profit growth of 16.4%, while AI spending, Fed rate rises, a 5.04% 10-year yield, tariffs and the LRS rules are the main risks. The piece suggests spreading exposure across sectors, countries and currencies.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 11.19
+    },
+    {
+     "title": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJhZDdiZHFLaHNndTYzZk43QVZJWldfUGswRGZKbW9kNjdWXzZseXRFYzMwRGRoMkJZbWM3YQ?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJhZDdiZHFLaHNndTYzZk43QVZJWldfUGswRGZKbW9kNjdWXzZseXRFYzMwRGRoMkJZbWM3YQ?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2027-01-01T23:19:46+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 10.71
+    },
+    {
+     "title": "Trump launches new strikes on Iran as Middle East war reignites",
+     "url": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+     "canonical_url": "https://ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+     "source": "Financial Times",
+     "feed": "Financial Times",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2027-01-01T23:14:46+00:00",
+     "summary": "Tehran says it has retaliated against US and Israeli targets",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 10.69
+    },
+    {
+     "title": "Hungarians hold candlelit vigil for slain Roma girl",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUFpabjl2MWtKemRFMW5mZm5yMXdZUDR6NTlQYUQyRFpNeVFOdmZRaVMtLUxxX004Z2t4VTFPOGx5Ykpoa21pTnhwQkRvU1ZiT2ctLU1UOUs0V3pVTWpGaXRJcXMtYm5hMEg4S1NPWjhvMnJKenNSSG91dzN1REV4YmZ5MXRWQkc1Snk5WDdpa3FuTU0?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUFpabjl2MWtKemRFMW5mZm5yMXdZUDR6NTlQYUQyRFpNeVFOdmZRaVMtLUxxX004Z2t4VTFPOGx5Ykpoa21pTnhwQkRvU1ZiT2ctLU1UOUs0V3pVTWpGaXRJcXMtYm5hMEg4S1NPWjhvMnJKenNSSG91dzN1REV4YmZ5MXRWQkc1Snk5WDdpa3FuTU0?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2027-01-01T23:10:12+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 10.67
+    },
+    {
+     "title": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZEdoN1o0VzVhVWRNbXg3eHhBQzExbGtqcGZ6bFBCZkRDWmZUNGM2YW9DamdIc0FsMDQ2b0NSUXFtVW0zbmVmZ2tESEE4UjYtVW03YjlrUVp6RFF2QXo3ejhtUy1PVWlhVlZCWVlwVk05THlXS1ViSjlIUm9PQkNTLWFYSXdVRjRyUUkwMVZEMDVHYndsMWFtbHlDUzNEajk4WmZnWU5tNDc1RU1jLU4tdzhnT1J4Qnp6NlVUc19IV0pXTm9YSmww?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZEdoN1o0VzVhVWRNbXg3eHhBQzExbGtqcGZ6bFBCZkRDWmZUNGM2YW9DamdIc0FsMDQ2b0NSUXFtVW0zbmVmZ2tESEE4UjYtVW03YjlrUVp6RFF2QXo3ejhtUy1PVWlhVlZCWVlwVk05THlXS1ViSjlIUm9PQkNTLWFYSXdVRjRyUUkwMVZEMDVHYndsMWFtbHlDUzNEajk4WmZnWU5tNDc1RU1jLU4tdzhnT1J4Qnp6NlVUc19IV0pXTm9YSmww?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2027-01-01T22:56:14+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 10.61
+    },
+    {
+     "title": "US, Israel launch fresh strikes on Iran, Axios reporter says",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUZ1d09FUDZCTFVfNzUyaTFoTkZNeWVoQ0Rhd1pjVE1Gc2dLbXBlOWlmb0VwcU9ic254TXkzaWpvTUJHYURNYzF5ZUtSbUlzVnZ0Y0N2bk1kRG5oajJtMlNnUk1xSnFYLTdhc0Y2RVdKMnlVcEhzdXVLdC1yS21DLWRQWEpISkdEZkNrU2w5cGs0eEt3Ym85TTRGa0k3djNVeHlmcnpiUy1rbS1HSXc?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUZ1d09FUDZCTFVfNzUyaTFoTkZNeWVoQ0Rhd1pjVE1Gc2dLbXBlOWlmb0VwcU9ic254TXkzaWpvTUJHYURNYzF5ZUtSbUlzVnZ0Y0N2bk1kRG5oajJtMlNnUk1xSnFYLTdhc0Y2RVdKMnlVcEhzdXVLdC1yS21DLWRQWEpISkdEZkNrU2w5cGs0eEt3Ym85TTRGa0k3djNVeHlmcnpiUy1rbS1HSXc?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2027-01-01T22:48:41+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 10.58
+    },
+    {
+     "title": "US chip curbs on China set to become law, risking renewed trade tensions",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2027-01-01T22:45:17+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 10.56
+    },
+    {
+     "title": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2027-01-01T22:42:59+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 10.55
+    },
+    {
+     "title": "Sundowns’ Brazilian forward Sales dies after training-ground injury",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRlZ0ckxlN2dweHRMV0cyZE9iTmI5Y2pkQTF4MXMzcmN4cmhqNFNrMUlkaEVucFZxMFhOcnlZOXVQbjU3WHhjaHNSdUJVTk9NSlJKWnpQaGhoWDM4c1E3WFFHbTh2VDBkeW5JWm9MMGljMWdWSDBjOGhDaEJxcjJxak5MNXRfRmJhM0RPbGhQVk9ObjZyMzBMMnlTd19nRmRORDBoWDFCQ2QzR01yU2twbFdhc1dOdVU?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRlZ0ckxlN2dweHRMV0cyZE9iTmI5Y2pkQTF4MXMzcmN4cmhqNFNrMUlkaEVucFZxMFhOcnlZOXVQbjU3WHhjaHNSdUJVTk9NSlJKWnpQaGhoWDM4c1E3WFFHbTh2VDBkeW5JWm9MMGljMWdWSDBjOGhDaEJxcjJxak5MNXRfRmJhM0RPbGhQVk9ObjZyMzBMMnlTd19nRmRORDBoWDFCQ2QzR01yU2twbFdhc1dOdVU?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2027-01-01T22:24:37+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 10.47
+    },
+    {
+     "title": "Burnham holds Iran meeting as UK government evacuates diplomats, Bloomberg News reports",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORnJTeldGZkdqSXJsdzI3dWRERXJzZlIxclBuOTQ2eklNTnV3N2dDS2poblBFNTFsQ3lmckNxdEtGVENrZjZrWFludmJNQmVURWV2LUZ0aUdlSzFtSTMyaVhFUTltZ1FSUjJrWmRrcVEyME1HZHJ6d3paUXM3MjNZZFktZ1h4QXRreDRoUWRNUkhnUVdVTFVPWHMySUFoSklNVk8xSmpyZllvR2RKRk11aFE5LXFlcDVncmhuYWdVcmJMQQ?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORnJTeldGZkdqSXJsdzI3dWRERXJzZlIxclBuOTQ2eklNTnV3N2dDS2poblBFNTFsQ3lmckNxdEtGVENrZjZrWFludmJNQmVURWV2LUZ0aUdlSzFtSTMyaVhFUTltZ1FSUjJrWmRrcVEyME1HZHJ6d3paUXM3MjNZZFktZ1h4QXRreDRoUWRNUkhnUVdVTFVPWHMySUFoSklNVk8xSmpyZllvR2RKRk11aFE5LXFlcDVncmhuYWdVcmJMQQ?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2027-01-01T22:15:02+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 10.43
+    },
+    {
+     "title": "Sebi clears Rs 1,500-cr IPOs of Royal Chain, Shreejikrupa Project",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-clears-rs-1500-cr-ipos-of-royal-chain-shreejikrupa-project/articleshow/137228060.cms",
+     "canonical_url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-clears-rs-1500-cr-ipos-of-royal-chain-shreejikrupa-project/articleshow/137228060.cms",
+     "source": "Economic Times",
+     "feed": "Economic Times",
+     "tier": 2,
+     "sector": "finance",
+     "author": "",
+     "published": "2027-01-01T14:53:07+00:00",
+     "summary": "Sebi approved IPO plans for Royal Chain and Shreejikrupa Project, together seeking Rs 1,500 crore. Royal Chain will raise Rs 850 crore in fresh capital and Rs 150 crore through an offer for sale, using proceeds to repay debt. Shreejikrupa plans to fund equipment, working capital and infrastructure needs. Royal Chain makes gold jewellery.",
+     "also_in": [
+      "Livemint Markets"
+     ],
+     "also_links": [
+      {
+       "source": "Livemint Markets",
+       "url": "https://www.livemint.com/market/stock-market-news/upcoming-ipos-in-2027-royal-chain-shreejikrupa-project-get-sebi-nod-to-raise-rs-1-500-cr-key-details-of-both-issues-11798813955925.html",
+       "title": "Upcoming IPOs in 2027: Royal Chain, Shreejikrupa Project get SEBI nod to raise ₹1,500 cr; key details of both issues"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 10.39
+    },
+    {
+     "title": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
+     "url": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
+     "canonical_url": "https://ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "feed": "Financial Times",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2027-01-01T21:57:45+00:00",
+     "summary": "Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 10.36
+    },
+    {
+     "title": "At least 29 members of Colombian armed group killed in bombing, president says",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ1ZnT1Y0ZkNVT1R5YXZzWTdZN0F5cE5fWUZ6S0JENXN4V0p3Q0w5YllEN2k2THJhVE9MWlFaVzQ0YWJQWEo2ZzFfMjgwcVJteHUwQ2gydFducjBPYVRJc0IwNXZhS01lcXpPNzQxT09CWlFHZnlmaW5GNWFlQmhmZWJiejMyRzJ6SzNaNF9RTksyeTZEaGZCUm1vczJrckwwdVFHVW02dHR2OG15NDY1WF9sSWxKMDltVFE?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ1ZnT1Y0ZkNVT1R5YXZzWTdZN0F5cE5fWUZ6S0JENXN4V0p3Q0w5YllEN2k2THJhVE9MWlFaVzQ0YWJQWEo2ZzFfMjgwcVJteHUwQ2gydFducjBPYVRJc0IwNXZhS01lcXpPNzQxT09CWlFHZnlmaW5GNWFlQmhmZWJiejMyRzJ6SzNaNF9RTksyeTZEaGZCUm1vczJrckwwdVFHVW02dHR2OG15NDY1WF9sSWxKMDltVFE?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2027-01-01T21:39:43+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 10.28
+    },
+    {
+     "title": "Winter storm batters California, spawns tornadoes, cuts power as flooding threatens",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVzBpNlVldndpQU0wUC00WFNjbERZOWh4VjNJbjlkcVZJblJWYmFtQks4aTc0U1Z3SUo5ekU4VVYtVmkxU3c2NEFWWGgzWjdaQXBoc3UyU2JYYU9SMEllNk4tUXQ3UkpYREVROTRNLXBVaFYtQ1Y0MWpQLTY2ajFHcWhSTkVUeGtBZVk2bW9FQXBwM1Bod0thQ0htMGFtbmVuM3RzX2hnaWRNVmhXZnNvRzVpVQ?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVzBpNlVldndpQU0wUC00WFNjbERZOWh4VjNJbjlkcVZJblJWYmFtQks4aTc0U1Z3SUo5ekU4VVYtVmkxU3c2NEFWWGgzWjdaQXBoc3UyU2JYYU9SMEllNk4tUXQ3UkpYREVROTRNLXBVaFYtQ1Y0MWpQLTY2ajFHcWhSTkVUeGtBZVk2bW9FQXBwM1Bod0thQ0htMGFtbmVuM3RzX2hnaWRNVmhXZnNvRzVpVQ?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2027-01-01T21:07:08+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 10.15
+    },
+    {
+     "title": "Historic election gains put new faces in power as Congress convenes",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXVydEphNWRhVVlsVnFuM2dOb1dhYVRPTVFUbFhLanBuN1VrSTU3cDVuRXcxTklxdlJOZ1VLakFsb2lKWXFWWWdGcU9HSmphS1NCREQ4T2pXTkVkTHNUM1ZDcDJzVTA2YXNhZEtlZWlvQWpsRjNOeGdza0xUMzZqNlo1Sm03bnI1aVFMNFNIREhRQVNtVVpJVlp2a01QMkttSjZJdTl5d2FsUQ?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXVydEphNWRhVVlsVnFuM2dOb1dhYVRPTVFUbFhLanBuN1VrSTU3cDVuRXcxTklxdlJOZ1VLakFsb2lKWXFWWWdGcU9HSmphS1NCREQ4T2pXTkVkTHNUM1ZDcDJzVTA2YXNhZEtlZWlvQWpsRjNOeGdza0xUMzZqNlo1Sm03bnI1aVFMNFNIREhRQVNtVVpJVlp2a01QMkttSjZJdTl5d2FsUQ?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2027-01-01T20:32:35+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 10.01
+    },
+    {
+     "title": "Cuba says drones built at bombed military site were strictly for defense",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUg0MmlMWjBLY0MtRDhvOG0zd3pCMy1kN2Ita0dEQjRsZ3k2M3VEd2VSTkFGeXhQZE1mcjZVX1J5aXlzbkw4UGw0ekJNOS1NQW0tUXZ6eUFwRU1XeWNMLWVWODRYOVBZbzJ4cFIxUndlRGtKaFQ2eFhBNmdjNE1lMlhURHk4UGRRYmlFWWprY2dLTTBXd052R093OWxBM2l0RWg3cFZZWEtGS0hpdVZ3Vk9pZzQyX3QzNWgzVkVGNWZ0UlRBSG5v?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUg0MmlMWjBLY0MtRDhvOG0zd3pCMy1kN2Ita0dEQjRsZ3k2M3VEd2VSTkFGeXhQZE1mcjZVX1J5aXlzbkw4UGw0ekJNOS1NQW0tUXZ6eUFwRU1XeWNMLWVWODRYOVBZbzJ4cFIxUndlRGtKaFQ2eFhBNmdjNE1lMlhURHk4UGRRYmlFWWprY2dLTTBXd052R093OWxBM2l0RWg3cFZZWEtGS0hpdVZ3Vk9pZzQyX3QzNWgzVkVGNWZ0UlRBSG5v?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2027-01-01T20:16:02+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 9.95
+    },
+    {
+     "title": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVRtcTdfSUk1a05pMkNXa0dJbWdUSVJvWm5VRk53dXBZbC1Oc0ctV2YtdGRiOGxKdHN1d0tDSnl5bWlkU2JwMDl1QTFLeDhwMWlzNTNySEJRbTY2bUdveGo5aGI1TmNXcGI4bEVaUHJkczZ2MXYycTNsY2ZjVjE5em41ZGFUMkUwQ2JHRHF0bTBTS01rUk9NWFJPelR3VFJEeE1sZ2p3Rm9YUldkQzJDeE1uUHlydWJSRENkbFpOcVotLVZQWVhHSkJR?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVRtcTdfSUk1a05pMkNXa0dJbWdUSVJvWm5VRk53dXBZbC1Oc0ctV2YtdGRiOGxKdHN1d0tDSnl5bWlkU2JwMDl1QTFLeDhwMWlzNTNySEJRbTY2bUdveGo5aGI1TmNXcGI4bEVaUHJkczZ2MXYycTNsY2ZjVjE5em41ZGFUMkUwQ2JHRHF0bTBTS01rUk9NWFJPelR3VFJEeE1sZ2p3Rm9YUldkQzJDeE1uUHlydWJSRENkbFpOcVotLVZQWVhHSkJR?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2027-01-01T19:32:25+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 9.79
+    },
+    {
+     "title": "Incoming US House speaker Jeffries urges AI pause, FT reports",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnc5SEFuTGxvRHZYVlNPMHdicVp0VDAyN0Fnek5fR1ZSeGZ6RVd6ZjJTSkRBWEpGN3pzN1I2cHVPTGxkVHJTR2hkcVNoZnVlay0zZC1aVjZjclNyb1dndW5tRTh4RFRBU0JqVlY4STFRZnpSNmVGRkxpei1tYmRNNlNRbnJGeGlPWW5fOTc2ODh3RUEtQlJrWkhRaHV0WDNvYkt2Wm9aQS05c1RuLWFPWGZ0dw?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnc5SEFuTGxvRHZYVlNPMHdicVp0VDAyN0Fnek5fR1ZSeGZ6RVd6ZjJTSkRBWEpGN3pzN1I2cHVPTGxkVHJTR2hkcVNoZnVlay0zZC1aVjZjclNyb1dndW5tRTh4RFRBU0JqVlY4STFRZnpSNmVGRkxpei1tYmRNNlNRbnJGeGlPWW5fOTc2ODh3RUEtQlJrWkhRaHV0WDNvYkt2Wm9aQS05c1RuLWFPWGZ0dw?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2027-01-01T18:34:52+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 9.58
+    },
+    {
+     "title": "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUg5LWRvZk1tajhWN3FOblNoTExhVkRkUmwzZE5BeWtoajRMSExUTmlFd01uSy1ZX3hHQl9pQXZBQTdVbnlzaWVWRjBjMEQtbnhMMzFTR1JpbmlEOTRNR2tvUjhPR1F6b1lSemhTU2Z6cG5DcTgxZ0pJaUVHTFh6UTBMWW5Ib2tKTXZoaGdqRVNPbXJmU2tzNF9sTUk4a0dqcUhsNkxEcm9wMDBUTWJJV0xrQmdDcUdK?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUg5LWRvZk1tajhWN3FOblNoTExhVkRkUmwzZE5BeWtoajRMSExUTmlFd01uSy1ZX3hHQl9pQXZBQTdVbnlzaWVWRjBjMEQtbnhMMzFTR1JpbmlEOTRNR2tvUjhPR1F6b1lSemhTU2Z6cG5DcTgxZ0pJaUVHTFh6UTBMWW5Ib2tKTXZoaGdqRVNPbXJmU2tzNF9sTUk4a0dqcUhsNkxEcm9wMDBUTWJJV0xrQmdDcUdK?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2027-01-01T18:20:27+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 9.53
+    },
+    {
+     "title": "California Governor Newsom says he will commute the sentences of 167 death row prisoners",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObE1DQ2lmTkxjTnFlemdEWDNWU25yRmNTZjMtNDJrb0JtOTlBb25YRVBZQlFKMGw5QmN5Xzhrc2Y0SDE4ZWh6c2Q5aWM5X3R0WVdRRi1DcE4yLS1xWjdHekNNTm9haGNib3lmUzJYRzRZSElSbEstWnlBZXphdjhhRXN1b1BTYk1HOGxuNlZ0Q3dOTmYxWkpDVW1tWDlGMzZtVEFFbWROa216Q3lkX2VBekR6NzN2VXJtTUdzaE9nSkRHZw?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObE1DQ2lmTkxjTnFlemdEWDNWU25yRmNTZjMtNDJrb0JtOTlBb25YRVBZQlFKMGw5QmN5Xzhrc2Y0SDE4ZWh6c2Q5aWM5X3R0WVdRRi1DcE4yLS1xWjdHekNNTm9haGNib3lmUzJYRzRZSElSbEstWnlBZXphdjhhRXN1b1BTYk1HOGxuNlZ0Q3dOTmYxWkpDVW1tWDlGMzZtVEFFbWROa216Q3lkX2VBekR6NzN2VXJtTUdzaE9nSkRHZw?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2027-01-01T18:15:52+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 9.52
+    },
+    {
+     "title": "Binance Wallet suspends crypto relay services after security incident",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY1A3Z243Z19fU0Q3N0sxd0FCZ1NsZHVLcEkzOE54c2RDWFRGNEhDbDZ1bHFZZkl6bUtjM19MRmZZNFpDVm1ycm1YbFQxVU5SXzRZVFo4WV9kaFczclh6VEU4R1E4UFFBRFN5OFltN3ZPLUkwODcyQ3YtZkRkaU5xekJycnRFRTAxbWpyR0RiQ2dhMFY4N0Q1SGRkNy1xNlNtcU9WTjJtWmdDbEF6ZWdQNHBEUzVlQ2V3T2lDXzN4OA?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY1A3Z243Z19fU0Q3N0sxd0FCZ1NsZHVLcEkzOE54c2RDWFRGNEhDbDZ1bHFZZkl6bUtjM19MRmZZNFpDVm1ycm1YbFQxVU5SXzRZVFo4WV9kaFczclh6VEU4R1E4UFFBRFN5OFltN3ZPLUkwODcyQ3YtZkRkaU5xekJycnRFRTAxbWpyR0RiQ2dhMFY4N0Q1SGRkNy1xNlNtcU9WTjJtWmdDbEF6ZWdQNHBEUzVlQ2V3T2lDXzN4OA?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2027-01-01T11:54:25+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 9.44
+    },
+    {
+     "title": "Storm Eric cuts power to hundreds of thousands in France, disrupts transport",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTjBxLWpZQlNiU0tSRHJFWDZuNnMyamdaWDBVWDNIejBtVERWMHNqNGZhakMyZDFpX092UG1na3hjVnpyS3BtMlhzMDBicEdZOEUwdU5JXzdueDItdFhjc0hPWEFaTVVRdC1KZk9zendYaVdsQmV1RTVjQ0FrcThLaE9sYnAwb202Y3Q0aHZMZ0Q3b052UEV0dy1fMWpaSE83d2x0cGFrSkJIVWRnZ1UzbURLWDZXSG1CUFY5bDFKYXc?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTjBxLWpZQlNiU0tSRHJFWDZuNnMyamdaWDBVWDNIejBtVERWMHNqNGZhakMyZDFpX092UG1na3hjVnpyS3BtMlhzMDBicEdZOEUwdU5JXzdueDItdFhjc0hPWEFaTVVRdC1KZk9zendYaVdsQmV1RTVjQ0FrcThLaE9sYnAwb202Y3Q0aHZMZ0Q3b052UEV0dy1fMWpaSE83d2x0cGFrSkJIVWRnZ1UzbURLWDZXSG1CUFY5bDFKYXc?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2027-01-01T17:10:47+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 9.31
+    },
+    {
+     "title": "Stocks to buy: Top recommendations by brokerages to light up your portfolio in 2027",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-top-recommendations-by-brokerages-to-light-up-your-portfolio-in-2027/slideshow/137216394.cms",
+     "canonical_url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-top-recommendations-by-brokerages-to-light-up-your-portfolio-in-2027/slideshow/137216394.cms",
+     "source": "Economic Times",
+     "feed": "Economic Times",
+     "tier": 2,
+     "sector": "finance",
+     "author": "",
+     "published": "2027-01-01T05:08:56+00:00",
+     "summary": "Indian markets ended 2026 in the red amid global uncertainties, inflation and volatility. Leading brokerages remain optimistic about 2027, projecting Nifty targets and identifying promising stocks across key sectors.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 9.15
+    },
+    {
+     "title": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXBDME03ZHpTeHM0SmJ1OEFHWlQ2UlF3VDBTUG5xb2J4dU5fMHNsdkhRZlhrTTRETTZ1TGdydjFCckNtMnJtV2FwRV9nZ3NsUVB4TzF3NERVNXItMldlOXU1dFJLMWJJU3U0NWZ3Z1dvLUstejZxQmV2SC1HdWhyNUlkcjF3LUJmTWRkUXBGejNBbzg5WWh0S2t5dDhnbG5rTmx1MExhWFZVWmdtNEUySEg4aUJPMWxiVzZxWW1yTTlvQjVN?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXBDME03ZHpTeHM0SmJ1OEFHWlQ2UlF3VDBTUG5xb2J4dU5fMHNsdkhRZlhrTTRETTZ1TGdydjFCckNtMnJtV2FwRV9nZ3NsUVB4TzF3NERVNXItMldlOXU1dFJLMWJJU3U0NWZ3Z1dvLUstejZxQmV2SC1HdWhyNUlkcjF3LUJmTWRkUXBGejNBbzg5WWh0S2t5dDhnbG5rTmx1MExhWFZVWmdtNEUySEg4aUJPMWxiVzZxWW1yTTlvQjVN?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters Business",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2027-01-01T16:08:07+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 9.11
+    },
+    {
+     "title": "Hakeem Jeffries calls for pause of advanced AI models",
+     "url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
+     "canonical_url": "https://ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
+     "source": "Financial Times",
+     "feed": "Financial Times",
+     "tier": 1,
+     "sector": "finance",
+     "author": "",
+     "published": "2027-01-01T15:45:08+00:00",
+     "summary": "Incoming US House speaker tells FT that the priority should be the ‘safety of the American people and humanity’",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 9.04
+    }
+   ],
+   "topics": []
+  },
+  {
+   "id": "geopolitics",
+   "name": "Geopolitics & Defense",
+   "blurb": "Statecraft, conflict, trade and security",
+   "count": 175,
+   "top": [
+    {
+     "title": "The U.S. and Israel have launched new strikes against Iran",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+     "canonical_url": "https://npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+     "source": "NPR World",
+     "feed": "NPR World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "NPR Staff",
+     "published": "2027-01-01T22:48:41+00:00",
+     "summary": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+     "also_in": [
+      "Reuters",
+      "The Guardian World",
+      "Al Jazeera",
+      "The Hindu Intl"
+     ],
+     "also_links": [
+      {
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+       "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting"
+      },
+      {
+       "source": "The Guardian World",
+       "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+       "title": "US and Israel launch airstrikes against Iran as Trump issues new threat"
+      },
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+       "title": "Trump says US and Israel have resumed strikes on Iran"
+      },
+      {
+       "source": "The Hindu Intl",
+       "url": "https://www.thehindu.com/news/international/usa-america-israel-strike-iran-updates-january-2-2027/article71881676.ece",
+       "title": "U.S., Israel launch fresh strikes on Iran"
+      }
+     ],
+     "corroboration": 5,
+     "tags": [],
+     "score": 30.58
+    },
+    {
+     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+     "canonical_url": "https://bbc.co.uk/news/articles/cxr556j571y1o",
+     "source": "BBC World",
+     "feed": "BBC World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2027-01-01T04:10:27+00:00",
+     "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+     "also_in": [
+      "AP News",
+      "Reuters",
+      "France 24",
+      "The Hindu Intl"
+     ],
+     "also_links": [
+      {
+       "source": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVlFmN2xyaktNeFBxVmk0TURmSnYxOWE3bm9lRDN0SkxIaVZkZXpfVjJCX0N0OU5LQzZ2OTVsWFpqVGt2S2w1SkM2ME9DbGNmdFJtdW9rWUNzd2gwei16YjlPbGpxS3lDMk0yeklvMXR2bjByNnB4bi05S1p5RVY0Ml90NU5WbGFUbWlZNWdyZw?oc=5",
+       "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move"
+      },
+      {
+       "source": "Reuters",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
+       "title": "US raises tariff on Canadian autos, intensifying trade war"
+      },
+      {
+       "source": "France 24",
+       "url": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs",
+       "title": "Trump escalates trade war with Canada over vehicle tariffs"
+      },
+      {
+       "source": "The Hindu Intl",
+       "url": "https://www.thehindu.com/news/international/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/article71878826.ece",
+       "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move"
+      }
+     ],
+     "corroboration": 5,
+     "tags": [],
+     "score": 27.56
+    },
+    {
+     "title": "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUg5LWRvZk1tajhWN3FOblNoTExhVkRkUmwzZE5BeWtoajRMSExUTmlFd01uSy1ZX3hHQl9pQXZBQTdVbnlzaWVWRjBjMEQtbnhMMzFTR1JpbmlEOTRNR2tvUjhPR1F6b1lSemhTU2Z6cG5DcTgxZ0pJaUVHTFh6UTBMWW5Ib2tKTXZoaGdqRVNPbXJmU2tzNF9sTUk4a0dqcUhsNkxEcm9wMDBUTWJJV0xrQmdDcUdK?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUg5LWRvZk1tajhWN3FOblNoTExhVkRkUmwzZE5BeWtoajRMSExUTmlFd01uSy1ZX3hHQl9pQXZBQTdVbnlzaWVWRjBjMEQtbnhMMzFTR1JpbmlEOTRNR2tvUjhPR1F6b1lSemhTU2Z6cG5DcTgxZ0pJaUVHTFh6UTBMWW5Ib2tKTXZoaGdqRVNPbXJmU2tzNF9sTUk4a0dqcUhsNkxEcm9wMDBUTWJJV0xrQmdDcUdK?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2027-01-01T11:43:12+00:00",
+     "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+     "also_in": [
+      "BBC World",
+      "AP News",
+      "France 24",
+      "The Guardian World",
+      "The Hindu Intl"
+     ],
+     "also_links": [
+      {
+       "source": "BBC World",
+       "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+       "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say"
+      },
+      {
+       "source": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFdfMHk3bGdxRDdoOV9pQ1JwUjZ1TVZnS0dQSkhGbU02Nl9Yd2Y0ejRGTFExbER0QVd3NDJMWVBnYXpxVTdRUzloRlNLRHBIXzBuQWZFd25KRm55RWphX2s4VVU3eU9Vb1pfWDNKSFB1Z0VOY3g0VXlQM0NKVzJhVk5EaVlFcmxwbFpETzJ5bHJCTGx2cDgwMU4tdWNaY2M?oc=5",
+       "title": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18"
+      },
+      {
+       "source": "France 24",
+       "url": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
+       "title": "14 killed in Israeli strikes on Gaza"
+      },
+      {
+       "source": "The Guardian World",
+       "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+       "title": "Israeli strikes in Gaza kill at least 20 Palestinians"
+      },
+      {
+       "source": "The Hindu Intl",
+       "url": "https://www.thehindu.com/news/international/israeli-strikes-in-gaza-kill-13-including-two-children-rescue-services/article71879624.ece",
+       "title": "Israeli strikes kill at least 18 in Gaza, highest daily toll under Eisenkot"
+      }
+     ],
+     "corroboration": 6,
+     "tags": [],
+     "score": 26.91
+    },
+    {
+     "title": "New Year’s storm batters California with flash floods, tornadoes and a mountain blizzard",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS0VzMExIZy1xSVh5Y0t5UWJaaVFFSTY4M2VYempBMUZCZFpoSXN3Qk5HbERhRWdZWHJYeEMwS19mNGlXZmJUSHptZHlZMFpGa3IyNU1DV3ptQm9nam5naVczUlFGSmNKUmhQMkE1TTQzdlQ0RFBmNEhNY3pMcWNHYnBLbTV6QkVCNTlYQ3dvNG9fNXZkbHJZ?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS0VzMExIZy1xSVh5Y0t5UWJaaVFFSTY4M2VYempBMUZCZFpoSXN3Qk5HbERhRWdZWHJYeEMwS19mNGlXZmJUSHptZHlZMFpGa3IyNU1DV3ptQm9nam5naVczUlFGSmNKUmhQMkE1TTQzdlQ0RFBmNEhNY3pMcWNHYnBLbTV6QkVCNTlYQ3dvNG9fNXZkbHJZ?oc=5",
+     "source": "AP News",
+     "feed": "AP News",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2027-01-01T02:41:21+00:00",
+     "summary": "Rain expected to last through much of Friday after brief respite following three days of thunderstorms Another powerful winter storm battered California on New Year’s Day with downpours flooding streets, unleashing mudslides across southern areas and releasing so much snow during a blizzard in the mountains that it was being measured in feet rather than inches.",
+     "also_in": [
+      "The Guardian World",
+      "The Hindu Intl",
+      "Al Jazeera"
+     ],
+     "also_links": [
+      {
+       "source": "The Guardian World",
+       "url": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
+       "title": "California starts new year drenched by powerful winter storm"
+      },
+      {
+       "source": "The Hindu Intl",
+       "url": "https://www.thehindu.com/news/international/floods-mudslides-and-tornado-in-california/article71878867.ece",
+       "title": "Floods, mudslides and a tornado: New Year's storms cause chaos across California"
+      },
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
+       "title": "New year storm hits California"
+      }
+     ],
+     "corroboration": 4,
+     "tags": [],
+     "score": 19.43
+    },
+    {
+     "title": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2027-01-01T16:50:24+00:00",
+     "summary": "Ukraine and Russia have accused each other of violating a US-mediated New Year ceasefire, casting further doubt over the fragile truce. Kyiv says Russian attacks have killed six civilians since the 48-hour ceasefire came into effect, while Moscow claims Ukraine has committed more than 4,000 violations. The temporary truce is due to expire later this Friday evening.",
+     "also_in": [
+      "France 24"
+     ],
+     "also_links": [
+      {
+       "source": "France 24",
+       "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
+       "title": "Russia, Ukraine accuse each other of ceasefire violations"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 17.74
+    },
+    {
+     "title": "At least 65 dead in avalanche in Indian Kashmir amid worst snowfall in decades",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZDAwc21qMlRfUEQxZ0ttb1Robjd3cDVENlZBZmYxbnVlS2pIZk5qODRfbGhGSU5nbWp3cXU3TkNoWENHMFMzY2xHMTZ2bG1pbDBNeWQ0c29iRUVkUHNEem1tREM3cmk1bHhScHNVTnoxdC1fRWtMM0RxNzd2cDN2UEszZUNXSnpiN251WkFUbzdRb2lJd1VVcW5Fa1k4NU5hcXN4ODVMZVYxWWNuY05OYmRFYUZET05xT04yay1YTQ?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZDAwc21qMlRfUEQxZ0ttb1Robjd3cDVENlZBZmYxbnVlS2pIZk5qODRfbGhGSU5nbWp3cXU3TkNoWENHMFMzY2xHMTZ2bG1pbDBNeWQ0c29iRUVkUHNEem1tREM3cmk1bHhScHNVTnoxdC1fRWtMM0RxNzd2cDN2UEszZUNXSnpiN251WkFUbzdRb2lJd1VVcW5Fa1k4NU5hcXN4ODVMZVYxWWNuY05OYmRFYUZET05xT04yay1YTQ?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2027-01-01T10:46:16+00:00",
+     "summary": "Rescuers searched through thick layers of snow for survivors and bodies on Friday after an avalanche buried remote Himalayan villages in Indian-controlled Kashmir, leaving at least 72 people dead and 10 more missing. The massive avalanche snapped the villages' outside connections, meaning news of the disaster took days to reach authorities.",
+     "also_in": [
+      "France 24",
+      "Al Jazeera"
+     ],
+     "also_links": [
+      {
+       "source": "France 24",
+       "url": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days",
+       "title": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days"
+      },
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
+       "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir"
+      }
+     ],
+     "corroboration": 3,
+     "tags": [],
+     "score": 16.28
+    },
+    {
+     "title": "Iranian state media reports explosions in Tehran and other cities as US-Iran tensions ratchet up",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc1JvUUp3bTFBdDFUY252N3Q1Rl9lMEs2TzlhY2IzbkpjNFZFNVJldklnQXhrYmdlN1FuRWRmd1FvMHdzcDN5ZUF3Wm53R0s3RXF2WmlwYWZfM0kyNzNWdXpJeHY2cW1yZnRlOG13MmtlOHdibjhEbXA2cWlnQWVENWNiOS1lS25HRUNMZV80aw?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc1JvUUp3bTFBdDFUY252N3Q1Rl9lMEs2TzlhY2IzbkpjNFZFNVJldklnQXhrYmdlN1FuRWRmd1FvMHdzcDN5ZUF3Wm53R0s3RXF2WmlwYWZfM0kyNzNWdXpJeHY2cW1yZnRlOG13MmtlOHdibjhEbXA2cWlnQWVENWNiOS1lS25HRUNMZV80aw?oc=5",
+     "source": "AP News",
+     "feed": "AP News",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2027-01-01T23:09:00+00:00",
+     "summary": "Dozens of Israeli warplanes have taken off from their bases in northern Israel, Al Jazeera correspondents say.",
+     "also_in": [
+      "Al Jazeera"
+     ],
+     "also_links": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+       "title": "Blasts heard in Tehran, Mashhad and other Iranian cities"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 16.17
+    },
+    {
+     "title": "Flash floods hit Indonesia’s Sulawesi island, leaving at least 4 people dead and 13 missing",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOakNVYVV5cW42YmFpWGZ6UGl4WEpzQ2dUODVZT0FHbjV1eWNKWXUzaDlyQjhTMEpGUC1kam1DWlNuQko2d2g5VmFLNGNqenY3RXNiS0xmZGpRQjZWV0g4SVBnLTJPTVFiTWZaZXk5X3BHOWxTTWxQVW5id3lCYVc5Z2l0WnpPRThPVnI1MEtYMzh2UXU5ZEtiNWs4S082TDd4ZVhXRExpYlFNcUlHYWtDSUw3OA?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOakNVYVV5cW42YmFpWGZ6UGl4WEpzQ2dUODVZT0FHbjV1eWNKWXUzaDlyQjhTMEpGUC1kam1DWlNuQko2d2g5VmFLNGNqenY3RXNiS0xmZGpRQjZWV0g4SVBnLTJPTVFiTWZaZXk5X3BHOWxTTWxQVW5id3lCYVc5Z2l0WnpPRThPVnI1MEtYMzh2UXU5ZEtiNWs4S082TDd4ZVhXRExpYlFNcUlHYWtDSUw3OA?oc=5",
+     "source": "AP News",
+     "feed": "AP News",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2027-01-01T08:55:00+00:00",
+     "summary": "The floods affected the villages of Pebounang, Bobalo and Ogoansam, leaving dozens of families displaced and cutting off access to some communities",
+     "also_in": [
+      "The Hindu Intl",
+      "Al Jazeera"
+     ],
+     "also_links": [
+      {
+       "source": "The Hindu Intl",
+       "url": "https://www.thehindu.com/news/international/flash-floods-hit-indonesias-sulawesi-island-leaving-at-least-4-people-dead-and-13-missing/article71879636.ece",
+       "title": "Flash floods hit Indonesia’s Sulawesi island, leaving at least 4 people dead and 13 missing"
+      },
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
+       "title": "New Year floods and landslides hit Indonesia"
+      }
+     ],
+     "corroboration": 3,
+     "tags": [],
+     "score": 16.05
+    },
+    {
+     "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+     "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+     "canonical_url": "https://bbc.co.uk/news/articles/c94ggked2rzjo",
+     "source": "BBC World",
+     "feed": "BBC World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2027-01-01T18:18:02+00:00",
+     "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+     "also_in": [
+      "The Hindu Intl"
+     ],
+     "also_links": [
+      {
+       "source": "The Hindu Intl",
+       "url": "https://www.thehindu.com/news/international/cuba-says-drones-built-at-bombed-military-site-were-strictly-for-defense/article71881458.ece",
+       "title": "Cuba says drones built at bombed military site were strictly for defense"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 16.03
+    },
+    {
+     "title": "World welcomes 2027 with fireworks and hopes for peace",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2027-01-01T07:58:53+00:00",
+     "summary": "From the first countdowns in the Pacific to the last parties in the Americas, crowds around the world brought in the New Year with fireworks, music and parties. Here's a tour of the world in pictures as it rang in 2027.",
+     "also_in": [
+      "AP News",
+      "France 24"
+     ],
+     "also_links": [
+      {
+       "source": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdkNnaEpuTWFVa29ndEUwVnFfRVJOcm9JcW5idVd0WWpaS2FsMEJRNHNLRXhfbHRtc1hiTmUyVklWU09HQWtXeHF4elM0U2pCN1BOOTRGRXdodHcycXVVdDdhZkg3WGpjZC05M0NPYzQwQ1FWeE9qQVFmMkVZNEZzX3BNbU91NUh4WEgzMEt2aHM2S2xiRGpTMnNrSVpJcFJLZkE?oc=5",
+       "title": "From Kenya to South Korea to New York City, crowds ring in 2027 with fireworks and hopes for peace"
+      },
+      {
+       "source": "France 24",
+       "url": "https://www.france24.com/en/video/20270101-the-world-ushers-in-2027-with-fireworks-and-festivities",
+       "title": "The world ushers in 2027 with fireworks and festivities"
+      }
+     ],
+     "corroboration": 3,
+     "tags": [],
+     "score": 15.94
+    }
+   ],
+   "more": [
+    {
+     "title": "Trump says US struck Iran in missile, aerial and drone attack",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2027-01-01T23:31:43+00:00",
+     "summary": "Iranian state media reports explosions in Tehran and other cities",
+     "also_in": [
+      "The Hindu Intl"
+     ],
+     "also_links": [
+      {
+       "source": "The Hindu Intl",
+       "url": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece",
+       "title": "U.S.-Israel strikes on Iran LIVE updates: Trump says U.S. struck Iran in missile, aerial and drone attack; Iran's armed forces 'firing at targets'"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 18.77
+    },
+    {
+     "title": "Ukraine says Russian attacks killed 6 as both sides trade accusations of ceasefire violations",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEc1TXZoSDM2OG5rY19icDBsQXhTdVJBVVpTa2ROTnp2NTl6d1JySDQtMjFuckxPdzVPMUtuUkRaNFQ0NlY0aWpNNTh4WmVYY3dKUXdOMURjenZZbWE2ZU5ERUNaQ0RGOUhnTFdmTGNyNTNvRzJrY2pnRGRmNVdDTFBvanBteXdhNVk3UG5lblQwTTcybXhQWkt0b3pnRTF6N25lQQ?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEc1TXZoSDM2OG5rY19icDBsQXhTdVJBVVpTa2ROTnp2NTl6d1JySDQtMjFuckxPdzVPMUtuUkRaNFQ0NlY0aWpNNTh4WmVYY3dKUXdOMURjenZZbWE2ZU5ERUNaQ0RGOUhnTFdmTGNyNTNvRzJrY2pnRGRmNVdDTFBvanBteXdhNVk3UG5lblQwTTcybXhQWkt0b3pnRTF6N25lQQ?oc=5",
+     "source": "AP News",
+     "feed": "AP News",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2027-01-01T11:14:25+00:00",
+     "summary": "In his New Year's address to the nation, Ukrainian President Volodymyr Zelenskyy spoke of “treachery and injustice,” saying Ukraine had been “blinded during attacks” in 2026",
+     "also_in": [
+      "The Hindu Intl"
+     ],
+     "also_links": [
+      {
+       "source": "The Hindu Intl",
+       "url": "https://www.thehindu.com/news/international/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations/article71879908.ece",
+       "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 16.85
+    },
+    {
+     "title": "Zelenskiy tells Ukrainians to take pride in wartime accomplishments",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa0RRNmV6RWszaUNodTR2QnBHR0ItWVV6aHZBWjJzYVIyYW5zSkI4Sk1Dd1pkdzEtcGxLNlg2SmhTVzZkNGxJYzJHMkRCc1N2NFB3Mi1qVDYzeENRNzNGeERVbUZHN2xvdWJyLWxQTVNLdjFtanVYVlVSWWIxX3VwWnAyZGYycWhIaHRNSE9PanlUZ2FJRjZMR2YzUDZVamlvSlpFUm5n?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa0RRNmV6RWszaUNodTR2QnBHR0ItWVV6aHZBWjJzYVIyYW5zSkI4Sk1Dd1pkdzEtcGxLNlg2SmhTVzZkNGxJYzJHMkRCc1N2NFB3Mi1qVDYzeENRNzNGeERVbUZHN2xvdWJyLWxQTVNLdjFtanVYVlVSWWIxX3VwWnAyZGYycWhIaHRNSE9PanlUZ2FJRjZMR2YzUDZVamlvSlpFUm5n?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2027-01-01T03:44:28+00:00",
+     "summary": "Zelenskyy produced a list of technological accomplishments, including drone technology that Ukraine offers other countries, newly ‌deployed ballistic missiles and details ​of strikes on Russian targets over the past year, many on ⁠oil industry sites",
+     "also_in": [
+      "The Hindu Intl"
+     ],
+     "also_links": [
+      {
+       "source": "The Hindu Intl",
+       "url": "https://www.thehindu.com/news/international/zelenskiy-tells-ukrainians-to-take-pride-in-wartime-accomplishments/article71878923.ece",
+       "title": "Zelenskyy tells Ukrainians to take pride in wartime accomplishments"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 15.52
+    },
+    {
+     "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+     "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+     "canonical_url": "https://aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+     "source": "Al Jazeera",
+     "feed": "Al Jazeera",
+     "tier": 2,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2027-01-01T23:37:25+00:00",
+     "summary": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 15.3
+    },
+    {
+     "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2027-01-01T17:42:13+00:00",
+     "summary": "The new report reveals Havana's growing military ties with Beijing amid growing questions over the US attack.",
+     "also_in": [
+      "Al Jazeera"
+     ],
+     "also_links": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+       "title": "Cuba relying on China to develop drones, US intel assessment claims"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 14.91
+    },
+    {
+     "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+     "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+     "canonical_url": "https://bbc.co.uk/news/articles/cv4gg681zw37o",
+     "source": "BBC World",
+     "feed": "BBC World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2027-01-01T23:42:46+00:00",
+     "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 14.82
+    },
+    {
+     "title": "Here’s where things stand as Iran reports new strikes there",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWpMUTg4UmxRMUlIMDdub0JsREJpVkNoQlRYVk1uYkM0TEtoNzVNYm5ha3ZQOFM5cnEyaXBySThkYThlZFZITFhwWkhWSFJsMjNzdUpKMWhQVDhRemxSdlIwSS1fZ3YyQmVtT1JyZ3ZyZkR4dy1BT3hzWjl1T2dwN3RUOWtySzIxdkpNZG1WSTVVdW4zMzZMemgtS1JhbFdQMDRF?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWpMUTg4UmxRMUlIMDdub0JsREJpVkNoQlRYVk1uYkM0TEtoNzVNYm5ha3ZQOFM5cnEyaXBySThkYThlZFZITFhwWkhWSFJsMjNzdUpKMWhQVDhRemxSdlIwSS1fZ3YyQmVtT1JyZ3ZyZkR4dy1BT3hzWjl1T2dwN3RUOWtySzIxdkpNZG1WSTVVdW4zMzZMemgtS1JhbFdQMDRF?oc=5",
+     "source": "AP News",
+     "feed": "AP News",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2027-01-01T23:16:00+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 14.7
+    },
+    {
+     "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+     "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+     "canonical_url": "https://theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+     "source": "The Guardian World",
+     "feed": "The Guardian World",
+     "tier": 2,
+     "sector": "geopolitics",
+     "author": "Luke Harding",
+     "published": "2027-01-01T11:44:04+00:00",
+     "summary": "Army reports local attacks across frontline as Zelenskyy praises Ukrainian resolve despite ‘betrayal’ by ‘some people’ Russia has violated a new year ceasefire and killed six people, Ukraine has said, as Volodymyr Zelenskyy praised his country’s resolve in the face of Russian aggression and despite what he called “betrayal” by “some people” .",
+     "also_in": [
+      "France 24"
+     ],
+     "also_links": [
+      {
+       "source": "France 24",
+       "url": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce",
+       "title": "Six civilians killed in Ukraine truce"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 14.41
+    },
+    {
+     "title": "Propane tank on truck’s makeshift stove blamed for NYC explosion that injured 8",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVGVTcGVORmQ1WkFIaGh3YzRodERKenowRnpkWU1iZ3JnSHJzNDU4WTg0cjUwMkdfOEl1QUc5TjA0NXQwM2Zjb0xMOTV0N2Q5Vk5JV3JvNFJ2RzdBNzVXeU9UR0g3bVAyQjVleHFvQnk1VkpWWFNvTklJbDJzRlFKWXVuZWlrSHg3cHFNUA?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVGVTcGVORmQ1WkFIaGh3YzRodERKenowRnpkWU1iZ3JnSHJzNDU4WTg0cjUwMkdfOEl1QUc5TjA0NXQwM2Zjb0xMOTV0N2Q5Vk5JV3JvNFJ2RzdBNzVXeU9UR0g3bVAyQjVleHFvQnk1VkpWWFNvTklJbDJzRlFKWXVuZWlrSHg3cHFNUA?oc=5",
+     "source": "AP News",
+     "feed": "AP News",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2027-01-01T21:08:00+00:00",
+     "summary": "NYPD says ‘no evidence of nefarious intent’ after apparently accidental blast in East Village, New York Five people were rushed to the hospital after a box truck exploded due to an apparent accident involving a cooking stove on a street in the East Village neighborhood of Manhattan in New York city.",
+     "also_in": [
+      "The Guardian World"
+     ],
+     "also_links": [
+      {
+       "source": "The Guardian World",
+       "url": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
+       "title": "Manhattan explosion linked to makeshift stove on truck injures eight"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 14.15
+    },
+    {
+     "title": "Truck explosion in New York City injures eight people",
+     "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+     "canonical_url": "https://bbc.co.uk/news/articles/ck3008qlzrg3o",
+     "source": "BBC World",
+     "feed": "BBC World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2027-01-01T20:38:39+00:00",
+     "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+     "also_in": [
+      "Al Jazeera"
+     ],
+     "also_links": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
+       "title": "Several injured after truck explodes in New York"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 14.04
+    },
+    {
+     "title": "Cuba signals potential for dialogue after US strikes as Havana sees increased military presence",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY084bEZ4R3hsTnpLOHVBZ0RKVV91WHZkYXdkQnVTMjRVZ0lmajFESVJGVlo4SS1ZWTQySmU1LUlxYzdCZ19YMGhJalpEU1d2ZEMyME1XRlNWMFRnRF9lc0xoTWNjQlliYjhQYmxCUEFjRWFlMVdqVUIyR29hUFlEaThBOXNIQ08wNHllbDZ0ZmhpTHhONVE?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY084bEZ4R3hsTnpLOHVBZ0RKVV91WHZkYXdkQnVTMjRVZ0lmajFESVJGVlo4SS1ZWTQySmU1LUlxYzdCZ19YMGhJalpEU1d2ZEMyME1XRlNWMFRnRF9lc0xoTWNjQlliYjhQYmxCUEFjRWFlMVdqVUIyR29hUFlEaThBOXNIQ08wNHllbDZ0ZmhpTHhONVE?oc=5",
+     "source": "AP News",
+     "feed": "AP News",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2027-01-01T02:00:00+00:00",
+     "summary": "The next steps for evacuating U.S. Embassy staff are unclear, and Cuban Deputy Foreign Minister Cossío said that he was unaware of any plans by the U.S. government to send a military plane to evacuate embassy personnel",
+     "also_in": [
+      "The Hindu Intl"
+     ],
+     "also_links": [
+      {
+       "source": "The Hindu Intl",
+       "url": "https://www.thehindu.com/news/international/cuba-signals-potential-for-dialogue-after-us-strikes-as-havana-sees-increased-military-presence/article71878850.ece",
+       "title": "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 13.88
+    },
+    {
+     "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+     "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+     "canonical_url": "https://bbc.co.uk/news/articles/cre339210x1ko",
+     "source": "BBC World",
+     "feed": "BBC World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2027-01-01T19:52:32+00:00",
+     "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+     "also_in": [
+      "AP News"
+     ],
+     "also_links": [
+      {
+       "source": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY0xwcE9Bc2hLMFc1ZTBFNF84NENKQXRUSXA1Z2FXa25rZWNLbm1IUEI5cU9XclNLS1FvbjZodlFOVDBMNmwzRHV4QVNQdC1zRzc2aUdoVUFhdDBlOFUyc0lYZE43RGFaS29XT2I2cm5kSWZMSGZ1N19SNDJ2TlhrN1lFWC1aQVVxWnhV?oc=5",
+       "title": "Multiple people killed, injured by gunfire during New Year’s celebrations"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 13.86
+    },
+    {
+     "title": "Exiting governor commutes life prison sentence of ‘Making a Murderer’ subject Brendan Dassey",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQODA3T0NMeURZYjFjcGxTUk51YVBzMmZ5NXhQZXl4dWFQdUpaNU5jUHdJZmZZb21YZ3ZiT2g3dFotNldZcHpEUXVyVW9GUllMNlY0SXN5dHdCR3dCQ1JfdmVZT21oN1BMN2Z4UGhuTTdZU2taNmhEWEhEczAyLUs0cm54NlhxTTRHa2ducldSRVkybl9VVXFhenNIeFE?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQODA3T0NMeURZYjFjcGxTUk51YVBzMmZ5NXhQZXl4dWFQdUpaNU5jUHdJZmZZb21YZ3ZiT2g3dFotNldZcHpEUXVyVW9GUllMNlY0SXN5dHdCR3dCQ1JfdmVZT21oN1BMN2Z4UGhuTTdZU2taNmhEWEhEczAyLUs0cm54NlhxTTRHa2ducldSRVkybl9VVXFhenNIeFE?oc=5",
+     "source": "AP News",
+     "feed": "AP News",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2027-01-01T19:08:53+00:00",
+     "summary": "Dassey, 37, who was featured in Netflix true crime series, will now leave prison in 2036 Governor Tony Evers of Wisconsin on Friday commuted the life sentence of a man who was convicted of rape and murder as a teenager and whose story was documented in the 2015 Netflix series Making a Murderer.",
+     "also_in": [
+      "The Guardian World"
+     ],
+     "also_links": [
+      {
+       "source": "The Guardian World",
+       "url": "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin",
+       "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 13.7
+    },
+    {
+     "title": "DR Congo and rebel alliance agree to month-long ceasefire",
+     "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire",
+     "canonical_url": "https://france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire",
+     "source": "France 24",
+     "feed": "France 24",
+     "tier": 2,
+     "sector": "geopolitics",
+     "author": "Clémence WALLER",
+     "published": "2027-01-01T15:49:49+00:00",
+     "summary": "In eastern DR Congo, the government and Rwanda-backed rebels agree to a month-long humanitarian truce aimed at allowing aid to reach civilians caught in the conflict. Meanwhile, in Mauritania, rising costs are fuelling a bread supply crisis, squeezing bakers and retailers and making it harder for residents to access their daily staple.",
+     "also_in": [
+      "The Guardian World"
+     ],
+     "also_links": [
+      {
+       "source": "The Guardian World",
+       "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+       "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 13.56
+    },
+    {
+     "title": "China vows countermeasures over US law banning Chinese cars",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN2J3T0I1Wkw3VTBSQmQ2UHNvY01VcVJOVU5VTFhiUmRiTnRKLVBNcEtsTWs5OTlXU2pnelN4RGZCbHhzQXpINFZBYUtab2htbERVd3h5YVI2Yk9HdkhvakZZUkkxcmxVdVM2andEa3NVeWJ6NEtXTHRVVy1pVDNidGdVMkNqaUlsYUU1Vl9VUUk?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN2J3T0I1Wkw3VTBSQmQ2UHNvY01VcVJOVU5VTFhiUmRiTnRKLVBNcEtsTWs5OTlXU2pnelN4RGZCbHhzQXpINFZBYUtab2htbERVd3h5YVI2Yk9HdkhvakZZUkkxcmxVdVM2andEa3NVeWJ6NEtXTHRVVy1pVDNidGdVMkNqaUlsYUU1Vl9VUUk?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2027-01-01T05:45:38+00:00",
+     "summary": "U.S. automakers have strongly backed ‌the legislation, saying Chinese competitors could capture significant market share and threaten American manufacturing jobs",
+     "also_in": [
+      "The Hindu Intl"
+     ],
+     "also_links": [
+      {
+       "source": "The Hindu Intl",
+       "url": "https://www.thehindu.com/news/international/china-vows-countermeasures-over-us-law-banning-chinese-cars/article71879122.ece",
+       "title": "China vows countermeasures over U.S. law banning Chinese cars"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 13.21
+    },
+    {
+     "title": "The number of migrants arriving in the UK after crossing English Channel fell to 6-year low in 2026",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZWQ5eUFESTk3cmtQbExQUkRCczY5R2ZVa1hlOU5BTm8tcmtmam8zSE1sVWtwWUc4SDhLcEVQTE9EWDM3b20wb1ZqVklBX1ZtaTlzeTBLYnlBMGI1c29RMVhfOGFRUXJFbXM4QWNyY1FISGZybVM0NW0tNS1oTmZfREtfd2pzQktrMld3WHAybGNKQjBMQ3dnTXRvSQ?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZWQ5eUFESTk3cmtQbExQUkRCczY5R2ZVa1hlOU5BTm8tcmtmam8zSE1sVWtwWUc4SDhLcEVQTE9EWDM3b20wb1ZqVklBX1ZtaTlzeTBLYnlBMGI1c29RMVhfOGFRUXJFbXM4QWNyY1FISGZybVM0NW0tNS1oTmZfREtfd2pzQktrMld3WHAybGNKQjBMQ3dnTXRvSQ?oc=5",
+     "source": "AP News",
+     "feed": "AP News",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2027-01-01T15:51:19+00:00",
+     "summary": "About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.",
+     "also_in": [
+      "Al Jazeera"
+     ],
+     "also_links": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
+       "title": "UK migrant crossings fall to lowest level in six years in 2026"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 13.06
+    },
+    {
+     "title": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDZCcE5xVUNPV21kOU5SQTRNYi1iejhrTGhXbm9uVEt5VWEtV0ktVTNvV1hzbGg4d0pxR0hSTFNTbVZJOGgtWHpuLTJHU2pWUHNUR3RCYkt5eEVEekY4N0lLTlBHNjlRWTd4WmRyZkhTQWRzMHVjTV9nMk9tRTVDcUpTRk5qMFNsTGpXNHRXQUJRaHFjVkk1cUtucTFJV1gzZ2dmd01BaEk4cVFzSEFWRkw2RE5BaTk5YU5uRQ?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDZCcE5xVUNPV21kOU5SQTRNYi1iejhrTGhXbm9uVEt5VWEtV0ktVTNvV1hzbGg4d0pxR0hSTFNTbVZJOGgtWHpuLTJHU2pWUHNUR3RCYkt5eEVEekY4N0lLTlBHNjlRWTd4WmRyZkhTQWRzMHVjTV9nMk9tRTVDcUpTRk5qMFNsTGpXNHRXQUJRaHFjVkk1cUtucTFJV1gzZ2dmd01BaEk4cVFzSEFWRkw2RE5BaTk5YU5uRQ?oc=5",
+     "source": "Reuters",
+     "feed": "Reuters World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2027-01-01T03:05:02+00:00",
+     "summary": "The Taiwan President was responding to remarks by U.S. President Trump earlier this week ⁠in a social media post that referred to Taiwan as part of China and said “almost all Chips are made in China (Taiwan!)”",
+     "also_in": [
+      "The Hindu Intl"
+     ],
+     "also_links": [
+      {
+       "source": "The Hindu Intl",
+       "url": "https://www.thehindu.com/news/international/taiwan-made-and-china-made-are-different-must-not-be-confused-president-lai-ching-te-after-trumps-remark/article71879005.ece",
+       "title": "Taiwan-made and China-made are different, must not be confused: President Lai Ching-te after Trump’s remark"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 12.96
+    },
+    {
+     "title": "Storm Éric slams France, snarling holiday travel with wind, rain and snow",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUV9iajRFUzJtMTZZQ0ZoaXF6Z3BVN0IxeVU0VXU1NXFJYnlDM2RIRjRyc1VoRGVKQWd6ZDA1a2Z2Q2xhemc2QldXVE80RnpibWZnb0wwRjBabExIaHdnQm9TVDN2a1Fyb0RPWVhrMEJJSUlfQkRSTDhlTEQ4Nm1adURoLS10YlpUT3VRUEZtd0t5Z1Z5Qi1mblJPZTliQTZ5?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUV9iajRFUzJtMTZZQ0ZoaXF6Z3BVN0IxeVU0VXU1NXFJYnlDM2RIRjRyc1VoRGVKQWd6ZDA1a2Z2Q2xhemc2QldXVE80RnpibWZnb0wwRjBabExIaHdnQm9TVDN2a1Fyb0RPWVhrMEJJSUlfQkRSTDhlTEQ4Nm1adURoLS10YlpUT3VRUEZtd0t5Z1Z5Qi1mblJPZTliQTZ5?oc=5",
+     "source": "AP News",
+     "feed": "AP News",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2027-01-01T14:39:32+00:00",
+     "summary": "Storm Eric hit France on Friday causing travel disruption in the north and west as the national weather service issued weather warnings for two-thirds of the country. Prime Minister Sébastien Lecornu said the national grid operator Enedis was racing to restore power to some 550,000 households.",
+     "also_in": [
+      "France 24"
+     ],
+     "also_links": [
+      {
+       "source": "France 24",
+       "url": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow",
+       "title": "France hit with travel disruptions as Storm Eric leaves half a million without power"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 12.86
+    },
+    {
+     "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+     "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+     "canonical_url": "https://bbc.co.uk/news/articles/cmx22q790zl6o",
+     "source": "BBC World",
+     "feed": "BBC World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2027-01-01T14:28:00+00:00",
+     "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+     "also_in": [
+      "AP News"
+     ],
+     "also_links": [
+      {
+       "source": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbXYzLXhmREJvSWo5V3FneGZhZ01UcnR6eTM4OHp3V1JDS1Q0OEg2NVpHT1dicXoyOVduZGNnbmhzN2JseGg5NVkwUnNhcURfRk53a0FxS0lZY0dvQ1ZqR2pqdm1MTy1MT3FfZHZ3S01YdEZDREZERjNDXzdpZTA3dmlwWndIcDQ2T3lsMjhPM0ZPUFJhSGhOUWZ3RHVOcjFsV3g3Smhn?oc=5",
+       "title": "Rescuers search for survivors after avalanche in Himalayan Kashmir goes undetected for 4 days"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 12.83
+    },
+    {
+     "title": "Gov. Deb Haaland takes office with focus on affordability after historic New Mexico election",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONzJ0ZkxpWk83TVp0TVZNSkNFSU9Hb3RIelJ6UEFBS2NTWUZxVENpLWR2emxoMllDUWZoVmxRdGk4V2wtVHlhcmJzXzVKRHlUalVYeDZRRWFkdDZVNXNtSEdKVENRLWl1bDNMSGQ3d0hGWFpuRS1DakxGTm0xbkpJTFY2d1h1VUVGektpaXI0eWxNck56NFRDQXRxNUlXUXE3WGR6Z0tyUkNTOFZtRTBKcjN3?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONzJ0ZkxpWk83TVp0TVZNSkNFSU9Hb3RIelJ6UEFBS2NTWUZxVENpLWR2emxoMllDUWZoVmxRdGk4V2wtVHlhcmJzXzVKRHlUalVYeDZRRWFkdDZVNXNtSEdKVENRLWl1bDNMSGQ3d0hGWFpuRS1DakxGTm0xbkpJTFY2d1h1VUVGektpaXI0eWxNck56NFRDQXRxNUlXUXE3WGR6Z0tyUkNTOFZtRTBKcjN3?oc=5",
+     "source": "AP News",
+     "feed": "AP News",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2027-01-01T22:42:00+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 12.55
+    },
+    {
+     "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+     "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+     "canonical_url": "https://npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+     "source": "NPR World",
+     "feed": "NPR World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "Brittney Melton",
+     "published": "2027-01-01T12:23:19+00:00",
+     "summary": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 12.51
+    },
+    {
+     "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+     "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+     "canonical_url": "https://bbc.co.uk/news/articles/cmy44k8v3pk1o",
+     "source": "BBC World",
+     "feed": "BBC World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "",
+     "published": "2027-01-01T12:16:53+00:00",
+     "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+     "also_in": [
+      "AP News"
+     ],
+     "also_links": [
+      {
+       "source": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcXNHa3pzcEswY0lEVUEwVG1fLWFEdDdRNUdZckNQU3g5aTE1cUZGT0ZoYzVZNXRmVFo0c3MzWjZmREUyS084Q2Fvd2tBbkZKczNONm9RcDFicGVBSm83aEVxcE16aGZwVGkwS3Q5Si01ZHY1emEwTDE0NjlyXzhSVkNDYlpmWmlfbGNtN29oY3ZtS093Y01UVktVbmltck9IZVJyZHdDTVF5UQ?oc=5",
+       "title": "Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 12.49
+    },
+    {
+     "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
+     "url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
+     "canonical_url": "https://theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
+     "source": "The Guardian World",
+     "feed": "The Guardian World",
+     "tier": 2,
+     "sector": "geopolitics",
+     "author": "Edward Helmore",
+     "published": "2027-01-02T00:13:10+00:00",
+     "summary": "Former Trump ally Marjorie Taylor Greene joins criticism: ‘Americans voted to end war’ Middle East crisis live Reaction to a new round of US-Israel joint strikes on Iran poured in from US lawmakers on both sides of the aisle on Friday night, as Donald Trump confirmed a return to major operations after a months-long pause in the 10-month-old conflict.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 12.46
+    },
+    {
+     "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
+     "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+     "canonical_url": "https://theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+     "source": "The Guardian World",
+     "feed": "The Guardian World",
+     "tier": 2,
+     "sector": "geopolitics",
+     "author": "Joanna Walters (now) and Ryan Fonseca (earlier",
+     "published": "2027-01-02T00:10:03+00:00",
+     "summary": "President claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat Sign up for the Breaking News US email Donald Trump’s latest post on his Truth Social platform accuses Iran of plotting a campaign of assassination of any number of US government leaders and their families.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 12.45
+    },
+    {
+     "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
+     "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+     "canonical_url": "https://npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+     "source": "NPR World",
+     "feed": "NPR World",
+     "tier": 1,
+     "sector": "geopolitics",
+     "author": "The Associated Press",
+     "published": "2027-01-01T11:45:00+00:00",
+     "summary": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress.",
+     "also_in": [
+      "AP News"
+     ],
+     "also_links": [
+      {
+       "source": "AP News",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbkhuTloxdjh2RzQxMXNzRVE2eHNEc1BzSURoSFg2MDdFOFVzNGFlVVZOQzhQVmtMXzRpRVBHOXZFb29xQk1Zc0RHeGhLeVNyU2RBemh0X0JuN05namdPaTc0QTJWVzFSNm9IMGNtUDIyUTFIVDA2alMxZDBxdmFVazRmSXlrVEtMU1lWcS1wTmlLaGlLOHM5bkE5eDQ5a0piWFo1TjZRVUtkclVVVDZyYg?oc=5",
+       "title": "Pope in New Year's message urges peace and salvation for world dominated by 'worship of power'"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 12.42
+    }
+   ],
+   "topics": []
+  },
+  {
+   "id": "frontier",
+   "name": "Startups, Science & Energy",
+   "blurb": "Funding, research breakthroughs, the energy transition",
+   "count": 21,
+   "top": [
+    {
+     "title": "Common bacteria can mess with the timing of biological clocks, new study finds",
+     "url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html",
+     "canonical_url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html",
+     "source": "Phys.org",
+     "feed": "Phys.org",
+     "tier": 2,
+     "sector": "frontier",
+     "author": "",
+     "published": "2027-01-01T17:01:02+00:00",
+     "summary": "New research at the University of California, Santa Cruz, reveals that—along with light, darkness and time of day—common bacteria can control our biological clocks. The study, to be published on Jan. 1 in Science Advances, reports that soluble bacterial components directly alter circadian rhythms, shifting the internal timing of mammalian cells by hours.",
+     "also_in": [
+      "Ars Science"
+     ],
+     "also_links": [
+      {
+       "source": "Ars Science",
+       "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+       "title": "Bacterial debris can reset cells' internal clocks"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 12.77
+    },
+    {
+     "title": "CERN may have just uncovered the hidden structure of empty space",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215010435.htm",
+     "canonical_url": "https://sciencedaily.com/releases/2026/12/261215010435.htm",
+     "source": "Science Daily",
+     "feed": "Science Daily",
+     "tier": 2,
+     "sector": "frontier",
+     "author": "",
+     "published": "2027-01-01T13:46:05+00:00",
+     "summary": "Scientists at CERN’s Large Hadron Collider may have uncovered the first evidence of a mysterious phenomenon predicted by physicists nearly 50 years ago. Researchers analyzing proton collisions discovered an unexpected surplus of events in which particles scattered remarkably evenly in all directions, a potential signature of elusive processes known as QCD instantons.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 8.21
+    },
+    {
+     "title": "2027 and Still Counting",
+     "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+     "canonical_url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting",
+     "source": "NASA",
+     "feed": "NASA",
+     "tier": 1,
+     "sector": "frontier",
+     "author": "",
+     "published": "2027-01-01T05:00:00+00:00",
+     "summary": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 7.64
+    },
+    {
+     "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+     "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+     "canonical_url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky",
+     "source": "NASA",
+     "feed": "NASA",
+     "tier": 1,
+     "sector": "frontier",
+     "author": "",
+     "published": "2027-01-01T05:05:00+00:00",
+     "summary": "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated An […]",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 7.64
+    },
+    {
+     "title": "Zepto Raises ₹444 Cr In Glade Brook-Led Pre-IPO Placement",
+     "url": "https://inc42.com/buzz/zepto-raises-%e2%82%b9444-cr-in-glade-brook-led-pre-ipo-placement/",
+     "canonical_url": "https://inc42.com/buzz/zepto-raises-%e2%82%b9444-cr-in-glade-brook-led-pre-ipo-placement",
+     "source": "Inc42",
+     "feed": "Inc42",
+     "tier": 3,
+     "sector": "frontier",
+     "author": "Vinaykumar Rai",
+     "published": "2027-01-01T15:36:39+00:00",
+     "summary": "Quick commerce major Zepto has raised ₹444.4 Cr (about $48 Mn) from 10 investors, including Glade Brook, Goodwater Capital, Avra…",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 7.52
+    },
+    {
+     "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+     "url": "https://www.nasa.gov/news-release/nasa/",
+     "canonical_url": "https://nasa.gov/news-release/nasa",
+     "source": "NASA",
+     "feed": "NASA",
+     "tier": 1,
+     "sector": "frontier",
+     "author": "Jennifer M. Dooren",
+     "published": "2027-01-01T03:02:03+00:00",
+     "summary": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leadership in space exploration, science, aeronautics, and space technology, and directly supports national space policy priorities, including returning American astronauts […]",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 7.46
+    },
+    {
+     "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+     "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+     "canonical_url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles",
+     "source": "Ars Science",
+     "feed": "Ars Science",
+     "tier": 2,
+     "sector": "frontier",
+     "author": "Jacek Krywko",
+     "published": "2027-01-01T19:01:50+00:00",
+     "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 7.18
+    },
+    {
+     "title": "New imaging technology spots genes that shape soybean roots",
+     "url": "https://phys.org/news/2026-12-imaging-technology-genes-soybean-roots.html",
+     "canonical_url": "https://phys.org/news/2026-12-imaging-technology-genes-soybean-roots.html",
+     "source": "Phys.org",
+     "feed": "Phys.org",
+     "tier": 2,
+     "sector": "frontier",
+     "author": "",
+     "published": "2027-01-01T19:00:04+00:00",
+     "summary": "The global population is growing, and we need the food to support it. At the same time, extreme weather is becoming more frequent, increasing the likelihood of floods and droughts even in the world's agricultural regions. What if the solution to these problems has been growing beneath our feet all along?",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 7.17
+    },
+    {
+     "title": "Emperor penguin bone found in Antwerp dock may trace back to 1890s Belgian Antarctic expedition",
+     "url": "https://phys.org/news/2026-12-emperor-penguin-bone-antwerp-dock.html",
+     "canonical_url": "https://phys.org/news/2026-12-emperor-penguin-bone-antwerp-dock.html",
+     "source": "Phys.org",
+     "feed": "Phys.org",
+     "tier": 2,
+     "sector": "frontier",
+     "author": "",
+     "published": "2027-01-01T17:20:01+00:00",
+     "summary": "In 2008, fossil collector Klaus Weiß was surveying the dredged sediments of the Churchill Dock in Antwerp, Belgium, when he came across an unusual bone: the large neck vertebra of an emperor penguin (Aptenodytes forsteri).",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 6.83
+    },
+    {
+     "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+     "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+     "canonical_url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code",
+     "source": "Ars Science",
+     "feed": "Ars Science",
+     "tier": 2,
+     "sector": "frontier",
+     "author": "Jennifer Ouellette",
+     "published": "2027-01-01T16:21:15+00:00",
+     "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 6.65
+    }
+   ],
+   "more": [
+    {
+     "title": "Early farmers in Spain baked stone to make blades 7,400 years ago",
+     "url": "https://phys.org/news/2026-12-early-farmers-spain-stone-blades.html",
+     "canonical_url": "https://phys.org/news/2026-12-early-farmers-spain-stone-blades.html",
+     "source": "Phys.org",
+     "feed": "Phys.org",
+     "tier": 2,
+     "sector": "frontier",
+     "author": "",
+     "published": "2027-01-01T15:00:01+00:00",
+     "summary": "Early farmers in northeastern Spain had access to plenty of stone for making blades. Their problem was getting it to break where they wanted it to. About 7,400 years ago, they were already solving that problem by baking the rock partway through the job.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 6.41
+    },
+    {
+     "title": "Why the world’s best coffee could taste worse in the future",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215075917.htm",
+     "canonical_url": "https://sciencedaily.com/releases/2026/12/261215075917.htm",
+     "source": "Science Daily",
+     "feed": "Science Daily",
+     "tier": 2,
+     "sector": "frontier",
+     "author": "",
+     "published": "2027-01-01T14:09:49+00:00",
+     "summary": "Climate change could make coffee less flavorful, with rising nighttime temperatures and drought stress threatening the quality and market value of specialty beans. However, certain Ethiopian coffee varieties appear surprisingly resilient, offering hope for growers and coffee lovers alike.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 6.28
+    },
+    {
+     "title": "Rethinking AC electrosynthesis: Direct current can be just as selective and more efficient",
+     "url": "https://phys.org/news/2026-12-rethinking-ac-electrosynthesis-current-efficient.html",
+     "canonical_url": "https://phys.org/news/2026-12-rethinking-ac-electrosynthesis-current-efficient.html",
+     "source": "Phys.org",
+     "feed": "Phys.org",
+     "tier": 2,
+     "sector": "frontier",
+     "author": "",
+     "published": "2027-01-01T13:20:01+00:00",
+     "summary": "For more than a century, chemists who use electricity to drive chemical reactions have relied primarily on direct current (DC), in which electricity flows in one direction and each electrode maintains a fixed role. More recently, alternating current (AC), which periodically reverses direction, has attracted attention for its potential to control chemical reactions more precisely.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 6.15
+    },
+    {
+     "title": "Strange prehistoric squid was the chunkiest of its kind",
+     "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+     "canonical_url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind",
+     "source": "Ars Science",
+     "feed": "Ars Science",
+     "tier": 2,
+     "sector": "frontier",
+     "author": "Elizabeth Rayne",
+     "published": "2027-01-01T13:00:00+00:00",
+     "summary": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 6.1
+    },
+    {
+     "title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+     "canonical_url": "https://sciencedaily.com/releases/2026/12/261222040400.htm",
+     "source": "Science Daily",
+     "feed": "Science Daily",
+     "tier": 2,
+     "sector": "frontier",
+     "author": "",
+     "published": "2027-01-01T12:53:41+00:00",
+     "summary": "Scientists have identified two types of brain cells with altered gene activity in people with depression, revealing disruptions in systems that regulate mood, stress, and inflammation. The breakthrough could open the door to an entirely new approach to treating the disorder.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 6.08
+    },
+    {
+     "title": "Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026",
+     "url": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+     "canonical_url": "https://carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+     "source": "Carbon Brief",
+     "feed": "Carbon Brief",
+     "tier": 2,
+     "sector": "frontier",
+     "author": "Carbon Brief Staff",
+     "published": "2027-01-01T06:00:00+00:00",
+     "summary": "UK electricity demand rose for the third year in a row in 2026, after electric vehicle (EV) use surged, data…",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 5.23
+    },
+    {
+     "title": "NPCI Extends UPI Market Share Cap Deadline, December Transactions Hit Record 2,585 Cr",
+     "url": "https://inc42.com/buzz/npci-extends-upi-market-share-cap-deadline-december-transactions-hit-record-2585-cr/",
+     "canonical_url": "https://inc42.com/buzz/npci-extends-upi-market-share-cap-deadline-december-transactions-hit-record-2585-cr",
+     "source": "Inc42",
+     "feed": "Inc42",
+     "tier": 3,
+     "sector": "frontier",
+     "author": "Vinaykumar Rai",
+     "published": "2027-01-01T15:28:42+00:00",
+     "summary": "The National Payments Corporation of India (NPCI) has given existing third-party UPI apps another year, until December 31, 2027, to…",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 4.5
+    },
+    {
+     "title": "SaaS Funding Slumps 60% YoY To $520 Mn In 2026",
+     "url": "https://inc42.com/buzz/saas-funding-slumps-60-yoy-to-520-mn-in-2026/",
+     "canonical_url": "https://inc42.com/buzz/saas-funding-slumps-60-yoy-to-520-mn-in-2026",
+     "source": "Inc42",
+     "feed": "Inc42",
+     "tier": 3,
+     "sector": "frontier",
+     "author": "Team Inc42",
+     "published": "2027-01-01T07:30:04+00:00",
+     "summary": "It was a turbulent 2026 for Indian SaaS startups. According to Inc42’s Annual Indian Tech & Startup Trends Report, 2026,…",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 3.39
+    },
+    {
+     "title": "From 3one4 To Antler: Who Backed The Most Startups In 2026",
+     "url": "https://inc42.com/buzz/from-3one4-to-antler-who-backed-the-most-startups-in-2026/",
+     "canonical_url": "https://inc42.com/buzz/from-3one4-to-antler-who-backed-the-most-startups-in-2026",
+     "source": "Inc42",
+     "feed": "Inc42",
+     "tier": 3,
+     "sector": "frontier",
+     "author": "Shrishti Bisht",
+     "published": "2027-01-01T04:31:56+00:00",
+     "summary": "India’s startup funding reached a four-year high of $11.1 Bn in 2026, rising 8% from $10.2 Bn in 2025, according…",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 3.09
+    },
+    {
+     "title": "MoveInSync: A Look At Shareholding Pattern & Key Personnel",
+     "url": "https://inc42.com/buzz/moveinsync-a-look-at-shareholding-pattern-key-personnel/",
+     "canonical_url": "https://inc42.com/buzz/moveinsync-a-look-at-shareholding-pattern-key-personnel",
+     "source": "Inc42",
+     "feed": "Inc42",
+     "tier": 3,
+     "sector": "frontier",
+     "author": "Anne Florentyna",
+     "published": "2027-01-01T03:30:58+00:00",
+     "summary": "Earlier this week, employee commute solutions provider MoveInSync Technology Solutions filed its draft red herring prospectus (DRHP) with SEBI for…",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 3.0
+    },
+    {
+     "title": "The Climb To $1 Tn: What 2027 Holds For India’s Startups And Digital Economy",
+     "url": "https://inc42.com/features/2027-outlook-india-startups-and-digital-economy/",
+     "canonical_url": "https://inc42.com/features/2027-outlook-india-startups-and-digital-economy",
+     "source": "Inc42",
+     "feed": "Inc42",
+     "tier": 3,
+     "sector": "frontier",
+     "author": "Team Inc42",
+     "published": "2027-01-01T01:30:00+00:00",
+     "summary": "2026 was the rebalancing year for Indian startups. 2027 will be the year they start climbing again. That’s Inc42’s thesis…",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 2.84
+    }
+   ],
+   "topics": []
+  },
+  {
+   "id": "entertainment",
+   "name": "Entertainment",
+   "blurb": "Film, television and the comic-book universes",
+   "count": 209,
+   "top": [
+    {
+     "title": "Watch: New Trailer for Star Wars : Ahsoka Season 2",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaVVSbmJwR1FKYkMxbDZBeWtPdnJEMXNsNXk1TE1XLUthV2FEZm9ESDdEUEZaOVc2Qm0yZVJhMVpHU3FLcE9CTzJjU3IzVkc4MVgxTnZPbkZZX1dsSVZOcFlfc2l3N0ZsREcxa3cxMlotdDd4bzkzYWl5NmtlZ3lUTDRHR1A4LTN5UjBULWlB0gGTAUFVX3lxTFBudjd5ek9laFh0NVhLVVBOY0ZKREROblh1bGRJSjNPMndkRHJDbDZxZzBRbE5WZkhtaXFBN2hTZFhfZ1hUcEVlRU0yaTBUbXA4NXhIRHpPQlhBeV9JTlM5Z3VZV0lEQmhldTRQTTVMOVhxcUdETlk4OENMSndhRFVLYmpLMEdYMVQ3UkhGUk43UkJadw?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaVVSbmJwR1FKYkMxbDZBeWtPdnJEMXNsNXk1TE1XLUthV2FEZm9ESDdEUEZaOVc2Qm0yZVJhMVpHU3FLcE9CTzJjU3IzVkc4MVgxTnZPbkZZX1dsSVZOcFlfc2l3N0ZsREcxa3cxMlotdDd4bzkzYWl5NmtlZ3lUTDRHR1A4LTN5UjBULWlB0gGTAUFVX3lxTFBudjd5ek9laFh0NVhLVVBOY0ZKREROblh1bGRJSjNPMndkRHJDbDZxZzBRbE5WZkhtaXFBN2hTZFhfZ1hUcEVlRU0yaTBUbXA4NXhIRHpPQlhBeV9JTlM5Z3VZV0lEQmhldTRQTTVMOVhxcUdETlk4OENMSndhRFVLYmpLMEdYMVQ3UkhGUk43UkJadw?oc=5",
+     "source": "The DisInsider",
+     "feed": "Film & TV wire",
+     "tier": 3,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2027-01-01T01:50:42+00:00",
+     "summary": "Ahsoka is finally coming back, and the latest Season 2 trailer has Grand Admiral Thrawn wreaking havoc on the Star Wars galaxy at large.",
+     "also_in": [
+      "/Film",
+      "Geek Vibes Nation",
+      "Gizmodo io9",
+      "ScreenAnarchy",
+      "The Fan Carpet",
+      "MovieWeb",
+      "OutNow",
+      "ComicBookMovie.com",
+      "Jedi News",
+      "Star Wars News Net",
+      "Cinema Express",
+      "Fantasy Land News",
+      "Tribute.ca"
+     ],
+     "also_links": [
+      {
+       "source": "/Film",
+       "url": "https://www.slashfilm.com/2361509/ahsoka-season-2-trailer-thrawn/",
+       "title": "Ahsoka Season 2 Trailer: Grand Admiral Thrawn And The Empire Strike Back"
+      },
+      {
+       "source": "Geek Vibes Nation",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zd1ZvZTE0TDllLVo2bVhtdVRnTGFjYk9yay1VMVN5RVlGVDYwWnFjMnZkRHQtZHB2RVhYdi1Mc2JXZkZjeUxVVTRsNUo3eW9KSG9xcVYwZ2FTOC1ocG1GTGhJdlBaR2xlU1g1WTF6TQ?oc=5",
+       "title": "Ahsoka Season 2 Trailer Breakdown: Anakin, Baylan And Thrawn’s New War"
+      },
+      {
+       "source": "Gizmodo io9",
+       "url": "https://gizmodo.com/ahsoka-season-2-trailer-shows-off-lightsaber-action-2000859299",
+       "title": "‘Ahsoka’ Season 2 Trailer Shows Off Lightsaber Action"
+      },
+      {
+       "source": "ScreenAnarchy",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQY3FTSk55QXJaVXhaMWdSRnZqMFBjU0p1Z0l3V2pMeFVjM0JXS2phcGNpNlZlYjE3NEdXU2FkZEtXRms5dDhCM3NBcGVvYnRBWXlxZDg1YUNLX2MyT1g3Z3g1NlJ0djBoeThfeVFvMERUQ09mb1ZYTndjYzBVbjNWS0pqeW5yMnRvbVNhTUZIc044Sy0zRDRTaUpjTk12bnE0aDN3ekJ6N1lGeVNTbWRv0gG0AUFVX3lxTE5rUndyNWhnVEMtNEhiaTZwYXY2ZFpJbFNPd3lwaWZMVzh0VjI1LW9GVUlBdlV5ZmlPY0JuLWxyRkNXaHhyTzZyeEVST3BicDZhTy16QkpwanlYMVRZMnJHbkNmaWN1UVVZNHpRR1l5emZfdUJlbDNvaTZpWTA0VWtmcFVXbkJiVk5CYTZGTlU3VFZRcHM1LS0yaGxsVG5OR0FPYTc1Q1laQmpIa1hzTko3dEFhRA?oc=5",
+       "title": "STAR WARS: AHSOKA: Season Two Trailer And Key Art Declares, The War Begins"
+      },
+      {
+       "source": "The Fan Carpet",
+       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQeWxPMFZveDhzUDlHLTAxUFh4ZkR3TlFqZ0hBcXpkV3Q1WmlINnFvLS1hU1dFakdUMkRPZXFrcXlCdFNQcW9mY2VwT1pwVzNOX0trdkZ6N0wtLUNZSjZFdEZkTU1pU0FWWGp4aFNPOGUyN21jcFpSOEZ0cWdIM0pueEFSY2R4NjdLbkhtLWZoRzVwTzlHUVVrbF9PYXpKUVU2ZWlaT3lHVHNCX0wzYkhZVG14Z2dnMUtvWF9MRy1LVnlwNWt6eUtoUnRVaGZtMnNISTUyd3FTSzdjbUFIaW51b21aOEdSRVBGSldZajdJUzBtaTJBQTBtWHVWSlJsb09ieXVuRzNwcw?oc=5",
+       "title": "Final Trailer Debuts as First Two Episodes of Lucasfilm’s Acclaimed Action-Adventure Series Star Wars: Ahsoka will Premiere on January 20"
+      },
+      {
+       "source": "MovieWeb",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41cjdxb0I0LUtJbmNyUHFxVkZWY2ZPQmE5dnU5MkhJN2pXMTJta1FyZGZ2R1R3czFZQm5DVV95MW8zSWlXNl9LbkpRLXBYMXFmR3dfaEhmUXg4UTZqYlhpT1FR?oc=5",
+       "title": "'Ahsoka' Season 2 Unleashes Lightsaber Action & More Anakin Skywalker in Epic New Trailer"
+      },
+      {
+       "source": "OutNow",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYlJHMVd6ZkZzSEtDT29tTHItTFA5Y1Yzc0ZqSHNiQzRzbjFZMnJJZjRjUWc4azJnWEhKX3lBQTNYYlNSazRVV05Ma19nOWpqMzN6WVMwRFNieWwwUUhvU29fSjhZVlhzc0MtUnAyM08wQUFVdy1HWWs3ZUxxak50RTlSRjEtVWNkdW5pWEJ4T2Fpa1RLbFlrUlpIZmpqVjRIZ3lTdHNKWQ?oc=5",
+       "title": "Attention, Star Wars fans! The final trailer for season two of «Ahsoka» – News"
+      },
+      {
+       "source": "ComicBookMovie.com",
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOX2p1NnNHUjBtRDhPYVhaXzVydFRUR1pGeHRZdVJ4NVJyQ1NPRERSbFo4bXFyTF83bFowZFZ0Yjd1d1Z6WWlvUnJSdms1WUc2R1haQWM1ZWFYV0ZJNnVyNGxEcWpzME51MGJfZjNuR1hyM0dFaENYSjFOYjZwRXFZTHRFTV9BNS1vRW83NEJvdVNnM0RiWEw4c3RSeTlORXdiNE9JR3RXMEotV1BXaHRlY0o0X3RkaXp1c2dpSVBqa3hsR1ZtaW5xcHZR?oc=5",
+       "title": "Ahsoka Season 2: Jedi & Apprentice Reunite As War Breaks Out In Explosive New Trailer"
+      },
+      {
+       "source": "Jedi News",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV2JxWUF4U3ZJQkc4eF9Pc1JiYjBuc1R3cUtWV1BNWW1RR1M2WWdTbmpmaHo2d0o0WEhKS2NJRXZaYW5jaVI4ODVhQ3NxRkhZWkYzN3JTMHc2cHB0YlBfNnNhb2ZLWWNQWFZWb0dnTmwxUVJzbzEybVJ1S0E2Zks2NmFtWVhUU1NUdGpkQjZXd0hwZ29uT2dFX2xTejRJUGFXQmlFU1Q4UWhmQTg?oc=5",
+       "title": "Ahsoka Season 2 | Official Trailer | Streaming January 20th on Disney+"
+      },
+      {
+       "source": "Star Wars News Net",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QM044TlBlbHNWMDBWT2RzOGFqZXUxMVU0MmcyTTlRTVNUeEwyc1B3VEIwT1pGSWFEa1R3aUVMc3pBYmp3SzZfcDdHVmdPaGkzUGJ3?oc=5",
+       "title": "‘Ahsoka’ Season 2 Full Trailer Breakdown"
+      },
+      {
+       "source": "Cinema Express",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVWpyVlY1N3ZXVGd4Wkx6MVU2dzFQdlRwbGtBY2lMV0dRNGwtdUc3ZmdWajN0TkVwd3JWVTQ4NmJTTjBTN1RzaXBxMzdmbk5nNG5ROXY2V1d1MTUzUHRsNlI5LU5FakZfSzVqd0loaVVYTEF4LVJOOUh4WENSc2lrTnRNeGJQakV2WlctdVB30gGbAUFVX3lxTE8tRExHa25LOEJWRWhHVmVfNlVEV2hWRTNxang5ejVDZWdWQkk3WVJPZHhoWXEzcnJQa0RnNTNyMDhQVUZHTk81UDBCQ3UyRUhRLWJNTkFmRnJ5Q1hYZVNSVUpCTFJncXpXU1VPRkJfUW1Na3BVaTBUN2Z2Z0haYjllXzZMc0xHdG56ejRDTV91eFFzdUI0TDdXTUtr?oc=5",
+       "title": "Ahsoka season two trailer unveiled"
+      },
+      {
+       "source": "Fantasy Land News",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWV90RkxPNHdka3RkNE9oWmF1ZDZ1eTlLc0taWHRzcExTNTZVdzVXb3BVTmNwSS10NDNyMExBR2lvUENLSnYtdTVzNDhKWG1pTlg1Q3UybnVOR2VJOEpWYXg4R21jMWpPV0ZIal9uZHlmdFhmV25pNnk4ckNlcUNrQmlMUXpFQkFqVE1LZzZRWUNSdVpFSE1CeUdaX3d3Zw?oc=5",
+       "title": "Ahsoka Season 2 Trailer Brings Back Anakin Before January 20 Disney+ Premiere"
+      },
+      {
+       "source": "Tribute.ca",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mYzBzbXFHLU5iV1J2MGVBODNjWXF2MDJQTFh2TGR3ZkZ3dy10TVoxcnVDZ010ZVVRYkpfcGp6eGpvOC1SSXZFbFpHcTFkcnJaSUZ2U3ZZMm9WaXFWNk1Kc2wwcUloWHBBcmRCMDF1Zw?oc=5",
+       "title": "AHSOKA Season 2 Trailer"
+      }
+     ],
+     "corroboration": 14,
+     "tags": [],
+     "score": 23.36
+    },
+    {
+     "title": "Rose Bowl Game Postponed to Jan. 2 Due to Severe Weather in California",
+     "url": "https://www.hollywoodreporter.com/tv/tv-news/rose-bowl-game-2027-postponed-severe-weather-california-1236788587/",
+     "canonical_url": "https://hollywoodreporter.com/tv/tv-news/rose-bowl-game-2027-postponed-severe-weather-california-1236788587",
+     "source": "Hollywood Reporter",
+     "feed": "Hollywood Reporter",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "Lexi Carson",
+     "published": "2027-01-01T18:53:21+00:00",
+     "summary": "Kickoff is now scheduled for 1 p.m. PT / 4 p.m. ET on Saturday.",
+     "also_in": [
+      "Deadline",
+      "Variety",
+      "The Wrap",
+      "Bleeding Cool"
+     ],
+     "also_links": [
+      {
+       "source": "Deadline",
+       "url": "https://deadline.com/2027/01/rose-bowl-game-postponed-1237261235/",
+       "title": "Rose Bowl Game Postponed Till Saturday Due To Heavy California Rain"
+      },
+      {
+       "source": "Variety",
+       "url": "https://variety.com/2027/tv/news/rose-bowl-game-delayed-jan-2-heavy-rain-1236987547/",
+       "title": "Rose Bowl Game Delayed to Jan. 2 Due to Heavy Rain"
+      },
+      {
+       "source": "The Wrap",
+       "url": "https://www.thewrap.com/culture-lifestyle/sports/rose-bowl-postponed-rainstorm/",
+       "title": "Rose Bowl Game Postponed for First Time in 125-Year History Due to Rainstorm"
+      },
+      {
+       "source": "Bleeding Cool",
+       "url": "https://bleedingcool.com/tv/rose-bowl-game-moved-to-saturday-jan-2nd-due-to-severe-weather/",
+       "title": "Rose Bowl Game Moved to Saturday, Jan. 2nd Due to Severe Weather"
+      }
+     ],
+     "corroboration": 5,
+     "tags": [],
+     "score": 23.15
+    },
+    {
+     "title": "Line of Duty final series trailer released by BBC",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQazAxdWJVNXZFVmk1TjVfOXBPeXJnN05qMUM0MlhDdVFzb3RBYktka1R5al9aTXJKcF91a3JRYm5VeERZWDhHMFlRb0paRmpNSFBrd1ZRZTJhd2Q5THFIV3BUMVExbHFpQ3pHanY4bGc0OURRODhpTEVGV2QyS2FsZ19Yd1NDcEFQTFlnLTlGRUhBczg?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQazAxdWJVNXZFVmk1TjVfOXBPeXJnN05qMUM0MlhDdVFzb3RBYktka1R5al9aTXJKcF91a3JRYm5VeERZWDhHMFlRb0paRmpNSFBrd1ZRZTJhd2Q5THFIV3BUMVExbHFpQ3pHanY4bGc0OURRODhpTEVGV2QyS2FsZ19Yd1NDcEFQTFlnLTlGRUhBczg?oc=5",
+     "source": "The Herald",
+     "feed": "Film & TV wire",
+     "tier": 3,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2027-01-01T13:01:26+00:00",
+     "summary": "",
+     "also_in": [
+      "PinkNews",
+      "The Independent",
+      "Digital Spy",
+      "Around Prague",
+      "Liverpool Echo",
+      "Goss.ie",
+      "BBC",
+      "Metro.co.uk",
+      "Scannain",
+      "RTE.ie",
+      "Manchester Evening News",
+      "TV Zone UK",
+      "Belfast Telegraph"
+     ],
+     "also_links": [
+      {
+       "source": "PinkNews",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdEN4eHFFVkxLdDAyd1pIbVhnV0JTREhpWDF1ZTBMT19NNW5EdV85c2p4OXB6eWk1UGpSZDZGSy13OVNmc1VSdVJVZDJQWXdIT0hlTW9KZFUzTzhubFNEZElnVFMwdHVGQXpVQnNBM1VFMG9weGZYZVk2d2ljaW1aTEdNTk0wVjU5NFNaMW1kVEFuNnJyOFhkSw?oc=5",
+       "title": "Line of Duty series 7: first full trailer teases targeted assassinations in the final fight"
+      },
+      {
+       "source": "The Independent",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZDRhcnpZQ2RyQWxZdjNoODdvZ3hCVDRrVmIxdmxHazh2MkhXU1BkNFlFbnlkVWlaOV9FUjVXdHZNOUwyVzJRN1VmOVVuLWxaS0xsMVdULTRmbldCTTlTZElWcmZzM3Q0dnpCZUZKWDNhTmY1aV8xLUZ4d3RQYTRiZmtZR3RfQkpYR19Gd2JHQnVPTmJHZVNJ?oc=5",
+       "title": "Watch full trailer for high-anticipated final series of Line of Duty"
+      },
+      {
+       "source": "Digital Spy",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZGR2YVZhOHhEd2d5cUZlRTVabU9HUGdCQnhwWElIamxDQTQ0aVUxWjFxb1NycU9iX0FNSVF1Zm9NcUx5UEdVOWhfb1MzbDlELVl0ZlI3R1YwdjVwVFUxY0RHRW54d3JCVi1Lb3F1WGo5T191UnJaenVqVEtNb3FTcVd1OUhhV0xzYzlNb3ZB?oc=5",
+       "title": "Line of Duty's explosive season 7 trailer teases a new \"conspiracy\" and \"targeted assassinations\""
+      },
+      {
+       "source": "Around Prague",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUHFJSzAwRU5HYnp4WlJMWGJmRU0wY216TVFCV3BEejVaSVBWdGhpZGNFSzA5d003NzhIamRZNnlISlMxNTBrbEM0WFZSM21xRm5RV2Y3VU5ZRUU1LTlkSENpMnJpdFRLSjZDY2xlTnlOQzdxRFdzNkxPM0lzaTB6bzlWbU1mUjVNVklRUl9TSks1VWl5eUcxaURsNmozbDhaMmx0eU1tSnlmREtoVjJLY3VxZ1dfaXNxZV93?oc=5",
+       "title": "Line of Duty’s Last Case: What the Full Trailer Reveals and What Is Still Unknown"
+      },
+      {
+       "source": "Liverpool Echo",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLW1yWDFSeVNja0swS2xRekcxWnhxVURqa1hhZXVLV2RrZGJjN2FnTWNjZnVoRVIxbV91QWNTS0NEZmFQdDNlMnhYakp3eWU1bko4U3NSVC14V2lBTjhFWUUzaXpXamRmRW92MktsZnVYMGlBcHREdS1RTUFoemE4S0tVONIBiAFBVV95cUxQUk9vbDhwNi1FSHZ1NGpsdzk3cTQzLXFaa2lGUHdHdThna040YTNQc3R5dzZDbU1McVpBZk5NYzFFbzZWNjNvQzBnLWVJVjVjejhRNHA4TUpqRjdKQ0g2d3NLZF8tY1liLXp3UXpYYWhEOGNoV0FRSjExZWs2cUtmY1BTNTk3eURT?oc=5",
+       "title": "BBC Line Of Duty trailer teases 'targeted assassinations' as final series to air in 2027"
+      },
+      {
+       "source": "Goss.ie",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTHByYm9MVUJ6WVF3UWpiRnJzcV9USGEzT0doTmNCREZPdVRpR0xzNHg3cWxKeVl3bVBNQ0x3M3M1b2RyXzRieFFBc1dnSXRzeG1oRjlZbG1FTjE2ejhzUTE2M0NySk5ic1d6S0F3Z3cycU1ucXJtLWgtaGY5YXIzcndfUURjc2dnbG5UQUhFbFN0dkt1VUlmMGI2NGFRSjFLelVYR0JIRXl3ZERP?oc=5",
+       "title": "Everyone is saying the same thing about the trailer for Line of Duty’s final series"
+      },
+      {
+       "source": "BBC",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94alUxUlMzNXQxeElFYWJkeTJ4M2xTd3dleUxEWFFtRGtoSUJ1a2E3RWhmUEJ1OEZwTFVieFlEeC14TVNMam41aG5mSmpIc1IxdE0tX1R2SzF4SURSWnZmdGdOc3hjaXpYT0pFMFFudlREeGsyX0tR?oc=5",
+       "title": "Line of Duty Series 7 trailer released"
+      },
+      {
+       "source": "Metro.co.uk",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtODQ3R0lwSFZDbTcyR2Q0eGdFZHlEQ2pxb0FtTGF4cnNjTmdEc3lXeDhWNGVTZmhSRlBGdVdkbG1zdXUxNHh4RjZJMGFYU1B5enlxa0xqNTBwcHVwLXJqN21PV3BRbjZGWHl1Q0Jn?oc=5",
+       "title": "Watch: Line of Duty Series 7 Trailer"
+      },
+      {
+       "source": "Scannain",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2RzQ1dDV0NTZwLXJqcnZ1cmRSYzk2RlgxeWZlc182am5hblZHNkw1V1JzQS1JRmJvLUJ6SWtya1E1MXFrdXBMUTVlR2NZZk9VR096Zk5YVzBrS29aRFdsS2JHRWhmVHVKR1BmRU1UWQ?oc=5",
+       "title": "BBC releases full trailer for the final series of Belfast-filmed Line of Duty"
+      },
+      {
+       "source": "RTE.ie",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPLVBlbmpnU2QyUnNUU3o5SFJaTG5KVVVKZWo0TTQySmcxRU03aVVVdUZYZmRiNjBVVU5KM0JOVlJRUTU4VWV5WV8yTHJ0bUw4LU1KRmF0ZlM1YjN5LW8tZUlJVi1oNU13SENfR1hVMmhNQQ?oc=5",
+       "title": "Line Of Duty creators release trailer for final season"
+      },
+      {
+       "source": "Manchester Evening News",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaFIyNng4TEF2RTBWZVQ2RGs1eDZrejU4dDhuM1RoUm8yTkV1RDNoQlpmS3VYZGFzX1Nhcm03M2dITVNVQlVRQi03MkdZUmlqOW4zdThScVJfWGJBUF9Rc0Q4T1hKSkJEcTctNHcxSUdGYmxvU0h3WTJMNHJYT0c0b2NlTWVuT1nSAYwBQVVfeXFMT3c4ZS1WSDZUUThfamtBbG9MQ0FKMHRhN01JQm1COXhhSzJIelQwRU9tMnVEUWpyMUw5eExRSmhiRmR6M0t4NmllNS1fOGE2XzBtbkdlVk1kU3dmTEZ3RlJuYW90Yjh4ejVuNXFudUVOMlkwZzBNc245azhIU3hidVZFZzVIdndmX2VBVUo?oc=5",
+       "title": "BBC Line of Duty fans left with one major question as final series trailer released"
+      },
+      {
+       "source": "TV Zone UK",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uZTh5aldZQlVtaHdvSUpTNWlUUU9DbVVYdkJHdDFibm54QTdSVFJwb2J4Qy1TeUhhMkVYSDJnT1BYN2h3aGE4Vk5mTFFXSWRYRmJiNjNTUnF3UHNIMlNMQ043aWlwODg?oc=5",
+       "title": "Line Of Duty: BBC releases full trailer for seventh and final series"
+      },
+      {
+       "source": "Belfast Telegraph",
+       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOb09Ib1pFd3BMb2kwR0RuSmF5ZDBLMUQxY1Z6bFZPaFI0b3hVX1JrOGxOREtQbVprVlZFQ3JRNHB2UEMzZWRxTDBmRXlsd1ZjdEQzQ2JDTTZONHppcXpBNGpndVVPSy02dUlXMVptbmxrNmFHa1ZaRlF5UDhTcTRVS2ZYQTNkOF9xUFVkM1VyZ19lMGdaTUM0N3N1dXdZTll3d01xNVBVMnI1N2dHOE02NnRsQWVKZ3FhNVVxY3ZOWkpJQ1NOdmNWemtURWJyQ29IUW1PczkwQVVlN01KMWJzYTVIN3ZLSmRaV1d3bTlDQQ?oc=5",
+       "title": "Explosive Line of Duty trailer released ahead of much anticipated return of the show"
+      }
+     ],
+     "corroboration": 14,
+     "tags": [],
+     "score": 22.6
+    },
+    {
+     "title": "5 Best New Movies And Shows To Stream This Weekend On Netflix, HBO Max, Prime Video, And More (Jan. 1-3)",
+     "url": "https://www.slashfilm.com/2360843/best-movies-tv-shows-streaming-netflix-hbo-max-prime-video-january-1-3-weekend/",
+     "canonical_url": "https://slashfilm.com/2360843/best-movies-tv-shows-streaming-netflix-hbo-max-prime-video-january-1-3-weekend",
+     "source": "/Film",
+     "feed": "/Film",
+     "tier": 3,
+     "sector": "entertainment",
+     "author": "Nina Starner",
+     "published": "2027-01-01T17:00:00+00:00",
+     "summary": "What better way to kick off 2027 than by streaming something at home? From the latest Spider-Man film to a returning AMC+ series, here are our recommendations.",
+     "also_in": [
+      "ScreenRant",
+      "Polygon",
+      "Collider"
+     ],
+     "also_links": [
+      {
+       "source": "ScreenRant",
+       "url": "https://screenrant.com/best-new-prime-video-series-binge-watch-weekend-january-1-3-2027/",
+       "title": "3 Best New Prime Video Series To Binge-Watch This Weekend (January 1–3, 2027)"
+      },
+      {
+       "source": "Polygon",
+       "url": "https://www.polygon.com/new-movies-streaming-this-weekend-netflix-january-1-3/",
+       "title": "10 New Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (January 1 – 3)"
+      },
+      {
+       "source": "Collider",
+       "url": "https://collider.com/best-prime-video-movies-watch-weekend-january-2-2027/",
+       "title": "3 Best Movies on Prime Video To Watch This Weekend (Jan 2-3)"
+      }
+     ],
+     "corroboration": 4,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 21.77
+    },
+    {
+     "title": "How James Gunn’s Superman sequel could still change everything",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWGY3S2tKZ1BNT1ZJR0ljUVJkdExFNWVLcXVpNExWdlVCeDNzN0FyS0NIRmgzcDJPc2pGMHFlRkUyZkJPRHBFM3FhcFJzTFhfRlFlZHc4OUVJM3RFOGNGVFRaWUZ0TWY0RzYzQmVCclFfSHdmX3Jtdld2bXkyVFpIQmJqby1BcWxSVkxIcA?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWGY3S2tKZ1BNT1ZJR0ljUVJkdExFNWVLcXVpNExWdlVCeDNzN0FyS0NIRmgzcDJPc2pGMHFlRkUyZkJPRHBFM3FhcFJzTFhfRlFlZHc4OUVJM3RFOGNGVFRaWUZ0TWY0RzYzQmVCclFfSHdmX3Jtdld2bXkyVFpIQmJqby1BcWxSVkxIcA?oc=5",
+     "source": "Bam Smack Pow",
+     "feed": "Marvel/DC wire",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2027-01-01T09:59:27+00:00",
+     "summary": "",
+     "also_in": [
+      "IMDb",
+      "The Direct"
+     ],
+     "also_links": [
+      {
+       "source": "IMDb",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FUTdFdC0yVFA1cHFjdVZkd2ZLS2U5NnMwMWRLWXNDYVRUX3pEakV4RUU3ZlZKdlZaN0pRWmcydmVPQmFka3JVU3BEVXBlQWtfdW5zdEN1Mjg4OWJXOF8wczdHaDBpZkE?oc=5",
+       "title": "How James Gunn’s Superman sequel could still change everything"
+      },
+      {
+       "source": "The Direct",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeGlrYURCLWYtNFQwaG9TcFNoTUdjXzFXaG80NEZ0SzAweUQyekVIWTdhMzJLdzVjTjFSUWlyZnVfWTVuUnZNcm1tSnl6R05XN2FhMVVnMGZQR2h4ZW5PVW95ZFkwRF9jMExsQUNnUVRCRGVBMTBQams2M3FyLVRHQURJWQ?oc=5",
+       "title": "James Gunn's Superman Spin-off Show Will Avoid the Movie's Big Problem"
+      }
+     ],
+     "corroboration": 3,
+     "tags": [
+      "DC"
+     ],
+     "score": 18.68
+    },
+    {
+     "title": "Gambit And Beast Confirmed For Marvel Studios’ ‘X-Men’ Film",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQX0doTE0tcENuTG5FM1dsTjJ6dDVGN3k0ZWJLTV94QUk3QUh1ajNERGFRaXRKY045bFVDMldWR2dkVUlKQU52VU5HWmpnQ29KMVhVc05MdzRnSklYMk55YzZSTnZyVnR3WEw3Z0VIZVIxODk2OEhtenZDbzBXYWtySGZtZ29fd1UxTW5YbkpyV0zSAZYBQVVfeXFMTW9XTHBWSFlkVmZEVEloRmNCSDhRSmE3eGpfQS03cUotY1Jyd2J1d0M0bVZvVW55R3prWm14NXUxRjNDX1FQblVJbTB3SUxVekhTZWRybndaZEduMkNyMktVYXBWclNJSWhWd3RYQ1dRZUFBSHlkWXdfN1BqSGU4OU5GYmEzalZ3anFxM2dVUVJQRDJpOHBn?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQX0doTE0tcENuTG5FM1dsTjJ6dDVGN3k0ZWJLTV94QUk3QUh1ajNERGFRaXRKY045bFVDMldWR2dkVUlKQU52VU5HWmpnQ29KMVhVc05MdzRnSklYMk55YzZSTnZyVnR3WEw3Z0VIZVIxODk2OEhtenZDbzBXYWtySGZtZ29fd1UxTW5YbkpyV0zSAZYBQVVfeXFMTW9XTHBWSFlkVmZEVEloRmNCSDhRSmE3eGpfQS03cUotY1Jyd2J1d0M0bVZvVW55R3prWm14NXUxRjNDX1FQblVJbTB3SUxVekhTZWRybndaZEduMkNyMktVYXBWclNJSWhWd3RYQ1dRZUFBSHlkWXdfN1BqSGU4OU5GYmEzalZ3anFxM2dVUVJQRDJpOHBn?oc=5",
+     "source": "mxdwn Movies",
+     "feed": "Marvel/DC wire",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2027-01-01T01:17:47+00:00",
+     "summary": "",
+     "also_in": [
+      "NewsBreak: Local News & Alerts",
+      "TechnoSports Media Group"
+     ],
+     "also_links": [
+      {
+       "source": "NewsBreak: Local News & Alerts",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYVAtQ1FGT3lITGlZVlE2cWFlOENMTjRWVUZGS0otQkQyWEwyMVdCekRDQWdub3pZLXFoUWx0TG5nWmFrTlpwT01XZFRKUVI4WFlIcVZZck1NdDF5RVVqb0pkdkl1UDJ3TUNSZHBWYlo5TloxY21kSS1KZkMxSVMyQkk0TW5JaTQxdTVnNzlJNWhKVURsYVdVWktxanVheVNZWnhWVmZMUXFOaFZqdjhuNWg5cHhTaXM?oc=5",
+       "title": "Gambit And Beast Confirmed For Marvel Studios’ ‘X-Men’ Film"
+      },
+      {
+       "source": "TechnoSports Media Group",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CX0xHU3ZrV1kxbHpLNmZZRElId0JJY29RRHFZVDBFQ01ZRk5RVHJkNW5FMDItaHF6WDF3djk5WGZyZDFlVWU1UWc0RmIxRHpQTFZWREJ1VGlsZ28?oc=5",
+       "title": "Marvel Studios Reportedly Recasting Gambit for Its X-Men Reboot: What Channing Tatum’s Exit Means"
+      }
+     ],
+     "corroboration": 3,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 17.82
+    },
+    {
+     "title": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
+     "url": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
+     "canonical_url": "https://bbc.co.uk/news/articles/ckpdd4v6xzx8o",
+     "source": "BBC Entertainment",
+     "feed": "BBC Entertainment",
+     "tier": 1,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2027-01-01T13:48:33+00:00",
+     "summary": "His bandmates paid tribute, saying \"there are no words to express the depth of our loss.\"",
+     "also_in": [
+      "Deadline",
+      "Rolling Stone"
+     ],
+     "also_links": [
+      {
+       "source": "Deadline",
+       "url": "https://deadline.com/2027/01/louie-perez-dead-los-lobos-1237261207/",
+       "title": "Louie Pérez Dies: Los Lobos Guitarist & Founding Member Was 73"
+      },
+      {
+       "source": "Rolling Stone",
+       "url": "https://www.rollingstone.com/music/music-news/louis-perez-los-lobos-obituary-1235687334/",
+       "title": "Louis Pérez, Los Lobos’ Grammy-Winning Songwriter and Multi-Instrumentalist, Dead at 73"
+      }
+     ],
+     "corroboration": 3,
+     "tags": [],
+     "score": 16.72
+    },
+    {
+     "title": "The Most Anticipated Movies of 2027",
+     "url": "https://www.hollywoodreporter.com/lists/most-anticipated-movies-films-2027/",
+     "canonical_url": "https://hollywoodreporter.com/lists/most-anticipated-movies-films-2027",
+     "source": "Hollywood Reporter",
+     "feed": "Hollywood Reporter",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "Mia Galuppo",
+     "published": "2027-01-01T15:00:00+00:00",
+     "summary": "Sequels, prequels, threequels and even some originals are coming up, with audiences expecting new ‘Lord of the Rings,' ‘The Mummy,' 'Star Wars' and Superman films.",
+     "also_in": [
+      "Variety"
+     ],
+     "also_links": [
+      {
+       "source": "Variety",
+       "url": "https://variety.com/lists/biggest-movies-2027-most-anticipated/",
+       "title": "The Most Anticipated Films of 2027"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [
+      "DC"
+     ],
+     "score": 15.41
+    },
+    {
+     "title": "DC’s Answer to Conan the Barbarian Never Quite Worked, but These Forgotten Heroes Deserve a Revival",
+     "url": "https://comicbook.com/comics/feature/dcs-answer-to-conan-the-barbarian-never-quite-worked-but-these-forgotten-heroes-deserve-a-revival/",
+     "canonical_url": "https://comicbook.com/comics/feature/dcs-answer-to-conan-the-barbarian-never-quite-worked-but-these-forgotten-heroes-deserve-a-revival",
+     "source": "ComicBook.com",
+     "feed": "ComicBook.com",
+     "tier": 3,
+     "sector": "entertainment",
+     "author": "David Harth",
+     "published": "2027-01-01T19:49:00+00:00",
+     "summary": "Image Courtesy of DC Comics Comic books have long been an imitation game. Starting with Superman (who himself was an imitation of numerous pulp fiction characters –not Marcellus or Vincent or Jules though), DC Comics and Marvel were all about swiping from each other. One of the most fun things about being a comic fan is trying to figure out […]",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "Marvel",
+      "DC"
+     ],
+     "score": 15.35
+    },
+    {
+     "title": "Anne Hathaway on ‘The Odyssey’ Awards Buzz, What She Knows About ‘Devil Wears Prada 3’ and Adding Taylor Swift to Her Wish List of Directors",
+     "url": "https://variety.com/2027/film/features/anne-hathaway-the-odyssey-devil-wears-prada-3-taylor-swift-1236987303/",
+     "canonical_url": "https://variety.com/2027/film/features/anne-hathaway-the-odyssey-devil-wears-prada-3-taylor-swift-1236987303",
+     "source": "Variety",
+     "feed": "Variety",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "Angelique Jackson",
+     "published": "2027-01-01T17:00:00+00:00",
+     "summary": "In case you missed it, Anne Hathaway had a massive 2026 at the movies. The Oscar winner’s individual box office gross surged to nearly $3 billion thanks to five movies: “The Odyssey,” “The Devil Wears Prada 2,” “Mother Mary,” “The End of Oak Street” and “Verity.” Plus, three of those five releases (“The Odyssey,” “Prada” […]",
+     "also_in": [
+      "Rolling Stone"
+     ],
+     "also_links": [
+      {
+       "source": "Rolling Stone",
+       "url": "https://www.rollingstone.com/music/music-news/anne-hathaway-taylor-swift-collaboration-interview-1235687381/",
+       "title": "Anne Hathaway Says She’s ‘So Down’ to Collaborate With Taylor Swift"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 14.77
+    }
+   ],
+   "more": [
+    {
+     "title": "‘Ahsoka’ Season 2 Trailer: Rosario Dawson & Hayden Christensen Star In New Look at ‘Star Wars’ Series",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZl8yUzQ5T0hLTS1IV3UtTFJQa1VSR3Fvd1FzdjlCS2ZGcmduUjlUNFo0SmFKNDA0SjlNTkhqd0dKa3IzRmIyd2YzYnU4X3BwdEVJTlpxd29tYjFjWVBFNzNyMk1za05GMVhJeVlHVXJGcnhUaF8ydXMzNmQ5dnQyaGFYRDc3ZTBrVlB4bkxNLWVieTlJb3pUX0xfYW80bGJpM0R6ajhldzltMWxDMl9SNGZCS19sTTU3bU93V25rRmNsc2JyblduY1lYandNQ3dldlU4Ymo4ZF9KbUVDcFpzWHBkbXJybDZPM0pB?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZl8yUzQ5T0hLTS1IV3UtTFJQa1VSR3Fvd1FzdjlCS2ZGcmduUjlUNFo0SmFKNDA0SjlNTkhqd0dKa3IzRmIyd2YzYnU4X3BwdEVJTlpxd29tYjFjWVBFNzNyMk1za05GMVhJeVlHVXJGcnhUaF8ydXMzNmQ5dnQyaGFYRDc3ZTBrVlB4bkxNLWVieTlJb3pUX0xfYW80bGJpM0R6ajhldzltMWxDMl9SNGZCS19sTTU3bU93V25rRmNsc2JyblduY1lYandNQ3dldlU4Ymo4ZF9KbUVDcFpzWHBkbXJybDZPM0pB?oc=5",
+     "source": "NewsBreak: Local News & Alerts",
+     "feed": "Film & TV wire",
+     "tier": 3,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2027-01-01T03:46:45+00:00",
+     "summary": "",
+     "also_in": [
+      "FirstShowing.net",
+      "The Times of India"
+     ],
+     "also_links": [
+      {
+       "source": "FirstShowing.net",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNalhqNWw2QWRIOUliRVFkeW1qTVBINEpoMXNKamN4aV8zUUpyemUxcTZlR3Y2WGN4M1RpWEVLb2h5U3V3Y1UtSGYwekI0cnpXMWlqcGdjRW0td2M4cWNXcUozemJhbHl3RzdnWTNsNlVmV2xfT3J5aDdpdDZFQThWa3BtTnZnTVRhTHNMRDByOXQ5N0NqMWpUQ1d5bUE?oc=5",
+       "title": "Rosario & Hayden in 'Star Wars: Ahsoka' - Season 2 Epic Full Trailer"
+      },
+      {
+       "source": "The Times of India",
+       "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQYlc5M3Uxdi1Ga1RIcmlRQ25ZeXA3YnJzeHlNekVIUEtsQUFDZjJXcmxfNmZacUgyRUVnZmNZVGtGS09NN3NuazNvdDhvbGZncXVVRlRza2VXSG5DMlEwaEN4cTRYNEtwYTJjYkkxNUZxbEpoc3J5ZGQ5bHp2UWN4aXNpRHlTMWk4VEJQX2tPLW1GaWhIQlJGN3VUNzZzY2lFRExfQi1icDhJSFQtRnFjZzNkTzhZMDlhRGlGc2RQSGhRYVExZUNQLVJhSm1rUzFFSWs2TWdram5VSEdZY09MOHFZeWZNZHE1UE1HWHU1ZVlGc0RmTGNOMk9yOGJ6eDFlWXJDX2xXX3NDMUx5V1VseFRNbGhuZGM5VmhKSm15Q2RzTzYxbzA3Z29GWlVreTNlNHRDZEhTNDlOd2xBM0licW9nS29CYjJBa2Q1N09RaUZ3eHVJam400gHcAkFVX3lxTE9CVGtUUzRBWm9nVDRrV2kwWThGZE8xcVh2S2VvbGl4aWNyLXlpSkEwcnZ0UDVybUoyeC13VklOOHRMSFNJTXBsTmZRdkFQY3MtbERmOG9QRUpyMGRDeWtHei1rQ2ZMd20xaEF4VnAwbWRMUzlGZldSWkk2MXB0dEp3aVloSlZ6ck9JSG8tdUxJVzJha0tmM3pVbWlHdTlrS3BsTHdSU1pieTNPRGpEYlV3ODhwdUV6YVdYRGhnSWgtUmZCSkd0UFZmV0tMeFBJTGV6b3I3MTR1S2I5clRoY1lNRDRZb1VDX2hiX2s5WjdsbXR6TFc4a2p5WUktVEp3RFNjUDZHcG5EbmJzX0RqNDNiNHU3VmV3eGw0aVYtbVNoYldxMU9GU2JPNUlTbEItYXpldGR4OUpoaVNhX3huTmxMR2RUd3Y1MHlWYWdTMWZoU1pyUUc1Sm82Z2dOMQ?oc=5",
+       "title": "‘Star Wars: Ahsoka’ season 2 trailer released: Fans of the Rosario Dawson starrer hail Rory McCann’s entr"
+      }
+     ],
+     "corroboration": 3,
+     "tags": [],
+     "score": 15.52
+    },
+    {
+     "title": "MCU Favorite Reveals How They’d Change Marvel Studios’ Movies, And It Makes Sense",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMEh5UDdITlYwTHF0UkJteHRPSW04LXhrUkhMbFRaZ2Q2ZjdURlczb1lFV09Ed25odXQzUDIzeXdwVHMxZzNlTWdXN3IxYXdhQnM1WXM5S0RQLW00dU9YaWRRMjhYVElPTC14TXk0NDJPaEF4bTFOT0xWbUpxNVJfUWlJNzRNMFRSQXhDNGdKbE04U0xPM3FDX1g1SHB1MnpyUFRuQm8xNjRTQVVmd2o3Q1AzVQ?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMEh5UDdITlYwTHF0UkJteHRPSW04LXhrUkhMbFRaZ2Q2ZjdURlczb1lFV09Ed25odXQzUDIzeXdwVHMxZzNlTWdXN3IxYXdhQnM1WXM5S0RQLW00dU9YaWRRMjhYVElPTC14TXk0NDJPaEF4bTFOT0xWbUpxNVJfUWlJNzRNMFRSQXhDNGdKbE04U0xPM3FDX1g1SHB1MnpyUFRuQm8xNjRTQVVmd2o3Q1AzVQ?oc=5",
+     "source": "ComicBook.com",
+     "feed": "Marvel/DC wire",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2027-01-01T18:52:59+00:00",
+     "summary": "It can be hard to get fans of the Marvel Cinematic Universe to agree on many elements, but if there’s one thing most fans seem to understand, it’s that Iman Vellani is a fantastic addition to the franchise. Vellani made her acting debut with the MCU when she was cast as Kamala Khan for the […]",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 14.65
+    },
+    {
+     "title": "25 Years Ago, Kevin Smith Finished His Best DC Comics Run by Resurrecting a Hero Who Would Anchor an Entire TV Franchise",
+     "url": "https://comicbook.com/comics/feature/25-years-ago-kevin-smith-finished-his-best-dc-comics-run-by-resurrecting-a-hero-who-would-anchor-an-entire-tv-franchise/",
+     "canonical_url": "https://comicbook.com/comics/feature/25-years-ago-kevin-smith-finished-his-best-dc-comics-run-by-resurrecting-a-hero-who-would-anchor-an-entire-tv-franchise",
+     "source": "ComicBook.com",
+     "feed": "ComicBook.com",
+     "tier": 3,
+     "sector": "entertainment",
+     "author": "Shawn Lealos",
+     "published": "2027-01-01T15:37:00+00:00",
+     "summary": "Image Courtesy of Cya Live/YouTube Kevin Smith has done a lot of work in comics, and two of his most acclaimed runs came in the pages of Marvel and DC Comics, with him writing the Daredevil storyline “Guardian Devil” for Marvel and a Green Arrow storyline called “Quiver” for DC. The Daredevil run had Smith at his best, as he […]",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "Marvel",
+      "DC"
+     ],
+     "score": 14.52
+    },
+    {
+     "title": "Marvel Cinematic Universe Racks Up $4.4B In 2026, More Than Some Studios; Reps 12% Of $35B+ Global B.O.",
+     "url": "https://deadline.com/2027/01/box-office-2026-mcu-doomsday-spider-man-1237261227/",
+     "canonical_url": "https://deadline.com/2027/01/box-office-2026-mcu-doomsday-spider-man-1237261227",
+     "source": "Deadline",
+     "feed": "Deadline",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "Anthony D'Alessandro",
+     "published": "2027-01-01T18:46:00+00:00",
+     "summary": "Behold, and do not deny the power, of the Marvel Cinematic Universe at the global box office which racked up close to $4.4 billion at the 2026 global box office. Going off the Gower Street estimate for year-end B.O. of $35.4 billion (Rentrak is figuring $10.6B of that for North America as of today), the […]",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 14.12
+    },
+    {
+     "title": "James Gunn’s Man Of Tomorrow First Look At Adria Arjona’s Mystery Character Unveiled",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yb3pwLWdYXzNlM19xUVlSNWRNTlk5bnF0LXh2Mk1iWWMza19YLVk4RHhGbmgzN3I0M3dna0xfSlc5RkRwOG1zYzNvelhQbURHSzVIMUFOUFhzVjJjQUZFU1dLMHZybGg0QnJ0bUx2eU1aelRRS2c?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yb3pwLWdYXzNlM19xUVlSNWRNTlk5bnF0LXh2Mk1iWWMza19YLVk4RHhGbmgzN3I0M3dna0xfSlc5RkRwOG1zYzNvelhQbURHSzVIMUFOUFhzVjJjQUZFU1dLMHZybGg0QnJ0bUx2eU1aelRRS2c?oc=5",
+     "source": "ScreenRant",
+     "feed": "Marvel/DC wire",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2027-01-01T15:26:13+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "DC"
+     ],
+     "score": 13.99
+    },
+    {
+     "title": "Ryan Reynolds Just Revealed the Most Insane Deadpool & Wolverine 1-of-1 Card in 2026 Topps Chrome Marvel Studios",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYnFFT1M4dDd4bXpPQ1ZqVmwtbW9GRVVDVmZ6OWhVVE9xX1dSZXR1WFNJVGJ4LTlWRHFhSFVUUlN5ZE1LRlBzZnRGOTNWLXlKaDF1c3ZZNkxyQnZ2M3pBamZ1UzZwM2NBdHNUeUdiblFfQ1BKamlXOXZYZ0lEQzdOZ2htbjdJdnpNQXIzd19aYzYzT0xYUE9XdHZfbC1qYUpFaHozTEFDd1RnVUQwRUljVW9XSzFhdGpNY0paLXBTOV9TZ0ViV1hOQlo1UnNKZDRLcV8tYTFHa2Y0YUljRzJRR19CWjNTZw?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYnFFT1M4dDd4bXpPQ1ZqVmwtbW9GRVVDVmZ6OWhVVE9xX1dSZXR1WFNJVGJ4LTlWRHFhSFVUUlN5ZE1LRlBzZnRGOTNWLXlKaDF1c3ZZNkxyQnZ2M3pBamZ1UzZwM2NBdHNUeUdiblFfQ1BKamlXOXZYZ0lEQzdOZ2htbjdJdnpNQXIzd19aYzYzT0xYUE9XdHZfbC1qYUpFaHozTEFDd1RnVUQwRUljVW9XSzFhdGpNY0paLXBTOV9TZ0ViV1hOQlo1UnNKZDRLcV8tYTFHa2Y0YUljRzJRR19CWjNTZw?oc=5",
+     "source": "ComicBook.com",
+     "feed": "Marvel/DC wire",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2027-01-02T00:16:13+00:00",
+     "summary": "Courtesy of The Walt Disney Company Marvel Studios brought many fan dreams to life when it let Ryan Reynolds loose in the Marvel Cinematic Universe in 2024’s Deadpool & Wolverine. The movie not only brought the two characters together on screen after many years of teasing but also included several appearances by actors no one ever expected to see in the […]",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 13.48
+    },
+    {
+     "title": "Dave Chappelle Makes Homophobic Joke About Andy Cohen’s Engagement During ‘New Year’s Eve Live’: ‘I Thought You Was a Wife!’",
+     "url": "https://variety.com/2026/tv/news/dave-chappelle-homophobic-joke-andy-cohen-engagement-1236987354/",
+     "canonical_url": "https://variety.com/2026/tv/news/dave-chappelle-homophobic-joke-andy-cohen-engagement-1236987354",
+     "source": "Variety",
+     "feed": "Variety",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "William Earl",
+     "published": "2027-01-01T05:55:27+00:00",
+     "summary": "Andy Cohen and Anderson Cooper were interviewing comedian Dave Chappelle during the Dec. 31 “New Year’s Eve Live” on CNN when the comedian hit a sour note while asking Cohen about his recent engagement. “Andy, I heard some fella took the knee and is about to marry you. Is that true, Andy?” Chappelle asked. “It’s […]",
+     "also_in": [
+      "The Wrap",
+      "Rolling Stone"
+     ],
+     "also_links": [
+      {
+       "source": "The Wrap",
+       "url": "https://www.thewrap.com/media-platforms/tv/dave-chapelle-andy-cohen-engagement-joke-new-years-eve-live-cnn-interview/",
+       "title": "Dave Chappelle Shocks Andy Cohen With Homophobic Engagement Joke: ‘I Thought You Was a Wife!’"
+      },
+      {
+       "source": "Rolling Stone",
+       "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/dave-chappelle-andy-cohen-engagement-joke-new-years-eve-1235687339/",
+       "title": "Dave Chappelle’s Homophobic Joke About Andy Cohen’s Engagement Falls Flat"
+      }
+     ],
+     "corroboration": 3,
+     "tags": [],
+     "score": 13.23
+    },
+    {
+     "title": "Marvel’s Doctor Doom Twist Was Technically Not a Lie, but Did It Still Mislead Fans?",
+     "url": "https://comicbook.com/movies/feature/marvels-doctor-doom-twist-was-technically-not-a-lie-but-did-it-still-mislead-fans/",
+     "canonical_url": "https://comicbook.com/movies/feature/marvels-doctor-doom-twist-was-technically-not-a-lie-but-did-it-still-mislead-fans",
+     "source": "ComicBook.com",
+     "feed": "ComicBook.com",
+     "tier": 3,
+     "sector": "entertainment",
+     "author": "Robert Yaniz Jr.",
+     "published": "2027-01-01T10:07:00+00:00",
+     "summary": "Marvel Studios From the moment Robert Downey Jr. walked onstage and unmasked himself, the response to his casting as Doctor Doom has proven divisive, to say the least. Of course, Downey’s skills as an actor were never in question. The Oscar-winning star has proven again and again that — despite how much he excels at the Tony Stark […]",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 13.2
+    },
+    {
+     "title": "3 DC Movies Still Have Release Dates After Skydance Takeover",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RWlFQQ1B6Tk5uY05tUkNYY2tWRFhGbW9mVmtoWkxIbHk2VjAxdmk3T1ZEbDhCTHBSVDYyUmNxaXJ1RlZrSDRabFVKaHJOZXh2UWttQVBLRmVnejJrOER6eHV0bFZFY2M?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RWlFQQ1B6Tk5uY05tUkNYY2tWRFhGbW9mVmtoWkxIbHk2VjAxdmk3T1ZEbDhCTHBSVDYyUmNxaXJ1RlZrSDRabFVKaHJOZXh2UWttQVBLRmVnejJrOER6eHV0bFZFY2M?oc=5",
+     "source": "IMDb",
+     "feed": "Marvel/DC wire",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2027-01-01T22:28:46+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "DC"
+     ],
+     "score": 12.99
+    },
+    {
+     "title": "Avengers: Doomsday Summary, Trailer, Cast, Where to Watch and More",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HZ3hpT3pnOUp2VE5KUFlUcWZHUjBGcE5WZm9OYUVtMTA2bWJhdEk3N0NpQU45RVZHVjFGb3phWmxTNzBNdU15NDhKR2VwX3pJb2U3c0R3?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5HZ3hpT3pnOUp2VE5KUFlUcWZHUjBGcE5WZm9OYUVtMTA2bWJhdEk3N0NpQU45RVZHVjFGb3phWmxTNzBNdU15NDhKR2VwX3pJb2U3c0R3?oc=5",
+     "source": "ScreenRant",
+     "feed": "Film & TV wire",
+     "tier": 3,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2027-01-01T17:46:36+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 12.42
+    },
+    {
+     "title": "Avengers: Doomsday Has Few Box Office Records Left to Break, And 2 Seem Impossible",
+     "url": "https://comicbook.com/movies/news/avengers-doomsday-has-few-box-office-records-left-to-break-and-2-seem-impossible/",
+     "canonical_url": "https://comicbook.com/movies/news/avengers-doomsday-has-few-box-office-records-left-to-break-and-2-seem-impossible",
+     "source": "ComicBook.com",
+     "feed": "ComicBook.com",
+     "tier": 3,
+     "sector": "entertainment",
+     "author": "Spencer Perry",
+     "published": "2027-01-01T19:39:27+00:00",
+     "summary": "Avengers: Doomsday continues to haul in Brink’s trucks’ worth of cash every day, but the number of box office records that Marvel’s latest can still break is starting to shrink. In the 2+ weeks that the film has been playing in theaters, Avengers: Doomsday quickly knocked down some major box office records, like the biggest […]",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 12.31
+    },
+    {
+     "title": "Brendan Dassey’s Life Sentence Commuted; Wisconsin Man Was Featured In ‘Making a Murderer’",
+     "url": "https://deadline.com/2027/01/making-a-murderer-brendan-dassey-sentence-commutation-1237261263/",
+     "canonical_url": "https://deadline.com/2027/01/making-a-murderer-brendan-dassey-sentence-commutation-1237261263",
+     "source": "Deadline",
+     "feed": "Deadline",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "Lynette Rice",
+     "published": "2027-01-01T23:40:54+00:00",
+     "summary": "Wisconsin’s governor has commuted the sentence of Brendan Dassey, who was given life in prison 20 years ago for his alleged participation in the 2005 death of 25-year-old photographer Teresa Halbach. Dassey was the subject of the 2016 Netflix docuseries Making a Murderer, which went on to win four Emmys. Dassey is now eligible to […]",
+     "also_in": [
+      "The Wrap"
+     ],
+     "also_links": [
+      {
+       "source": "The Wrap",
+       "url": "https://www.thewrap.com/industry-news/public-policy-legal/brendan-dassey-making-a-murderer-life-sentence-commuted/",
+       "title": "Brendan Dassey, Subject of Netflix’s ‘Making a Murderer,’ Gets Life Prison Sentence Commuted"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 12.31
+    },
+    {
+     "title": "DC Releases Its Last 2026 TV Show As Lanterns Season 2, Batman: Caped Crusader Season 3, My Adventures with Superman Season 4 & More Await Renewal Decisions From DC Studios' Jeremy Latcham & Co.",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVFRsdGl0bXcxM3RnVHgwTUFWWkdhMGtrekhXV3laZlRmdllNNlh5UjJ0di1BT2J5dzVmdkI2OTVyYUVyTzU0YVBOeUhILVNGaXlMMlpOOFJDTXV1Q2dJSzBXMVZ3c2xiUGxnVEw3bEVoZTNFVHlLaVIyUEM1VkhrNEk1RWdKdjFYbUt0YThZSzNFOHBrelVyaG9DSXgyX3BXMV9tOHhDM1ZwZTRHMGNyeTBUQXV0c25qcXhaLURCbVhFc00?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVFRsdGl0bXcxM3RnVHgwTUFWWkdhMGtrekhXV3laZlRmdllNNlh5UjJ0di1BT2J5dzVmdkI2OTVyYUVyTzU0YVBOeUhILVNGaXlMMlpOOFJDTXV1Q2dJSzBXMVZ3c2xiUGxnVEw3bEVoZTNFVHlLaVIyUEM1VkhrNEk1RWdKdjFYbUt0YThZSzNFOHBrelVyaG9DSXgyX3BXMV9tOHhDM1ZwZTRHMGNyeTBUQXV0c25qcXhaLURCbVhFc00?oc=5",
+     "source": "The Direct",
+     "feed": "Marvel/DC wire",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2027-01-01T06:24:29+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "DC"
+     ],
+     "score": 12.27
+    },
+    {
+     "title": "DC’s Supergirl Ends 2026 As Hollywood’s Lowest-Grossing Superhero Movie Of The Year",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yeUZxWG9CbU15WGVKVWxWQTJ2eEpxTXJfSlBpbm1SVldYd1RQbWtzRXM4bV94M3VVd0JXT0dhOEw1eHF1dFBRMmlWZy0teDBQRG5TcHhxQWhES1BtZ0NSbm1HckFXRTQ?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yeUZxWG9CbU15WGVKVWxWQTJ2eEpxTXJfSlBpbm1SVldYd1RQbWtzRXM4bV94M3VVd0JXT0dhOEw1eHF1dFBRMmlWZy0teDBQRG5TcHhxQWhES1BtZ0NSbm1HckFXRTQ?oc=5",
+     "source": "IMDb",
+     "feed": "Marvel/DC wire",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2027-01-01T19:25:36+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "DC"
+     ],
+     "score": 12.26
+    },
+    {
+     "title": "X-Men Reboot Writer Details The Movie's Politics And Avengers: Doomsday Scribe Michael Waldron's Rewrite",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBSQlM0YW1lQmtIT0hMeVdvZXJGSWVycGxmTFRkbXRuR25adlVQZjhjbVBSU281WEQ1cDhGMTVzZnVtUkd1UHZMdjZNX0czanUyME1yUlVMQ3ZXU2ZHMmo0a1Nn?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBSQlM0YW1lQmtIT0hMeVdvZXJGSWVycGxmTFRkbXRuR25adlVQZjhjbVBSU281WEQ1cDhGMTVzZnVtUkd1UHZMdjZNX0czanUyME1yUlVMQ3ZXU2ZHMmo0a1Nn?oc=5",
+     "source": "IMDb",
+     "feed": "Marvel/DC wire",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2027-01-01T17:03:45+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 11.78
+    },
+    {
+     "title": "5 MCU characters who need a bigger role in 2027",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sOWFaWXhkdXJ5U1hRWnlzNkIxMXJzWXoxOGcyWEdvLVdldnl6V1VYQmxZRU1TMlk1aUxIa3R4ajFmaVVTN3dPa1N1XzdxaENMc25pUklSd3pmRVY1SExydFJtOXpLUzVLX3BCQmVtUVFSME01?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sOWFaWXhkdXJ5U1hRWnlzNkIxMXJzWXoxOGcyWEdvLVdldnl6V1VYQmxZRU1TMlk1aUxIa3R4ajFmaVVTN3dPa1N1XzdxaENMc25pUklSd3pmRVY1SExydFJtOXpLUzVLX3BCQmVtUVFSME01?oc=5",
+     "source": "Bam Smack Pow",
+     "feed": "Marvel/DC wire",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2027-01-01T15:00:01+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 11.41
+    },
+    {
+     "title": "10 Best Marvel Arcade Games Ever, Ranked",
+     "url": "https://www.cbr.com/best-marvel-arcade-games-list/",
+     "canonical_url": "https://cbr.com/best-marvel-arcade-games-list",
+     "source": "CBR",
+     "feed": "CBR",
+     "tier": 3,
+     "sector": "entertainment",
+     "author": "Mandi Odoerfer",
+     "published": "2027-01-01T23:15:18+00:00",
+     "summary": "Arcade games like X-Men Vs. Street Fighter are some of the best superhero games ever made.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 11.19
+    },
+    {
+     "title": "Will Three Spider-Men Reunite? Doctor Doom's List Fuels Avengers: Secret Wars Speculation",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQano1c19CX2NnZmt1V25VNm5OaWw2ckY4VmFoOXdBZDJFaUhNVTZnb2JMVmRRM2FSaVo1NTRSdWt4SEppMGY2enlaajdQODB5R08xeWxtUTFSaXRpNWxFVGJ4WENlZnhGY0t4d1RXVHBlTnNqWTZid3g5Z3I0cl9aazhmaWVUbmdCb0lvaS1mRHp4VUUwZGh6T0NQMW1hYjBVeXR4R1BjclFEd0RnUzR4NDZfODFGWmxtdUhHZVJZVUcybUNINUZoSDdWTjNkZzV4?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQano1c19CX2NnZmt1V25VNm5OaWw2ckY4VmFoOXdBZDJFaUhNVTZnb2JMVmRRM2FSaVo1NTRSdWt4SEppMGY2enlaajdQODB5R08xeWxtUTFSaXRpNWxFVGJ4WENlZnhGY0t4d1RXVHBlTnNqWTZid3g5Z3I0cl9aazhmaWVUbmdCb0lvaS1mRHp4VUUwZGh6T0NQMW1hYjBVeXR4R1BjclFEd0RnUzR4NDZfODFGWmxtdUhHZVJZVUcybUNINUZoSDdWTjNkZzV4?oc=5",
+     "source": "JubileeCast",
+     "feed": "Marvel/DC wire",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2027-01-01T13:33:00+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 11.18
+    },
+    {
+     "title": "Natasha Romanoff Comeback Theory: Marvel Tribute Sparks Secret Wars Calls",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYzZWSlV4WDhMb25LRFNOWDU1LUF4UUNKeGctMTVEWXBBWm14Q3A2T3ptOFBwNW1VZklmWjZjVVp3RWp2X1pGYV9XQVAtT3NYc3hBbWhMZnBmWTJlSnpJbmR5SGd3enM1MURmclo3azZ2Q1luZXM0YndESDdwWXVaNTYxSTZNUE9GaUhQZHc5Q2RUUWlXdFU2WFVYTm9lbDA?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYzZWSlV4WDhMb25LRFNOWDU1LUF4UUNKeGctMTVEWXBBWm14Q3A2T3ptOFBwNW1VZklmWjZjVVp3RWp2X1pGYV9XQVAtT3NYc3hBbWhMZnBmWTJlSnpJbmR5SGd3enM1MURmclo3azZ2Q1luZXM0YndESDdwWXVaNTYxSTZNUE9GaUhQZHc5Q2RUUWlXdFU2WFVYTm9lbDA?oc=5",
+     "source": "www.mcgoo.com.au",
+     "feed": "Marvel/DC wire",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2027-01-01T12:46:22+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 11.06
+    },
+    {
+     "title": "5 Secret Wars Moments That Overshadowed Even Doctor Doom That We Want to See in Marvel’s Next Movie",
+     "url": "https://comicbook.com/comics/list/5-secret-wars-moments-that-overshadowed-even-doctor-doom-that-we-want-to-see-in-marvels-next-movie/",
+     "canonical_url": "https://comicbook.com/comics/list/5-secret-wars-moments-that-overshadowed-even-doctor-doom-that-we-want-to-see-in-marvels-next-movie",
+     "source": "ComicBook.com",
+     "feed": "ComicBook.com",
+     "tier": 3,
+     "sector": "entertainment",
+     "author": "Shawn Lealos",
+     "published": "2027-01-01T22:35:00+00:00",
+     "summary": "Image Courtesy of Marvel Comics When Marvel Comics began its Secret Wars series, it showed the incursions destroying the final two Earths and then led into the creation of Battleworld. Most of this series focused on Doctor Doom and the heroes rising up against him in Doomstadt. While that story was the main focus of the crossover series, there were […]",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 11.02
+    },
+    {
+     "title": "Captain America Sees The US President Invade South America This Week",
+     "url": "https://bleedingcool.com/comics/captain-america-sees-the-us-president-invade-south-america-this-week/",
+     "canonical_url": "https://bleedingcool.com/comics/captain-america-sees-the-us-president-invade-south-america-this-week",
+     "source": "Bleeding Cool",
+     "feed": "Bleeding Cool",
+     "tier": 3,
+     "sector": "entertainment",
+     "author": "Rich Johnston",
+     "published": "2027-01-01T22:27:22+00:00",
+     "summary": "Marvel Comics Sees The President Of The United States Invade South America, This Week In Captain America #19 (Spoilers)",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 10.98
+    },
+    {
+     "title": "Static's Live-Action DC Debut Just Got More Likely 1 Month After James Gunn's Firing",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd3RkbEtmVy1XcW1OT1IwU3J5WkNWVWdZaFZieEltQ3VEX3BzS1ZITmhrSXg0YlBScW1HMW0yVDN4TENyVzlMQ3dlRktmdWtDa3FVUFI0ZTA1U0Mzbmw2aWcxWG0tRTVSNXViYVM0ZTVHQ24tMEFnS0pvOEpZbEdDMQ?oc=5",
+     "canonical_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd3RkbEtmVy1XcW1OT1IwU3J5WkNWVWdZaFZieEltQ3VEX3BzS1ZITmhrSXg0YlBScW1HMW0yVDN4TENyVzlMQ3dlRktmdWtDa3FVUFI0ZTA1U0Mzbmw2aWcxWG0tRTVSNXViYVM0ZTVHQ24tMEFnS0pvOEpZbEdDMQ?oc=5",
+     "source": "The Direct",
+     "feed": "Marvel/DC wire",
+     "tier": 2,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2027-01-01T11:55:05+00:00",
+     "summary": "",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "DC"
+     ],
+     "score": 10.94
+    },
+    {
+     "title": "Star Wars 50th Anniversary Trailer Reminds Us Why We Love This Franchise",
+     "url": "https://comicbook.com/movies/news/star-wars-50th-anniversary-trailer-reminds-us-why-we-love-this-franchise/",
+     "canonical_url": "https://comicbook.com/movies/news/star-wars-50th-anniversary-trailer-reminds-us-why-we-love-this-franchise",
+     "source": "ComicBook.com",
+     "feed": "ComicBook.com",
+     "tier": 3,
+     "sector": "entertainment",
+     "author": "Kofi Outlaw",
+     "published": "2027-01-01T15:08:16+00:00",
+     "summary": "Lucasfilm Star Wars is turning 50 years old, making it just a hair younger than hip-hop, if you can believe it. It’s been quite a journey for the franchise, from the humble beginnings of George Lucas’s little indie movie to the worldwide phenomenon it has become for multiple generations of fans. And though it may not […]",
+     "also_in": [
+      "MovieWeb"
+     ],
+     "also_links": [
+      {
+       "source": "MovieWeb",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04TXJ2NFdMRGRpLWMwb3c4ckdRbjh4SE11eXRtN0w1RlpLWGFLTVhTZEdhZ2JtTms3RHF4c2MyY0xaRjd2ZVFEQVZ1TWhjWDZBSTlWQm5uZVN4bXNnYzljcVJhWF9mbS1VWUwzYUV4UFZSWnFNNXc?oc=5",
+       "title": "'Star Wars' 50th Anniversary Trailer Celebrates the Sci-Fi Saga Ahead of New 2027 Release"
+      }
+     ],
+     "corroboration": 2,
+     "tags": [],
+     "score": 10.94
+    },
+    {
+     "title": "Lana Del Rey reveals release date for two new albums",
+     "url": "https://www.bbc.co.uk/news/articles/c86229g1n7deo?at_medium=RSS&at_campaign=rss",
+     "canonical_url": "https://bbc.co.uk/news/articles/c86229g1n7deo",
+     "source": "BBC Entertainment",
+     "feed": "BBC Entertainment",
+     "tier": 1,
+     "sector": "entertainment",
+     "author": "",
+     "published": "2027-01-01T11:19:42+00:00",
+     "summary": "The US star has also shared the tracklists on what will be her first studio albums since 2023.",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [],
+     "score": 10.86
+    },
+    {
+     "title": "Ms. Marvel Star Reveals the MCU Team Kamala Khan Should Meet in Phase 7",
+     "url": "https://comicbook.com/movies/news/ms-marvel-star-reveals-the-mcu-team-kamala-khan-should-meet-in-phase-7/",
+     "canonical_url": "https://comicbook.com/movies/news/ms-marvel-star-reveals-the-mcu-team-kamala-khan-should-meet-in-phase-7",
+     "source": "ComicBook.com",
+     "feed": "ComicBook.com",
+     "tier": 3,
+     "sector": "entertainment",
+     "author": "Shawn Lealos",
+     "published": "2027-01-01T21:54:57+00:00",
+     "summary": "Image Courtesy of Marvel Iman Vellani said that the one team she would love for her character, Ms. Marvel, to meet in the Marvel Cinematic Universe (MCU) is the Guardians of the Galaxy. If there is one actor in the MCU who is a tried-and-true comic book fan, it is Iman Vellani. She came into her role as Ms. […]",
+     "also_in": [],
+     "also_links": [],
+     "corroboration": 1,
+     "tags": [
+      "Marvel"
+     ],
+     "score": 10.85
+    }
+   ],
+   "topics": []
+  }
+ ],
+ "meta": {
+  "feeds_total": 71,
+  "feeds_ok": 65,
+  "failed_feeds": [
+   {
+    "feed": "Business Standard",
+    "error": "HTTP 403"
+   },
+   {
+    "feed": "CoinDesk",
+    "error": "RetryError: HTTPSConnectionPool(host='www.coindesk.com', port=443): Max retries exceeded wit"
+   },
+   {
+    "feed": "Empire",
+    "error": "HTTP 404"
+   },
+   {
+    "feed": "Entertainment Weekly",
+    "error": "HTTP 403"
+   },
+   {
+    "feed": "Moneycontrol",
+    "error": "HTTP 403"
+   },
+   {
+    "feed": "Yahoo Finance",
+    "error": "HTTP 404"
+   }
+  ],
+  "items_fetched": 737,
+  "items_published": 159,
+  "commerce_filtered": 17,
+  "dedupe": "embeddings+words",
+  "per_feed": {
+   "/Film": 6,
+   "AP News": 52,
+   "AV Club": 8,
+   "Al Jazeera": 25,
+   "Ars Science": 4,
+   "Ars Technica": 6,
+   "BBC Entertainment": 6,
+   "BBC World": 16,
+   "Bleeding Cool": 15,
+   "CBR": 10,
+   "CNBC Markets": 0,
+   "CNBC Top News": 8,
+   "Canary Media": 0,
+   "Carbon Brief": 1,
+   "Collider": 10,
+   "ComicBook.com": 50,
+   "Crunchbase News": 0,
+   "DW News": 4,
+   "Deadline": 12,
+   "Defense News": 0,
+   "Den of Geek": 2,
+   "Economic Times": 25,
+   "Engadget": 3,
+   "Federal Reserve": 0,
+   "Film & TV wire": 68,
+   "Financial Times": 9,
+   "Foreign Policy": 4,
+   "France 24": 24,
+   "Gizmodo io9": 12,
+   "Google Research": 0,
+   "Hacker News": 7,
+   "Hollywood Reporter": 10,
+   "Hugging Face": 0,
+   "IEEE Spectrum": 0,
+   "IGN": 4,
+   "Inc42": 6,
+   "Investing.com": 10,
+   "Livemint Markets": 35,
+   "MIT Tech Review": 1,
+   "MarketWatch": 10,
+   "Marvel/DC wire": 19,
+   "NASA": 3,
+   "NPR World": 6,
+   "Nature News": 0,
+   "OpenAI": 0,
+   "Phys.org": 5,
+   "Polygon": 10,
+   "Quanta Magazine": 0,
+   "Reuters Business": 54,
+   "Reuters World": 34,
+   "Rolling Stone": 10,
+   "Science Daily": 3,
+   "ScreenRant": 10,
+   "TechCrunch": 3,
+   "TechCrunch Startups": 0,
+   "The Diplomat": 1,
+   "The Guardian World": 27,
+   "The Hindu Intl": 39,
+   "The Register": 3,
+   "The Verge": 6,
+   "The Wrap": 8,
+   "Variety": 10,
+   "VentureBeat AI": 0,
+   "War on the Rocks": 1,
+   "Wired": 22
+  },
+  "fallback_strategies": {
+   "IGN": "feedreader",
+   "The Guardian World": "feedreader"
+  }
+ }
+}
